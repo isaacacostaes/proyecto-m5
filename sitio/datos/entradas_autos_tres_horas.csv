@@ -1,0 +1,17 @@
+tipo_dia,horario,dias,promedio_entradas_bloque,cambio_porcentual
+Lunes a viernes,00:00-03:00,490,7592.40,
+Lunes a viernes,03:00-06:00,490,16312.39,114.85
+Lunes a viernes,06:00-09:00,490,53729.91,229.38
+Lunes a viernes,09:00-12:00,490,47874.31,-10.90
+Lunes a viernes,12:00-15:00,490,42981.74,-10.22
+Lunes a viernes,15:00-18:00,490,44274.34,3.01
+Lunes a viernes,18:00-21:00,490,35544.38,-19.72
+Lunes a viernes,21:00-24:00,490,25717.35,-27.65
+Fin de semana,00:00-03:00,194,12593.10,
+Fin de semana,03:00-06:00,194,10057.99,-20.13
+Fin de semana,06:00-09:00,194,30973.72,207.95
+Fin de semana,09:00-12:00,194,42623.20,37.61
+Fin de semana,12:00-15:00,194,49117.01,15.24
+Fin de semana,15:00-18:00,194,48138.30,-1.99
+Fin de semana,18:00-21:00,194,40865.56,-15.11
+Fin de semana,21:00-24:00,194,31139.90,-23.80
