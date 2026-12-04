@@ -26,3 +26,23 @@ Sin periodo previo, contrafactual ni pagos individuales no se identifica causali
 
 ## Revisión cruzada
 **Revisó:** pendiente. **Ambigüedad, predicción cuestionada y sugerencia:** pendientes de revisión real por un compañero.
+
+## Ampliación autorizada: temporalidad mensual (4 de diciembre de 2026)
+
+El estudiante solicitó observar si las entradas disminuyeron entre el inicio y el final de los datos y eligió el promedio diario por mes. Esta ampliación complementa la pregunta horaria original.
+
+- Variable: `crz_entries`, sumada por fecha en los doce cruces, por clase y para el total. Vías excluidas fuera del cálculo.
+- Muestra: la misma principal de días completos (24 horas, 72 combinaciones cruce-clase por hora); no se imputan los dos días de 23 horas.
+- Métrica: suma de entradas de las fechas incluidas del mes dividida entre su número de fechas. Cada fecha pesa lo mismo. Se reportan días observados e incluidos.
+- Figura: mes en el eje X y entradas promedio por día en Y; una figura del total y seis paneles por clase con escalas propias desde cero.
+- Meses parciales: enero de 2025 y noviembre de 2026 se conservan, señalados como cobertura parcial. No se comparan totales mensuales de distinta duración.
+- Comparación: `100 × (media final / media inicial − 1)`, tanto en los extremos disponibles como entre el primer y último mes calendario completos. No es el promedio de porcentajes diarios.
+- Alcance: descripción temporal; estacionalidad y composición de días pueden explicar diferencias. No identifica una tendencia monotónica, el efecto causal del peaje ni cambios en congestión.
+- Reproducción: `python analisis/temporalidad_mensual.py`, también incluido en `python analisis/reproducir_perfiles.py`.
+
+
+## Integración autorizada del paquete temporal actualizado
+
+Se incorpora la comparación del 5 de enero al 21 de noviembre de 2025 frente a la misma ventana de 2026. Cada año tiene 320 días completos. Se suman entradas por fecha y grupo y se promedian fechas con igual peso; cambio = `100 × (media 2026 / media 2025 − 1)`. La tabla desglosa total, mes, clase, cruce, tipo de día y franja. En franjas se suman entradas diarias de cada franja; no son promedios por hora. Se valida la misma cobertura completa de 24 horas y 72 combinaciones cruce-clase por hora.
+
+La figura de variación mensual compara la media de cada mes con la media diaria de su clase en todo el periodo, ponderada por fechas: `100 × (media del mes / media del periodo − 1)`. Incluye 684 días completos y 23 meses; señala los extremos parciales. Su escala de color satura en ±30%, con valores numéricos explícitos. No estima estacionalidad aislada ni efecto causal. Ambos cálculos se reproducen con el comando completo y complementan las comparaciones horarias y de extremos.

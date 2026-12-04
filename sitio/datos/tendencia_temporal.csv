@@ -1,0 +1,35 @@
+dimension,grupo,entradas_dia_2025,entradas_dia_2026,cambio_pct
+Total,Total,495980.9,476200.4,-3.99
+Mes,Ene,471793.5,434655.4,-7.87
+Mes,Feb,477353.8,431151.9,-9.68
+Mes,Mar,494753.2,477040.2,-3.58
+Mes,Abr,501872.6,489988.3,-2.37
+Mes,May,512925.2,494334.0,-3.62
+Mes,Jun,502432.6,492966.2,-1.88
+Mes,Jul,488965.1,475461.7,-2.76
+Mes,Ago,484029.9,468047.5,-3.3
+Mes,Sep,503934.2,480316.4,-4.69
+Mes,Oct,507964.0,500133.1,-1.54
+Mes,Nov,509970.1,489979.5,-3.92
+Tipo de día,Fin de semana,474787.0,458962.6,-3.33
+Tipo de día,Lunes a viernes,504274.2,482945.5,-4.23
+Franja de tarifa,Tarifa alta (Peak),379762.0,362398.1,-4.57
+Franja de tarifa,Tarifa baja (noche),116218.9,113802.3,-2.08
+Clase de vehículo,"Autos, pickups y vans",282425.2,261604.3,-7.37
+Clase de vehículo,Camiones de una unidad,18353.2,17790.9,-3.06
+Clase de vehículo,Camiones articulados,1162.9,886.3,-23.79
+Clase de vehículo,Autobuses,8151.5,7872.2,-3.43
+Clase de vehículo,Motocicletas,1856.5,1302.4,-29.85
+Clase de vehículo,Taxis y FHV,184031.6,186744.3,1.47
+Cruce,Brooklyn Bridge,27375.4,25744.7,-5.96
+Cruce,East 60th St,76162.6,71894.7,-5.6
+Cruce,FDR Drive at 60th St,50691.7,50920.0,0.45
+Cruce,Holland Tunnel,41589.5,41326.2,-0.63
+Cruce,Hugh L. Carey Tunnel,21416.0,20961.7,-2.12
+Cruce,Lincoln Tunnel,46105.3,40665.3,-11.8
+Cruce,Manhattan Bridge,29081.9,27727.2,-4.66
+Cruce,Queens Midtown Tunnel,44894.6,43177.5,-3.82
+Cruce,Queensboro Bridge,36265.4,34804.2,-4.03
+Cruce,West 60th St,37773.6,36197.4,-4.17
+Cruce,West Side Highway at 60th St,44053.3,43283.3,-1.75
+Cruce,Williamsburg Bridge,40571.5,39498.2,-2.65

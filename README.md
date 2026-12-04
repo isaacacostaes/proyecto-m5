@@ -71,9 +71,22 @@ La carpeta `presentacion/` contiene el PowerPoint editable, el PDF y una versió
 
 ## Presentación vigente y autor
 
-Integrante único: Isaac Lucio Acosta Estrada. La presentación vigente tiene cinco diapositivas y está en `presentacion/corta/`, con copias en las descargas del sitio. La versión larga se conserva como material anterior, sin enlaces en la página principal. `python analisis/reproducir_perfiles.py` genera la gráfica `resumen_objetivo` y la página con el nuevo orden; imprime 5 de 20 coincidencias de signo, excluyendo taxis/FHV.
+Integrante único: Isaac Lucio Acosta Estrada. La presentación vigente tiene seis diapositivas y está en `presentacion/corta/`, con copias en las descargas del sitio. La versión larga se conserva como material anterior, sin enlaces en la página principal. `python analisis/reproducir_perfiles.py` genera la gráfica `resumen_objetivo` y la página con el nuevo orden; imprime 5 de 20 coincidencias de signo, excluyendo taxis/FHV.
 
 
 ## Composición y mapa de cruces
 
-La revisión anidada añade `analisis/composicion_datos.py` y `analisis/mapa_cruces.py` al comando reproducible. La tabla de composición conserva ponderación por días y suma de horas; el esquema muestra volumen y mezcla, con ubicaciones aproximadas, no congestión. La presentación vigente tiene cinco diapositivas. El integrante único sigue siendo Isaac Lucio Acosta Estrada.
+La revisión anidada añade `analisis/composicion_datos.py` y `analisis/mapa_cruces.py` al comando reproducible. La tabla de composición conserva ponderación por días y suma de horas; el esquema muestra volumen y mezcla, con ubicaciones aproximadas, no congestión. La presentación vigente tiene seis diapositivas. El integrante único sigue siendo Isaac Lucio Acosta Estrada.
+
+## Temporalidad mensual
+
+Para ver cómo evolucionan las entradas desde el inicio hasta el final disponible, ejecutar `python analisis/temporalidad_mensual.py` (también integrado al comando completo). Genera dos figuras, `sitio/figuras/temporalidad_mensual_total.png` y `temporalidad_mensual_vehiculos.png`, con versiones SVG; tablas y nota metodológica en `analisis/resultados/temporalidad_mensual.md`, `temporalidad_mensual.csv` y `comparacion_temporalidad.csv`.
+
+La métrica es el promedio diario por mes para el total y las seis clases, usando la misma muestra de días completos del análisis principal. Enero de 2025 y noviembre de 2026 se marcan como parciales. Se comparan los extremos disponibles y, por separado, el primer y último mes calendario completos. Se describen entradas, no congestión ni un efecto causal. La serie mensual continua se ofrece como complemento desplegable de la sección «Cambio en el tiempo».
+
+
+## Comparación temporal integrada
+
+El paquete actualizado añade `analisis/tendencia_temporal.py` y `analisis/estacionalidad.py` al comando completo. El primero compara las mismas fechas (5 de enero–21 de noviembre) de 2025 y 2026, con 320 días completos en cada año; el segundo compara cada media mensual con la media diaria de su clase en los 684 días completos, ponderando por fechas. El sitio presenta ambas figuras en `#temporalidad`, antes de la evaluación económica, con CSV descargables y la serie mensual continua como complemento.
+
+Resultados verificados: total −3.99%, autos −7.37%, taxis/FHV +1.47% entre las dos ventanas anuales. No contradicen el +3.85% entre enero de 2025 y noviembre de 2026: se comparan periodos diferentes. La presentación vigente consta de seis diapositivas. El autor único sigue siendo Isaac Lucio Acosta Estrada.

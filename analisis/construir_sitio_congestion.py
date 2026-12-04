@@ -9,6 +9,7 @@ from comparar_vehiculos import integrar_comparacion_vehiculos
 from ordenar_historia import integrar_orden
 from integrar_paquete import finalizar_pagina
 from integrar_composicion_mapa import enriquecer_pagina
+from integrar_temporalidad import integrar_temporalidad
 
 RAIZ = Path(__file__).resolve().parents[1]
 
@@ -168,6 +169,7 @@ def main():
     pagina = integrar_orden(pagina, RAIZ)
     pagina = finalizar_pagina(pagina, RAIZ)
     pagina = enriquecer_pagina(pagina, RAIZ)
+    pagina = integrar_temporalidad(pagina, RAIZ)
     (sitio / "index.html").write_text(pagina, encoding="utf-8")
     print("Generados: sitio/index.html, figura SVG y CSV descargable.")
 

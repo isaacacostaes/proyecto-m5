@@ -368,3 +368,22 @@ No editar únicamente `sitio/index.html`: es un archivo generado. Las correccion
 - Revisar personalmente las conclusiones y preparar la defensa: distinguir entradas, congestión, coincidencia de signos y efecto causal.
 
 Los paquetes de cambios y sus instrucciones se conservaron como archivos locales recibidos; no se incluyeron automáticamente en los commits del producto.
+
+## Ampliación del 4 de diciembre de 2026: evolución mensual
+
+Por solicitud del estudiante se añadió `analisis/temporalidad_mensual.py` y su llamada en `analisis/reproducir_perfiles.py`. La especificación documenta el promedio diario por mes para el total y las seis clases, manteniendo la muestra principal de días completos.
+
+Se generan dos figuras PNG/SVG (total y seis paneles), una tabla mensual, la serie diaria intermedia, comparaciones de extremos y una nota metodológica en `analisis/resultados/temporalidad_mensual.md`. Los meses con cobertura parcial quedan señalados. También se comparan el primer y último mes calendario completos, con advertencia de estacionalidad y mezcla de tipos de día.
+
+Esta ampliación corresponde a archivos locales y documentación técnica. La publicación previamente registrada no implica que estos nuevos archivos estén en GitHub o Vercel. No se modifican datos originales, bitácora, conclusiones del autor, página ni presentación.
+
+
+## Integración del paquete temporal actualizado: 4 de diciembre de 2026
+
+Se integraron los scripts de comparación interanual y variación mensual del paquete exterior `cambios_para_codex`. Las figuras aparecen en la sección `#temporalidad`, antes de la evaluación económica, con tablas descargables y método. La serie continua anterior se conserva en un desplegable. El comando completo ejecuta ambos scripts antes de construir la página.
+
+La ventana comparable es 5 de enero–21 de noviembre en cada año, con 320 días completos por año: total −3.99%, autos −7.37%, taxis/FHV +1.47%. La variación mensual reproduce las 161 medias calculadas previamente. Son comparaciones distintas del +3.85% entre enero de 2025 y noviembre de 2026.
+
+Se sustituyó la presentación vigente y sus descargas por la versión recibida de seis diapositivas. El sitio conserva a Isaac Lucio Acosta Estrada como único autor, las conclusiones proporcionadas por él y el QR. Se mantienen las correcciones de los generadores anteriores. Los datos originales y la bitácora no se modifican. La validación y el estado de publicación se registran al finalizar la integración.
+
+Validación de integración: el comando completo terminó correctamente; Edge a 1440 y 390 px cargó todas las imágenes, enlaces internos y rutas locales sin errores ni desbordamiento, incluidos los desplegables abiertos. Se verificaron las seis páginas del PDF, seis diapositivas del PPTX, copias de descarga idénticas, SVG válidos y huellas originales de datos sin cambios. Las conclusiones del sitio y la bitácora coinciden con la versión previa.
