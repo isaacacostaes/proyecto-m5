@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="720pt" viewBox="0 0 1152 720" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Proyecto de congestion: grafica_explicativa.py</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 720
+L 1152 720
+L 1152 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 80.64 496.8
+L 541.44 496.8
+L 541.44 216
+L 80.64 216
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 176.64 496.8
+L 483.84 496.8
+L 483.84 216
+L 176.64 216
+z
+" clip-path="url(#pc8490a5c3b)" style="fill: #edf2f6; stroke: #edf2f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="80.64" y="516.968281" transform="rotate(-0 80.64 516.968281)">00</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="176.64" y="516.968281" transform="rotate(-0 176.64 516.968281)">05</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="253.44" y="516.968281" transform="rotate(-0 253.44 516.968281)">09</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="311.04" y="516.968281" transform="rotate(-0 311.04 516.968281)">12</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="426.24" y="516.968281" transform="rotate(-0 426.24 516.968281)">18</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="483.84" y="516.968281" transform="rotate(-0 483.84 516.968281)">21</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="541.44" y="516.968281" transform="rotate(-0 541.44 516.968281)">24</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="311.04" y="545.515313" transform="rotate(-0 311.04 545.515313)">Hora local de Nueva York</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8">
+      <path d="M 80.64 496.8
+L 541.44 496.8
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="72.64" y="502.884141" transform="rotate(-0 72.64 502.884141)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <path d="M 80.64 438.3
+L 541.44 438.3
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_11"/>
+     <g id="text_10">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="72.64" y="444.384141" transform="rotate(-0 72.64 444.384141)">5</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12">
+      <path d="M 80.64 379.8
+L 541.44 379.8
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_13"/>
+     <g id="text_11">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="72.64" y="385.884141" transform="rotate(-0 72.64 385.884141)">10</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <path d="M 80.64 321.3
+L 541.44 321.3
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_15"/>
+     <g id="text_12">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="72.64" y="327.384141" transform="rotate(-0 72.64 327.384141)">15</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_16">
+      <path d="M 80.64 262.8
+L 541.44 262.8
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_17"/>
+     <g id="text_13">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="72.64" y="268.884141" transform="rotate(-0 72.64 268.884141)">20</text>
+     </g>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="40.354063" y="356.4" transform="rotate(-90 40.354063 356.4)">Miles de entradas por hora</text>
+    </g>
+   </g>
+   <g id="line2d_18">
+    <path d="M 176.64 496.8
+L 176.64 216
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #9aa8b5"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 483.84 496.8
+L 483.84 216
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #9aa8b5"/>
+   </g>
+   <g id="line2d_20">
+    <path d="M 90.24 453.382422
+L 109.44 471.671122
+L 128.64 476.515423
+L 147.84 471.994926
+L 167.04 432.54637
+L 186.24 395.003768
+L 205.44 307.775516
+L 224.64 280.779748
+L 243.84 273.204738
+L 263.04 291.173097
+L 282.24 314.066988
+L 301.44 325.030461
+L 320.64 331.852349
+L 339.84 332.305975
+L 359.04 323.355284
+L 378.24 319.77358
+L 397.44 324.712866
+L 416.64 327.903719
+L 435.84 332.865665
+L 455.04 357.113581
+L 474.24 384.551466
+L 493.44 378.340819
+L 512.64 390.656191
+L 531.84 420.509983
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke: #6c7783; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 16px; font-family: 'Arial'; text-anchor: middle; fill: #526275" x="330.24" y="226.53" transform="rotate(-0 330.24 226.53)">Tarifa alta · Peak</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; fill: #172d43" transform="translate(80.64 167.510969)">Lunes a viernes</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; fill: #172d43" transform="translate(80.64 190)">490 días completos</text>
+   </g>
+   <g id="line2d_21">
+    <path d="M 167.04 432.54637
+L 186.24 395.003768
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke: #096bce; stroke-width: 3; stroke-linecap: square"/>
+    <defs>
+     <path id="m4fb7ff94f6" d="M 0 2.5
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767
+C 2.236584 1.29895 2.5 0.663008 2.5 0
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767
+C -1.29895 2.236584 -0.663008 2.5 0 2.5
+z
+" style="stroke: #096bce"/>
+    </defs>
+    <g clip-path="url(#pc8490a5c3b)">
+     <use xlink:href="#m4fb7ff94f6" x="167.04" y="432.54637" style="fill: #096bce; stroke: #096bce"/>
+     <use xlink:href="#m4fb7ff94f6" x="186.24" y="395.003768" style="fill: #096bce; stroke: #096bce"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <path d="M 474.24 384.551466
+L 493.44 378.340819
+" clip-path="url(#pc8490a5c3b)" style="fill: none; stroke: #a44213; stroke-width: 3; stroke-linecap: square"/>
+    <defs>
+     <path id="ma38717dcab" d="M 0 2.5
+C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767
+C 2.236584 1.29895 2.5 0.663008 2.5 0
+C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767
+C 1.29895 -2.236584 0.663008 -2.5 0 -2.5
+C -0.663008 -2.5 -1.29895 -2.236584 -1.767767 -1.767767
+C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0
+C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767
+C -1.29895 2.236584 -0.663008 2.5 0 2.5
+z
+" style="stroke: #a44213"/>
+    </defs>
+    <g clip-path="url(#pc8490a5c3b)">
+     <use xlink:href="#ma38717dcab" x="474.24" y="384.551466" style="fill: #a44213; stroke: #a44213"/>
+     <use xlink:href="#ma38717dcab" x="493.44" y="378.340819" style="fill: #a44213; stroke: #a44213"/>
+    </g>
+   </g>
+   <g id="patch_4">
+    <path d="M 220.9777 265.593952
+Q 203.868047 329.333262 186.758394 393.072573
+" style="fill: none; stroke: #096bce; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <g id="patch_5">
+     <path d="M 155.46 263.66625
+L 293.005313 263.66625
+L 293.005313 243.27
+L 155.46 243.27
+z
+" style="fill: #ffffff; opacity: 0.92"/>
+    </g>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #096bce" x="157.44" y="258.134063" transform="rotate(-0 157.44 258.134063)">05:00 · +58.43%</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 477.283943 320.583525
+Q 485.092277 348.498023 492.90061 376.412521
+" style="fill: none; stroke: #a44213; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_18">
+    <g id="patch_7">
+     <path d="M 410.124375 318.65625
+L 537.66 318.65625
+L 537.66 298.26
+L 410.124375 298.26
+z
+" style="fill: #ffffff; opacity: 0.92"/>
+    </g>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial'; text-anchor: end; fill: #a44213" x="535.68" y="313.124063" transform="rotate(-0 535.68 313.124063)">21:00 · +5.53%</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_8">
+    <path d="M 656.64 496.8
+L 1117.44 496.8
+L 1117.44 216
+L 656.64 216
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 829.44 496.8
+L 1059.84 496.8
+L 1059.84 216
+L 829.44 216
+z
+" clip-path="url(#p51739979d7)" style="fill: #edf2f6; stroke: #edf2f6; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_8">
+     <g id="line2d_23"/>
+     <g id="text_19">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="656.64" y="516.968281" transform="rotate(-0 656.64 516.968281)">00</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_24"/>
+     <g id="text_20">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="752.64" y="516.968281" transform="rotate(-0 752.64 516.968281)">05</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_25"/>
+     <g id="text_21">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="829.44" y="516.968281" transform="rotate(-0 829.44 516.968281)">09</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_26"/>
+     <g id="text_22">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="887.04" y="516.968281" transform="rotate(-0 887.04 516.968281)">12</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_27"/>
+     <g id="text_23">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="1002.24" y="516.968281" transform="rotate(-0 1002.24 516.968281)">18</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_28"/>
+     <g id="text_24">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="1059.84" y="516.968281" transform="rotate(-0 1059.84 516.968281)">21</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_29"/>
+     <g id="text_25">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="1117.44" y="516.968281" transform="rotate(-0 1117.44 516.968281)">24</text>
+     </g>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="887.04" y="545.515313" transform="rotate(-0 887.04 545.515313)">Hora local de Nueva York</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_6">
+     <g id="line2d_30">
+      <path d="M 656.64 496.8
+L 1117.44 496.8
+" clip-path="url(#p51739979d7)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_31"/>
+     <g id="text_27">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="648.64" y="502.884141" transform="rotate(-0 648.64 502.884141)">0</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_32">
+      <path d="M 656.64 438.3
+L 1117.44 438.3
+" clip-path="url(#p51739979d7)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_33"/>
+     <g id="text_28">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="648.64" y="444.384141" transform="rotate(-0 648.64 444.384141)">5</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_34">
+      <path d="M 656.64 379.8
+L 1117.44 379.8
+" clip-path="url(#p51739979d7)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_35"/>
+     <g id="text_29">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="648.64" y="385.884141" transform="rotate(-0 648.64 385.884141)">10</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_36">
+      <path d="M 656.64 321.3
+L 1117.44 321.3
+" clip-path="url(#p51739979d7)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_37"/>
+     <g id="text_30">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="648.64" y="327.384141" transform="rotate(-0 648.64 327.384141)">15</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_38">
+      <path d="M 656.64 262.8
+L 1117.44 262.8
+" clip-path="url(#p51739979d7)" style="fill: none; stroke: #dce3e8; stroke-width: 0.7; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_39"/>
+     <g id="text_31">
+      <text style="font-size: 17px; font-family: 'Arial'; text-anchor: end; fill: #172d43" x="648.64" y="268.884141" transform="rotate(-0 648.64 268.884141)">20</text>
+     </g>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 17px; font-family: 'Arial'; text-anchor: middle; fill: #172d43" x="616.354063" y="356.4" transform="rotate(-90 616.354063 356.4)">Miles de entradas por hora</text>
+    </g>
+   </g>
+   <g id="line2d_40">
+    <path d="M 829.44 496.8
+L 829.44 216
+" clip-path="url(#p51739979d7)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #9aa8b5"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 1059.84 496.8
+L 1059.84 216
+" clip-path="url(#p51739979d7)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #9aa8b5"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 666.24 424.542911
+L 685.44 452.249415
+L 704.64 466.268428
+L 723.84 470.926294
+L 743.04 461.565088
+L 762.24 440.230138
+L 781.44 394.305226
+L 800.64 380.773452
+L 819.84 352.928839
+L 839.04 348.687348
+L 858.24 328.303837
+L 877.44 314.717423
+L 896.64 308.858196
+L 915.84 304.601386
+L 935.04 302.271397
+L 954.24 304.776162
+L 973.44 309.481673
+L 992.64 312.924006
+L 1011.84 318.606286
+L 1031.04 336.511628
+L 1050.24 357.155012
+L 1069.44 355.322334
+L 1088.64 368.327004
+L 1107.84 402.413869
+" clip-path="url(#p51739979d7)" style="fill: none; stroke: #6c7783; stroke-width: 2.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 16px; font-family: 'Arial'; text-anchor: middle; fill: #526275" x="944.64" y="226.53" transform="rotate(-0 944.64 226.53)">Tarifa alta · Peak</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; fill: #172d43" transform="translate(656.64 167.510969)">Fin de semana</text>
+    <text style="font-weight: 700; font-size: 21px; font-family: 'Arial'; fill: #172d43" transform="translate(656.64 190)">194 días completos</text>
+   </g>
+   <g id="line2d_43">
+    <path d="M 819.84 352.928839
+L 839.04 348.687348
+" clip-path="url(#p51739979d7)" style="fill: none; stroke: #096bce; stroke-width: 3; stroke-linecap: square"/>
+    <g clip-path="url(#p51739979d7)">
+     <use xlink:href="#m4fb7ff94f6" x="819.84" y="352.928839" style="fill: #096bce; stroke: #096bce"/>
+     <use xlink:href="#m4fb7ff94f6" x="839.04" y="348.687348" style="fill: #096bce; stroke: #096bce"/>
+    </g>
+   </g>
+   <g id="line2d_44">
+    <path d="M 1050.24 357.155012
+L 1069.44 355.322334
+" clip-path="url(#p51739979d7)" style="fill: none; stroke: #a44213; stroke-width: 3; stroke-linecap: square"/>
+    <g clip-path="url(#p51739979d7)">
+     <use xlink:href="#ma38717dcab" x="1050.24" y="357.155012" style="fill: #a44213; stroke: #a44213"/>
+     <use xlink:href="#ma38717dcab" x="1069.44" y="355.322334" style="fill: #a44213; stroke: #a44213"/>
+    </g>
+   </g>
+   <g id="patch_10">
+    <path d="M 800.75639 265.483661
+Q 819.48052 306.177749 838.204649 346.871838
+" style="fill: none; stroke: #096bce; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_35">
+    <g id="patch_11">
+     <path d="M 731.46 263.66625
+L 858.995625 263.66625
+L 858.995625 243.27
+L 731.46 243.27
+z
+" style="fill: #ffffff; opacity: 0.92"/>
+    </g>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #096bce" x="733.44" y="258.134063" transform="rotate(-0 733.44 258.134063)">09:00 · +2.95%</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 1054.91667 320.503892
+Q 1061.792736 336.988673 1068.668803 353.473454
+" style="fill: none; stroke: #a44213; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_36">
+    <g id="patch_13">
+     <path d="M 986.124375 318.65625
+L 1113.66 318.65625
+L 1113.66 298.26
+L 986.124375 298.26
+z
+" style="fill: #ffffff; opacity: 0.92"/>
+    </g>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial'; text-anchor: end; fill: #a44213" x="1111.68" y="313.124063" transform="rotate(-0 1111.68 313.124063)">21:00 · +1.31%</text>
+   </g>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 27px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="63.36" y="36" transform="rotate(-0 63.36 36)">Las entradas suben al iniciar Peak;</text>
+  </g>
+  <g id="text_38">
+   <text style="font-weight: 700; font-size: 27px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="63.36" y="72" transform="rotate(-0 63.36 72)">el repunte nocturno depende de la ventana</text>
+  </g>
+  <g id="text_39">
+   <text style="font-size: 20px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="63.36" y="111.6" transform="rotate(-0 63.36 111.6)">Autos, pickups y vans · Promedios horarios · Suma de los doce cruces</text>
+  </g>
+  <g id="text_40">
+   <text style="font-size: 17px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="63.36" y="576" transform="rotate(-0 63.36 576)">Al terminar Peak, el aumento inmediato cambia a una disminución con ventanas de dos horas:</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="63.36" y="604.8" transform="rotate(-0 63.36 604.8)">Lunes a viernes: −10.85%   Fin de semana: −10.00%</text>
+  </g>
+  <g id="text_42">
+   <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="63.36" y="648" transform="rotate(-0 63.36 648)">Cada punto representa una hora; se ubica en el centro de su intervalo. Los porcentajes comparan las horas contiguas.</text>
+  </g>
+  <g id="text_43">
+   <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="63.36" y="673.2" transform="rotate(-0 63.36 673.2)">Fuente: CSV locales MTA, 05 ene 2025–21 nov 2026. Mismos días en cada comparación; se excluyen dos días de 23 horas.</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="63.36" y="698.4" transform="rotate(-0 63.36 698.4)">Asociaciones descriptivas: la demanda también cambia con la hora. No se identifica el efecto causal ni el peaje óptimo.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc8490a5c3b">
+   <rect x="80.64" y="216" width="460.8" height="280.8"/>
+  </clipPath>
+  <clipPath id="p51739979d7">
+   <rect x="656.64" y="216" width="460.8" height="280.8"/>
+  </clipPath>
+ </defs>
+</svg>

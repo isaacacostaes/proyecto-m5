@@ -222,3 +222,13 @@ Se recalcularon los resultados con los CSV locales y se comprobaron las huellas 
 Además, se recalcularon de forma independiente las 3,456 medias conjuntas con la biblioteca estándar. La página se probó en Edge sin ventana visible a 1440 × 1000 y 390 × 844, abriendo todos los desplegables: cargaron las 19 figuras, funcionaron los enlaces internos y las rutas de descarga, y no hubo desbordamiento horizontal del documento ni errores de página. Gráficas y tablas pueden desplazarse dentro de sus contenedores. Los CSV descargables son idénticos a los resultados del análisis.
 
 Siguen pendientes el nombre del autor, la revisión cruzada auténtica, las conclusiones y la bitácora del estudiante. Esta ampliación es local: no se ha creado un commit, enviado cambios a GitHub ni confirmado un nuevo despliegue de Vercel.
+
+## Actualización del 4 de diciembre de 2026: una gráfica explicativa principal
+
+Se creó una figura de autos, pickups y vans con dos paneles, entre semana y fin de semana. Ambos conservan las 24 horas y las mismas escalas, con eje vertical desde cero. La franja Peak aparece sombreada; cuatro anotaciones destacan los cambios inmediatos al comenzar y terminar Peak. La sensibilidad nocturna a dos horas aparece junto a la figura. Los demás perfiles se conservan en un desplegable para exploración.
+
+La figura reutiliza los perfiles y comparaciones ya definidos en la especificación; no cambia la muestra, la ponderación ni las ventanas. `analisis/grafica_explicativa.py` comprueba que niveles y porcentajes coincidan con los CSV del análisis y genera SVG, PNG y versiones legibles en móvil. Se ejecuta desde el generador habitual del sitio y desde `python analisis/reproducir_perfiles.py`.
+
+Se consultaron la ficha editorial y la presentación pública del autor de *Better Data Visualizations* (Schwabish, 2021), además del artículo de Sarah Leo *Mistakes, we’ve drawn a few* (2019), publicado por The Economist en Medium. Se aplicaron anotaciones integradas, colores con función explícita, escalas comunes y jerarquía del contenido. No se afirma haber consultado el texto integral del libro. Las referencias y decisiones aparecen en `analisis/resultados/nota_diseno_grafica_explicativa.txt` y en un desplegable del sitio.
+
+La gráfica distingue el perfil observado de una respuesta causal al peaje. La prueba local revisó ocho comparaciones reproducibles, las descargas, todas las imágenes, los enlaces internos y el diseño en escritorio, tableta y móviles de 390 y 320 píxeles. Las conclusiones personales y la bitácora siguen reservadas al estudiante.

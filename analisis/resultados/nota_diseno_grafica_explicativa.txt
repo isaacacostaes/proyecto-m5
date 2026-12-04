@@ -1,0 +1,29 @@
+NOTA DE DISENO DE LA GRAFICA EXPLICATIVA
+Figura: lectura_economica_autos.svg y .png. Reproduccion: python analisis/reproducir_perfiles.py.
+El generador grafica_explicativa.py reutiliza las metricas de la especificacion.
+No se alteran muestra, datos, ventanas ni ponderacion por fecha.
+Cada punto representa [h,h+1) y se ubica en h+0.5. La sombra representa la franja Peak.
+La escala vertical y horizontal es igual para ambos tipos de dia y comienza en cero.
+Azul: comparacion de una hora al inicio; naranja: comparacion de una hora al fin.
+Los porcentajes se validan contra los perfiles y los CSV originales de resultados.
+La sensibilidad a dos horas se presenta junto al cambio nocturno inmediato.
+No se anaden intervalos de confianza ni interpretaciones causales.
+
+REFERENCIAS CONSULTADAS
+Schwabish (2021): ficha editorial y presentacion publica del autor; no se consulto el texto integral del libro.
+https://cup.columbia.edu/book/better-data-visualizations/9780231550154/
+https://policyviz.com/2021/02/11/inside-better-data-visualizations-a-guide-for-scholars-researchers-and-wonks/
+Aplicacion: foco, contexto suficiente, pocos colores, anotaciones y dos paneles comparables.
+Sarah Leo (27/03/2019): Mistakes, we have drawn a few. The Economist en Medium.
+https://medium.com/the-economist/mistakes-weve-drawn-a-few-8cdd8a42d368
+Aplicacion: escalas sin cortes, sin doble eje y sin acumular todo el detalle en la figura principal.
+
+COMPARACIONES MOSTRADAS O DISPONIBLES EN EL CSV
+{"tipo_dia": "Lunes a viernes", "cambio": "Inicio Peak", "ventana_horas": 1, "dias_pareados": 490, "antes_entradas_por_hora": "5491.76326531", "despues_entradas_por_hora": "8700.53265306", "variacion_pct": "58.42876382"}
+{"tipo_dia": "Lunes a viernes", "cambio": "Inicio Peak", "ventana_horas": 2, "dias_pareados": 490, "antes_entradas_por_hora": "3805.92755102", "despues_entradas_por_hora": "12428.23571429", "variacion_pct": "226.54945602"}
+{"tipo_dia": "Lunes a viernes", "cambio": "Fin Peak", "ventana_horas": 1, "dias_pareados": 490, "antes_entradas_por_hora": "9593.89183673", "despues_entradas_por_hora": "10124.71632653", "variacion_pct": "5.53294220"}
+{"tipo_dia": "Lunes a viernes", "cambio": "Fin Peak", "ventana_horas": 2, "dias_pareados": 490, "antes_entradas_por_hora": "10766.45102041", "despues_entradas_por_hora": "9598.41836735", "variacion_pct": "-10.84881778"}
+{"tipo_dia": "Fin de semana", "cambio": "Inicio Peak", "ventana_horas": 1, "dias_pareados": 194, "antes_entradas_por_hora": "12296.68041237", "despues_entradas_por_hora": "12659.20103093", "variacion_pct": "2.94811776"}
+{"tipo_dia": "Fin de semana", "cambio": "Inicio Peak", "ventana_horas": 2, "dias_pareados": 194, "antes_entradas_por_hora": "11106.73969072", "despues_entradas_por_hora": "13530.29123711", "variacion_pct": "21.82054873"}
+{"tipo_dia": "Fin de semana", "cambio": "Fin Peak", "ventana_horas": 1, "dias_pareados": 194, "antes_entradas_por_hora": "11935.46907216", "despues_entradas_por_hora": "12092.10824742", "variacion_pct": "1.31238391"}
+{"tipo_dia": "Fin de semana", "cambio": "Fin Peak", "ventana_horas": 2, "dias_pareados": 194, "antes_entradas_por_hora": "12817.66494845", "despues_entradas_por_hora": "11536.35309278", "variacion_pct": "-9.99645303"}
