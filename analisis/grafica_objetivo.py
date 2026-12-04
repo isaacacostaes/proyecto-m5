@@ -1,7 +1,8 @@
 """Gráfica que resume el objetivo del proyecto en una sola figura.
 
 Une las tres piezas del trabajo:
-  1. Cómo se mueve el día (perfil horario de autos, con las fronteras de Peak).
+  1. Cómo se mueve el día (perfil horario de autos, con las fronteras de Peak,
+     y en gris la segunda clase con más entradas como contexto).
   2. Qué predice el modelo (menos entradas al iniciar Peak, más al terminar).
   3. Qué muestran los datos para las seis clases (cambio % de la hora anterior a la posterior).
 
@@ -28,12 +29,19 @@ RESULTADOS = RAIZ / 'analisis' / 'resultados'
 FIGURAS = RAIZ / 'sitio' / 'figuras'
 
 TIPOS = ('Lunes a viernes', 'Fin de semana')
-COLOR = {'Lunes a viernes': '#096bce', 'Fin de semana': '#b14616'}
+# Colores con significado:
+#   - Tipo de día con la paleta del metro de Nueva York (MTA): azul de las líneas A/C/E para
+#     lunes a viernes (traslados al trabajo) y naranja de las líneas B/D/F/M para fin de semana.
+#   - Tarifa alta (Peak) sombreada en ámbar: es la franja en que se paga más.
+#   - Verde solo para lo que coincide con la predicción del modelo.
+COLOR = {'Lunes a viernes': '#0039a6', 'Fin de semana': '#ff6319'}
+COLOR_TEXTO = {'Lunes a viernes': '#0039a6', 'Fin de semana': '#c2410c'}  # naranja más oscuro para leer texto
 TINTA = '#172d43'
 GRIS = '#6b7785'
-ZONA = '#e2f1e6'      # zona que predice el precio
+ZONA = '#e3f3e7'      # zona que predice el precio
 VERDE = '#2f7d45'
-PEAK = '#eef2f6'
+PEAK = '#fff6e0'       # Peak solo entre semana (05–09)
+PEAK_AMBOS = '#fdebc0' # Peak en ambos tipos de día (09–21)
 
 # Orden de las filas; taxis/FHV al final como referencia (su cargo no cambia entre franjas).
 CLASES = [
@@ -52,15 +60,27 @@ def leer_csv(nombre):
         return list(csv.DictReader(f))
 
 
-def cargar_perfil_autos():
-    """Promedio de entradas por hora de autos, pickups y vans, por tipo de día."""
-    filas = [f for f in leer_csv('perfil_horario_vehiculo.csv') if int(f['clase_id']) == 1]
-    perfil = {}
-    for tipo in TIPOS:
-        grupo = sorted((f for f in filas if f['tipo_dia'] == tipo), key=lambda f: int(f['hour_of_day']))
-        assert [int(f['hour_of_day']) for f in grupo] == list(range(24)), 'faltan horas en el perfil'
-        perfil[tipo] = [float(f['promedio_entradas']) for f in grupo]
-    return perfil
+def cargar_perfiles():
+    """Promedio de entradas por hora de cada clase y tipo de día: {clase: {tipo: [24 valores]}}.
+
+    También devuelve las clases ordenadas por entradas promedio por día (ponderando
+    los tipos de día por su número de días), de mayor a menor.
+    """
+    filas = leer_csv('perfil_horario_vehiculo.csv')
+    perfiles, nombres, dias = {}, {}, {}
+    for clase in range(1, 7):
+        perfiles[clase] = {}
+        for tipo in TIPOS:
+            grupo = sorted((f for f in filas if int(f['clase_id']) == clase and f['tipo_dia'] == tipo),
+                           key=lambda f: int(f['hour_of_day']))
+            assert [int(f['hour_of_day']) for f in grupo] == list(range(24)), 'faltan horas en el perfil'
+            perfiles[clase][tipo] = [float(f['promedio_entradas']) for f in grupo]
+            nombres[clase] = grupo[0]['vehiculo']
+            dias[tipo] = int(grupo[0]['dias_observados'])
+    total_dias = sum(dias.values())
+    por_dia = {c: sum(sum(perfiles[c][t]) * dias[t] for t in TIPOS) / total_dias for c in perfiles}
+    orden = sorted(por_dia, key=lambda c: -por_dia[c])
+    return perfiles, nombres, orden
 
 
 def cargar_cambios():
@@ -85,14 +105,21 @@ def contar_coincidencias(cambios):
     return aciertos, len(con_peaje)
 
 
-def panel_perfil(ax, perfil, cambios):
+def panel_perfil(ax, perfil, cambios, perfil_segunda, nombre_segunda):
     horas = [h + 0.5 for h in range(24)]  # cada punto al centro de su hora
     ax.axvspan(5, 21, color=PEAK, zorder=0)
-    ax.axvspan(9, 21, color='#dfe6ee', zorder=0)
-    ax.text(7, 20.6, 'Peak\nsolo L–V', ha='center', va='top', fontsize=9, color=GRIS)
-    ax.text(15, 20.6, 'Peak · ambos tipos de día', ha='center', va='top', fontsize=9, color=GRIS)
+    ax.axvspan(9, 21, color=PEAK_AMBOS, zorder=0)
+    ax.text(7, 20.6, 'Tarifa alta\nsolo L–V', ha='center', va='top', fontsize=9, color='#8a6a1f')
+    ax.text(15, 20.6, 'Tarifa alta (Peak) · ambos tipos de día', ha='center', va='top', fontsize=9, color='#8a6a1f')
     for x in (5, 9, 21):
-        ax.axvline(x, color='#9aa7b4', lw=0.9, ls=(0, (3, 3)), zorder=1)
+        ax.axvline(x, color='#c9a85a', lw=0.9, ls=(0, (3, 3)), zorder=1)
+
+    # Segunda clase con más entradas, en gris, como contexto de volumen
+    for tipo in TIPOS:
+        estilo = '-' if tipo == TIPOS[0] else (0, (5, 2.5))
+        ax.plot(horas, [v / 1000 for v in perfil_segunda[tipo]], color='#a3adb8', lw=1.8, ls=estilo, zorder=2)
+    ax.text(12.6, 5.3, f'{nombre_segunda}\n2.ª clase en entradas', ha='left', va='top',
+            fontsize=9.5, color='#7d8894')
 
     for tipo in TIPOS:
         valores = [v / 1000 for v in perfil[tipo]]
@@ -102,8 +129,8 @@ def panel_perfil(ax, perfil, cambios):
     # Etiquetas de cambio en las fronteras de autos
     notas = [
         ('Lunes a viernes', 'Inicio Peak', 5, (1.0, 13.5)),
-        ('Fin de semana', 'Inicio Peak', 9, (10.8, 8.2)),
-        ('Lunes a viernes', 'Fin Peak', 21, (17.2, 4.2)),
+        ('Fin de semana', 'Inicio Peak', 9, (10.9, 3.4)),
+        ('Lunes a viernes', 'Fin Peak', 21, (18.2, 2.2)),
         ('Fin de semana', 'Fin Peak', 21, (21.6, 15.6)),
     ]
     for tipo, frontera, hora, (xt, yt) in notas:
@@ -111,7 +138,7 @@ def panel_perfil(ax, perfil, cambios):
         pct = cambios[(1, tipo, frontera)]
         ax.plot(hora + 0.5, y, 'o', ms=6.5, color=COLOR[tipo], mec='white', mew=1.2, zorder=4)
         ax.annotate(f'{pct:+.1f}%', xy=(hora + 0.5, y), xytext=(xt, yt), fontsize=10.5,
-                    fontweight='bold', color=COLOR[tipo],
+                    fontweight='bold', color=COLOR_TEXTO[tipo],
                     arrowprops=dict(arrowstyle='-', color=COLOR[tipo], lw=0.9), zorder=5)
 
     ax.set_xlim(0, 24)
@@ -120,9 +147,9 @@ def panel_perfil(ax, perfil, cambios):
     ax.set_xticklabels(['00', '05', '09', '12', '15', '18', '21', '24'])
     ax.set_xlabel('Hora local de Nueva York', fontsize=10.5, color=TINTA)
     ax.set_ylabel('Miles de entradas por hora', fontsize=10.5, color=TINTA)
-    ax.set_title('①  El ritmo del día: autos, pickups y vans', loc='left', fontsize=13,
+    ax.set_title('①  El ritmo del día: autos, pickups y vans (color)', loc='left', fontsize=13,
                  fontweight='bold', color=TINTA, pad=26)
-    ax.text(0, 1.035, 'Promedio por hora, suma de los 12 cruces. % = hora posterior vs. anterior a la frontera.',
+    ax.text(0, 1.035, 'Promedio por hora, suma de los 12 cruces. % de autos = hora posterior vs. anterior a la frontera.',
             transform=ax.transAxes, fontsize=9.5, color=GRIS)
     ax.grid(axis='y', color='#e5e9ee', lw=0.8)
     ax.set_axisbelow(True)
@@ -159,7 +186,7 @@ def panel_cambios(ax, cambios, frontera, limites, titulo, subtitulo, etiquetas_f
             a_la_derecha = valor < izq + 0.78 * (der - izq)
             ax.text(valor + (1 if a_la_derecha else -1) * 0.025 * (der - izq), y + desplazamiento,
                     texto, ha='left' if a_la_derecha else 'right', va='center', fontsize=9,
-                    color=VERDE if acierto else COLOR[tipo], fontweight='bold' if acierto else 'normal',
+                    color=VERDE if acierto else COLOR_TEXTO[tipo], fontweight='bold' if acierto else 'normal',
                     zorder=4)
 
     ax.set_ylim(-0.6, n + 0.55)
@@ -172,7 +199,7 @@ def panel_cambios(ax, cambios, frontera, limites, titulo, subtitulo, etiquetas_f
     ax.text(0, 1.035, subtitulo, transform=ax.transAxes, fontsize=9.5, color=GRIS)
 
 
-def generar(perfil, cambios):
+def generar(perfiles, nombres, orden, cambios):
     aciertos, total = contar_coincidencias(cambios)
     with plt.rc_context({'font.family': ['Arial', 'DejaVu Sans'], 'svg.fonttype': 'none',
                          'svg.hashsalt': 'resumen-objetivo-v1', 'axes.edgecolor': '#c4ccd5',
@@ -185,7 +212,9 @@ def generar(perfil, cambios):
         ax_inicio = fig.add_subplot(rejilla[1])
         ax_fin = fig.add_subplot(rejilla[2])
 
-        panel_perfil(ax_perfil, perfil, cambios)
+        assert orden[0] == 1, 'se esperaba que autos fuera la clase con más entradas'
+        segunda = orden[1]
+        panel_perfil(ax_perfil, perfiles[1], cambios, perfiles[segunda], nombres[segunda])
         # Espacio para los nombres de las clases en el panel de inicio
         pos = ax_inicio.get_position()
         ax_inicio.set_position([pos.x0 + 0.085, pos.y0, pos.width - 0.085, pos.height])
@@ -210,10 +239,12 @@ def generar(perfil, cambios):
             Line2D([], [], color=COLOR['Lunes a viernes'], lw=2.4, marker='o', ms=7, label='Lunes a viernes (490 días)'),
             Line2D([], [], color=COLOR['Fin de semana'], lw=2.4, ls=(0, (5, 2.5)), marker='o', ms=7,
                    label='Fin de semana (194 días)'),
+            Line2D([], [], color='#a3adb8', lw=1.8, label=f'{nombres[segunda]} en ①, mismos estilos de línea'),
+            Patch(facecolor=PEAK_AMBOS, edgecolor='none', label='Tarifa alta (Peak)'),
             Patch(facecolor=ZONA, edgecolor='none', label='Dirección que predice el precio'),
         ]
-        fig.legend(handles=leyenda, loc='lower left', bbox_to_anchor=(0.04, 0.045), ncol=3, frameon=False,
-                   fontsize=10.5, handlelength=2.6, columnspacing=2.2)
+        fig.legend(handles=leyenda, loc='lower left', bbox_to_anchor=(0.04, 0.045), ncol=5, frameon=False,
+                   fontsize=10, handlelength=2.4, columnspacing=1.6)
         fig.text(0.045, 0.022,
                  '*Taxis y FHV: cargo por viaje igual en ambas franjas; se muestran como referencia y no cuentan en el total. '
                  f'Fuente: MTA, 684 días completos (5 ene 2025–21 nov 2026). Comparación descriptiva: no estima el efecto causal del peaje.',
@@ -229,9 +260,9 @@ def generar(perfil, cambios):
 
 
 def main():
-    perfil = cargar_perfil_autos()
+    perfiles, nombres, orden = cargar_perfiles()
     cambios = cargar_cambios()
-    aciertos, total = generar(perfil, cambios)
+    aciertos, total = generar(perfiles, nombres, orden, cambios)
     print(f'Cambios con el signo que predice el precio: {aciertos} de {total} (sin taxis/FHV).')
     print('Figura guardada en sitio/figuras/resumen_objetivo.svg y .png')
 

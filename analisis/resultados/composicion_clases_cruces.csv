@@ -1,0 +1,19 @@
+agrupacion,nombre,region,entradas_dia_lunes_a_viernes,entradas_dia_fin_de_semana,entradas_dia_todos,participacion_pct
+Clase de vehículo,"Autos, pickups y vans",,274026.83,265508.77,271610.89,56.00
+Clase de vehículo,Taxis y FHV,,184545.04,186607.47,185130.00,38.17
+Clase de vehículo,Camiones de una unidad,,21871.89,7649.77,17838.13,3.68
+Clase de vehículo,Autobuses,,9314.80,4455.73,7936.65,1.64
+Clase de vehículo,Motocicletas,,1593.07,1362.47,1527.66,0.31
+Clase de vehículo,Camiones articulados,,1202.78,523.84,1010.21,0.21
+Cruce,East 60th St,East 60th St,75442.34,69677.86,73807.38,15.22
+Cruce,FDR Drive at 60th St,FDR Drive,51472.19,48789.49,50711.30,10.45
+Cruce,Queens Midtown Tunnel,Queens,44862.28,41236.83,43834.01,9.04
+Cruce,West Side Highway at 60th St,West Side Highway,45139.38,39371.66,43503.51,8.97
+Cruce,Lincoln Tunnel,New Jersey,42825.13,44535.23,43310.16,8.93
+Cruce,Holland Tunnel,New Jersey,40897.17,42900.29,41465.30,8.55
+Cruce,Williamsburg Bridge,Brooklyn,39425.02,41361.27,39974.19,8.24
+Cruce,West 60th St,West 60th St,38237.91,33920.21,37013.30,7.63
+Cruce,Queensboro Bridge,Queens,36896.42,31551.01,35380.32,7.29
+Cruce,Manhattan Bridge,Brooklyn,28255.21,28653.37,28368.14,5.85
+Cruce,Brooklyn Bridge,Brooklyn,26653.58,26076.48,26489.90,5.46
+Cruce,Hugh L. Carey Tunnel,Brooklyn,22447.79,18034.35,21196.02,4.37
