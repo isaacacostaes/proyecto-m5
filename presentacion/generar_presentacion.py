@@ -35,7 +35,7 @@ def imagen(s,nombre,x=55,y=164,w=1170,h=490):
     s['elements'].append(dict(kind='image',path=str(ruta),x=x+(w-ancho*escala)/2,
                               y=y+(h-alto*escala)/2,w=ancho*escala,h=alto*escala,alt=s['title']))
 
-def diapositiva(titulo,kicker='Resultados descriptivos',fuente='Fuente: CSV del proyecto, MTA. Sin identificacion causal.'):
+def diapositiva(titulo,kicker='Resultados descriptivos',fuente='Fuente: CSV del proyecto, MTA. Sin identificación causal.'):
     s=dict(title=titulo,elements=[])
     rect(s,0,0,1280,9,AZUL)
     texto(s,kicker.upper(),50,28,1180,30,17,True,AZUL)
@@ -100,6 +100,7 @@ def construir_diapos():
         if e['kind']=='rect' and e['y']==420 and e['h']==420:e['h']=190
         if e['kind']=='text' and e['y']==448:e['size']=25;e['h']=42
         if e['kind']=='text' and e['y']==540:e['y']=500;e['h']=100;e['size']=23
+    texto(s,'Isaac Lucio Acosta Estrada',58,632,1140,30,20)
     diapos.append(s)
     s=diapositiva('Qué mide la MTA y qué contiene la muestra','Datos y fuente',
                  'MTA: MTA Congestion Relief Zone Vehicle Entries: Beginning 2025 · data.ny.gov/d/t6yz-b64h')
