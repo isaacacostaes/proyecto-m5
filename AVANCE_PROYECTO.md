@@ -255,3 +255,12 @@ Se creó una presentación de 16 diapositivas en PowerPoint editable, PDF y HTML
 Para reproducir las figuras y la página: `python analisis/reproducir_perfiles.py`. Después, `python presentacion/generar_presentacion.py` actualiza la presentación. El PowerPoint se genera con biblioteca estándar; PDF y captura SVG usan Playwright/Edge disponibles localmente. No se instalaron programas.
 
 La entrega se comprueba con las relaciones y XML del PPTX, la cantidad de páginas del PDF, la carga de figuras y enlaces, el orden de las secciones y la ausencia de texto recortado en las diapositivas. Se conserva respaldo de los archivos sustituidos.
+
+
+## Integración del paquete de revisión del 4 de diciembre de 2026
+
+Se integró el paquete `cambios_para_codex`: gráfica `resumen_objetivo` como figura principal; secuencia pregunta, resumen, modelo, datos, resultados, evaluación, límites, conclusiones personales, presentación y fuentes; cuatro diapositivas como presentación vigente. El cálculo se integra después del análisis y antes del sitio y reproduce 5 coincidencias de 20 signos entre cinco clases del régimen general, excluyendo taxis/FHV. El conteo no se interpreta como prueba estadística de impacto.
+
+La tabla de tres horas pasa a complemento desplegable, la matriz anterior queda fuera del flujo, y los cruces se reúnen en un desplegable. Se corrige el cero negativo en la tabla de cruces. Las explicaciones largas de límites se concentran en una sola sección.
+
+El usuario confirmó a Isaac Lucio Acosta Estrada como único integrante, corrigiendo la referencia del paquete a dos compañeros. Se actualizó el sitio, la especificación y la autoría de la presentación corta. No se redactaron la bitácora ni las conclusiones personales de la página. La versión larga se conserva sin enlaces y con la corrección de «Sin identificación».

@@ -1,6 +1,6 @@
 # Especificación del proyecto
 
-**Nombre:** pendiente de confirmar. **Fecha:** 30/11/2026.
+**Nombre:** Isaac Lucio Acosta Estrada (integrante único). **Fecha:** 30/11/2026.
 **Estado:** borrador elaborado con Codex a petición del estudiante; sujeto a revisión.
 
 ## 1. Pregunta

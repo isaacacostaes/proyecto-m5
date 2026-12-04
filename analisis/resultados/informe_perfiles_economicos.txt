@@ -55,7 +55,7 @@ Williamsburg Bridge | Lunes a viernes | Inicio Peak | 702.54 | 829.14 | +126.61 
 Brooklyn Bridge | Lunes a viernes | Fin Peak | 519.73 | 689.37 | +169.63 | +32.64%
 East 60th St | Lunes a viernes | Fin Peak | 1,105.69 | 1,232.56 | +126.88 | +11.48%
 FDR Drive at 60th St | Lunes a viernes | Fin Peak | 1,273.72 | 1,285.33 | +11.61 | +0.91%
-Holland Tunnel | Lunes a viernes | Fin Peak | 1,060.61 | 1,060.56 | -0.04 | -0.00%
+Holland Tunnel | Lunes a viernes | Fin Peak | 1,060.61 | 1,060.56 | -0.04 | 0.00%
 Hugh L. Carey Tunnel | Lunes a viernes | Fin Peak | 506.69 | 402.03 | -104.66 | -20.66%
 Lincoln Tunnel | Lunes a viernes | Fin Peak | 955.74 | 962.84 | +7.11 | +0.74%
 Manhattan Bridge | Lunes a viernes | Fin Peak | 580.44 | 734.20 | +153.77 | +26.49%

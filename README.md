@@ -67,3 +67,8 @@ El código vive en tu repositorio de GitHub. En Vercel, importa el repositorio y
 ## Presentación
 
 La carpeta `presentacion/` contiene el PowerPoint editable, el PDF y una versión HTML autónoma. El sitio ofrece las mismas descargas. Después de reproducir el análisis, actualiza la presentación con `python presentacion/generar_presentacion.py`. El generador no descarga datos ni instala programas; usa biblioteca estándar para PPTX y Playwright/Edge del entorno para PDF y captura de SVG.
+
+
+## Presentación vigente y autor
+
+Integrante único: Isaac Lucio Acosta Estrada. La presentación vigente tiene cuatro diapositivas y está en `presentacion/corta/`, con copias en las descargas del sitio. La versión larga se conserva como material anterior, sin enlaces en la página principal. `python analisis/reproducir_perfiles.py` genera la gráfica `resumen_objetivo` y la página con el nuevo orden; imprime 5 de 20 coincidencias de signo, excluyendo taxis/FHV.

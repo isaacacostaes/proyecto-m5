@@ -24,7 +24,10 @@ def nivel(valor):
 
 
 def cambio(valor):
-    return 'Sin base' if valor == '' else f'{float(valor):+.2f}%'
+    if valor == '':
+        return 'Sin base'
+    redondeado = round(float(valor), 2)
+    return '0.00%' if redondeado == 0 else f'{redondeado:+.2f}%'
 
 
 def tabla(encabezados, filas, titulo):
