@@ -1,4 +1,4 @@
-"""Añade el nombre confirmado sin rehacer las cuatro diapositivas recibidas."""
+"""Añade el nombre confirmado sin rehacer las cinco diapositivas recibidas."""
 from pathlib import Path
 import io
 import shutil
@@ -25,7 +25,7 @@ def main():
         from ooxml_presentacion import texto
         arbol=slide.find(f'{{{P}}}cSld/{{{P}}}spTree')
         ids=[int(e.attrib['id']) for e in slide.iter(f'{{{P}}}cNvPr')]
-        bloque=texto(dict(text=AUTOR,x=50,y=640,w=1120,h=28,size=20,bold=False,color='#172d43'),max(ids)+1)
+        bloque=texto(dict(text=AUTOR,x=57,y=655,w=1120,h=24,size=18,bold=False,color='#172d43'),max(ids)+1)
         nodo=ET.fromstring(f'<root xmlns:p="{P}" xmlns:a="{A}" xmlns:r="{R}">{bloque}</root>')[0]
         arbol.append(nodo)
         archivos['ppt/slides/slide1.xml']=ET.tostring(slide,encoding='utf-8',xml_declaration=True)
@@ -40,7 +40,7 @@ def main():
         for nombre,datos in archivos.items():z.writestr(nombre,datos)
     pdf=carpeta/'presentacion_congestion_corta.pdf'
     reader=PdfReader(io.BytesIO(pdf.read_bytes()))
-    assert len(reader.pages)==4
+    assert len(reader.pages)==5
     if AUTOR not in reader.pages[0].extract_text():
         p=reader.pages[0]
         overlay=PdfWriter();pagina=overlay.add_blank_page(width=float(p.mediabox.width),height=float(p.mediabox.height))
@@ -48,7 +48,7 @@ def main():
         pagina[NameObject('/Resources')]=DictionaryObject({NameObject('/Font'):DictionaryObject({NameObject('/FNombre'):fuente})})
         escala=float(p.mediabox.width)/1280
         flujo=DecodedStreamObject()
-        flujo.set_data(f'q BT /FNombre {20*escala:.3f} Tf 0.09 0.18 0.26 rg {50*escala:.3f} {float(p.mediabox.height)-655*escala:.3f} Td ({AUTOR}) Tj ET Q'.encode('ascii'))
+        flujo.set_data(f'q BT /FNombre {18*escala:.3f} Tf 0.09 0.18 0.26 rg {57*escala:.3f} {float(p.mediabox.height)-669*escala:.3f} Td ({AUTOR}) Tj ET Q'.encode('ascii'))
         pagina[NameObject('/Contents')]=flujo
         p.merge_page(pagina)
     writer=PdfWriter()
@@ -57,6 +57,6 @@ def main():
     with pdf.open('wb') as f:writer.write(f)
     for ext in ['pptx','pdf']:
         shutil.copy2(carpeta/f'presentacion_congestion_corta.{ext}',RAIZ/f'sitio/descargas/presentacion_congestion_corta.{ext}')
-    print('Presentacion corta: 4 diapositivas. Autor:',AUTOR)
+    print('Presentacion corta: 5 diapositivas. Autor:',AUTOR)
 
 if __name__=='__main__':main()
