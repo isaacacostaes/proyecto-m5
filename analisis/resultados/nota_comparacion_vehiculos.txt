@@ -1,0 +1,18 @@
+COMPARACION VISUAL DE VEHICULOS Y PUENTE CON EXTERNALIDADES
+Fuente: cambios_por_vehiculo.csv y sensibilidad_dos_horas.csv.
+Se conservan muestra, ponderacion, fronteras y metricas de la especificacion.
+24 cambios de una hora dibujados; 24 cambios de dos horas en el CSV descargable.
+Los 48 cambios se comprueban contra los perfiles horarios de las seis clases.
+Escala inicio: -60 a 460%; escala fin: -22 a 15%. Iguales entre tipos de dia.
+Las escalas por columna difieren expresamente. No son elasticidades ni efectos causales.
+Puntos huecos: taxis/FHV, cuyo regimen inscrito no cambia entre franjas.
+Lunes a viernes: al iniciar Peak aumentan 6 de las 6 clases.
+Fin de semana: al iniciar Peak aumentan 4 de las 6 clases. Disminuyen camiones de una unidad y camiones articulados.
+
+PUENTE ECONOMICO
+Costo privado + dano marginal externo = costo marginal social.
+Impuesto ideal t*=D'(Q*) bajo los supuestos del modelo del curso.
+Entradas no miden retrasos ni dano externo por clase. No se estima el peaje optimo.
+Las conclusiones personales siguen reservadas al estudiante.
+
+Reproduccion: python analisis/reproducir_perfiles.py

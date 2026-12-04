@@ -5,6 +5,7 @@ from pathlib import Path
 import shutil
 from perfiles_economicos import integrar_perfiles
 from grafica_explicativa import insertar_grafica
+from comparar_vehiculos import integrar_comparacion_vehiculos
 
 RAIZ = Path(__file__).resolve().parents[1]
 
@@ -150,6 +151,7 @@ def main():
     assert "@FILAS@" not in pagina
     pagina = integrar_perfiles(pagina, RAIZ)
     pagina = insertar_grafica(pagina, RAIZ)
+    pagina = integrar_comparacion_vehiculos(pagina, RAIZ)
     (sitio / "index.html").write_text(pagina, encoding="utf-8")
     print("Generados: sitio/index.html, figura SVG y CSV descargable.")
 

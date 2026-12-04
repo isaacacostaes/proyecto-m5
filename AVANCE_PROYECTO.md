@@ -232,3 +232,13 @@ La figura reutiliza los perfiles y comparaciones ya definidos en la especificaci
 Se consultaron la ficha editorial y la presentación pública del autor de *Better Data Visualizations* (Schwabish, 2021), además del artículo de Sarah Leo *Mistakes, we’ve drawn a few* (2019), publicado por The Economist en Medium. Se aplicaron anotaciones integradas, colores con función explícita, escalas comunes y jerarquía del contenido. No se afirma haber consultado el texto integral del libro. Las referencias y decisiones aparecen en `analisis/resultados/nota_diseno_grafica_explicativa.txt` y en un desplegable del sitio.
 
 La gráfica distingue el perfil observado de una respuesta causal al peaje. La prueba local revisó ocho comparaciones reproducibles, las descargas, todas las imágenes, los enlaces internos y el diseño en escritorio, tableta y móviles de 390 y 320 píxeles. Las conclusiones personales y la bitácora siguen reservadas al estudiante.
+
+## Actualización del 4 de diciembre de 2026: comparación visible de las seis clases
+
+A petición del estudiante se añadieron dos gráficas conjuntas, una por tipo de día. Cada una compara las seis clases mediante puntos y etiquetas directas, con columnas para inicio y fin de Peak. Las escalas son distintas entre columnas para conservar legibilidad, pero cada columna mantiene la misma escala entre ambos tipos de día. Los taxis/FHV se distinguen con puntos huecos y una aclaración de su régimen inscrito por viaje.
+
+Los seis perfiles horarios individuales permanecen en un desplegable, al igual que las tablas completas. La figura de autos conserva el día completo como contexto. La comparación conjunta utiliza las 24 variaciones de una hora ya definidas; el CSV descargable añade niveles, diferencias absolutas y las 24 variaciones de dos horas. No se normalizaron perfiles ni se estimaron elasticidades.
+
+`analisis/comparar_vehiculos.py` comprueba los 48 cambios contra los perfiles horarios y se integra al generador habitual. Se añadió un puente explicativo entre costo privado, demoras impuestas a terceros y costo marginal social, y el impuesto ideal t* = D′(Q*). Se aclara que las entradas no miden el daño externo por clase ni identifican el peaje óptimo.
+
+Las nuevas figuras se verificaron en escritorio, tableta y celulares de 390 y 320 píxeles, junto con los desplegables, las descargas y los enlaces internos. Los datos originales y las conclusiones personales no se modificaron.
