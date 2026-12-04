@@ -53,4 +53,12 @@ Puedes usar Claude Code (`claude`), Codex (`codex`) o Antigravity (`agy`). Ábre
 
 ## Publicación
 
+Para reproducir el análisis completo y la página de perfiles con los datos locales:
+
+```powershell
+python analisis/reproducir_perfiles.py
+```
+
+Este comando valida los datos y genera los perfiles horarios de las seis clases de vehículos y sus combinaciones con los doce cruces, las comparaciones de una y dos horas, las tablas y el sitio estático. No descarga datos. La página mantiene separadas las asociaciones descriptivas y la discusión teórica del impuesto pigouviano; las conclusiones personales y la bitácora corresponden al estudiante.
+
 El código vive en tu repositorio de GitHub. En Vercel, importa el repositorio y pon `sitio` como directorio raíz. Cada cambio que subas a GitHub actualiza la página.

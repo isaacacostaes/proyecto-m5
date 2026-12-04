@@ -1,0 +1,577 @@
+﻿tipo_dia,hour_of_day,cruce_id,promedio_entradas,dias_observados,detection_group,detection_region
+Fin de semana,0,1,1060.95876289,194,Brooklyn Bridge,Brooklyn
+Fin de semana,0,2,3040.15463918,194,East 60th St,East 60th St
+Fin de semana,0,3,1627.19072165,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,0,4,1372.94329897,194,Holland Tunnel,New Jersey
+Fin de semana,0,5,294.77319588,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,0,6,1307.86597938,194,Lincoln Tunnel,New Jersey
+Fin de semana,0,7,1289.88144330,194,Manhattan Bridge,Brooklyn
+Fin de semana,0,8,1312.81443299,194,Queens Midtown Tunnel,Queens
+Fin de semana,0,9,829.16494845,194,Queensboro Bridge,Queens
+Fin de semana,0,10,1293.15979381,194,West 60th St,West 60th St
+Fin de semana,0,11,1079.14432990,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,0,12,1727.12371134,194,Williamsburg Bridge,Brooklyn
+Fin de semana,1,1,934.46391753,194,Brooklyn Bridge,Brooklyn
+Fin de semana,1,2,2489.69587629,194,East 60th St,East 60th St
+Fin de semana,1,3,1292.11340206,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,1,4,1142.31443299,194,Holland Tunnel,New Jersey
+Fin de semana,1,5,172.74226804,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,1,6,904.17525773,194,Lincoln Tunnel,New Jersey
+Fin de semana,1,7,1217.01546392,194,Manhattan Bridge,Brooklyn
+Fin de semana,1,8,892.13917526,194,Queens Midtown Tunnel,Queens
+Fin de semana,1,9,685.04639175,194,Queensboro Bridge,Queens
+Fin de semana,1,10,1080.67525773,194,West 60th St,West 60th St
+Fin de semana,1,11,889.27835052,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,1,12,1571.95876289,194,Williamsburg Bridge,Brooklyn
+Fin de semana,2,1,702.51546392,194,Brooklyn Bridge,Brooklyn
+Fin de semana,2,2,1944.48969072,194,East 60th St,East 60th St
+Fin de semana,2,3,966.15463918,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,2,4,902.48453608,194,Holland Tunnel,New Jersey
+Fin de semana,2,5,96.82474227,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,2,6,635.89175258,194,Lincoln Tunnel,New Jersey
+Fin de semana,2,7,899.91237113,194,Manhattan Bridge,Brooklyn
+Fin de semana,2,8,617.61855670,194,Queens Midtown Tunnel,Queens
+Fin de semana,2,9,544.38659794,194,Queensboro Bridge,Queens
+Fin de semana,2,10,852.12371134,194,West 60th St,West 60th St
+Fin de semana,2,11,660.60824742,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,2,12,1242.39690722,194,Williamsburg Bridge,Brooklyn
+Fin de semana,3,1,572.10824742,194,Brooklyn Bridge,Brooklyn
+Fin de semana,3,2,1472.78350515,194,East 60th St,East 60th St
+Fin de semana,3,3,734.62371134,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,3,4,765.95360825,194,Holland Tunnel,New Jersey
+Fin de semana,3,5,70.89690722,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,3,6,519.02577320,194,Lincoln Tunnel,New Jersey
+Fin de semana,3,7,651.80927835,194,Manhattan Bridge,Brooklyn
+Fin de semana,3,8,513.69072165,194,Queens Midtown Tunnel,Queens
+Fin de semana,3,9,500.90206186,194,Queensboro Bridge,Queens
+Fin de semana,3,10,628.76804124,194,West 60th St,West 60th St
+Fin de semana,3,11,508.45360825,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,3,12,1052.54123711,194,Williamsburg Bridge,Brooklyn
+Fin de semana,4,1,604.56701031,194,Brooklyn Bridge,Brooklyn
+Fin de semana,4,2,1226.26804124,194,East 60th St,East 60th St
+Fin de semana,4,3,688.21649485,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,4,4,766.88144330,194,Holland Tunnel,New Jersey
+Fin de semana,4,5,96.49484536,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,4,6,594.04123711,194,Lincoln Tunnel,New Jersey
+Fin de semana,4,7,551.05670103,194,Manhattan Bridge,Brooklyn
+Fin de semana,4,8,529.01030928,194,Queens Midtown Tunnel,Queens
+Fin de semana,4,9,641.28350515,194,Queensboro Bridge,Queens
+Fin de semana,4,10,460.57216495,194,West 60th St,West 60th St
+Fin de semana,4,11,518.62886598,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,4,12,1075.28350515,194,Williamsburg Bridge,Brooklyn
+Fin de semana,5,1,750.00515464,194,Brooklyn Bridge,Brooklyn
+Fin de semana,5,2,1154.14432990,194,East 60th St,East 60th St
+Fin de semana,5,3,846.36597938,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,5,4,984.37628866,194,Holland Tunnel,New Jersey
+Fin de semana,5,5,174.27319588,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,5,6,874.74226804,194,Lincoln Tunnel,New Jersey
+Fin de semana,5,7,553.74742268,194,Manhattan Bridge,Brooklyn
+Fin de semana,5,8,675.53092784,194,Queens Midtown Tunnel,Queens
+Fin de semana,5,9,928.76804124,194,Queensboro Bridge,Queens
+Fin de semana,5,10,414.25257732,194,West 60th St,West 60th St
+Fin de semana,5,11,727.44329897,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,5,12,1175.48969072,194,Williamsburg Bridge,Brooklyn
+Fin de semana,6,1,1059.17525773,194,Brooklyn Bridge,Brooklyn
+Fin de semana,6,2,1541.23711340,194,East 60th St,East 60th St
+Fin de semana,6,3,1510.20103093,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,6,4,1320.70103093,194,Holland Tunnel,New Jersey
+Fin de semana,6,5,423.14948454,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,6,6,1362.92783505,194,Lincoln Tunnel,New Jersey
+Fin de semana,6,7,808.02577320,194,Manhattan Bridge,Brooklyn
+Fin de semana,6,8,1198.39690722,194,Queens Midtown Tunnel,Queens
+Fin de semana,6,9,1373.51030928,194,Queensboro Bridge,Queens
+Fin de semana,6,10,546.16494845,194,West 60th St,West 60th St
+Fin de semana,6,11,1206.61340206,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,6,12,1560.24226804,194,Williamsburg Bridge,Brooklyn
+Fin de semana,7,1,1101.10309278,194,Brooklyn Bridge,Brooklyn
+Fin de semana,7,2,2148.46391753,194,East 60th St,East 60th St
+Fin de semana,7,3,1661.98453608,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,7,4,1525.05670103,194,Holland Tunnel,New Jersey
+Fin de semana,7,5,555.66494845,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,7,6,1346.92268041,194,Lincoln Tunnel,New Jersey
+Fin de semana,7,7,1033.57216495,194,Manhattan Bridge,Brooklyn
+Fin de semana,7,8,1323.72680412,194,Queens Midtown Tunnel,Queens
+Fin de semana,7,9,1488.43814433,194,Queensboro Bridge,Queens
+Fin de semana,7,10,817.72680412,194,West 60th St,West 60th St
+Fin de semana,7,11,1262.40206186,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,7,12,1748.61855670,194,Williamsburg Bridge,Brooklyn
+Fin de semana,8,1,1192.43298969,194,Brooklyn Bridge,Brooklyn
+Fin de semana,8,2,2507.11340206,194,East 60th St,East 60th St
+Fin de semana,8,3,1979.62371134,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,8,4,1892.54639175,194,Holland Tunnel,New Jersey
+Fin de semana,8,5,765.92783505,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,8,6,1605.60824742,194,Lincoln Tunnel,New Jersey
+Fin de semana,8,7,1421.18041237,194,Manhattan Bridge,Brooklyn
+Fin de semana,8,8,1616.37113402,194,Queens Midtown Tunnel,Queens
+Fin de semana,8,9,1638.77835052,194,Queensboro Bridge,Queens
+Fin de semana,8,10,1126.92268041,194,West 60th St,West 60th St
+Fin de semana,8,11,1562.84536082,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,8,12,2018.59793814,194,Williamsburg Bridge,Brooklyn
+Fin de semana,9,1,1140.34536082,194,Brooklyn Bridge,Brooklyn
+Fin de semana,9,2,2614.49484536,194,East 60th St,East 60th St
+Fin de semana,9,3,2145.67010309,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,9,4,2063.97938144,194,Holland Tunnel,New Jersey
+Fin de semana,9,5,923.12886598,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,9,6,1869.58762887,194,Lincoln Tunnel,New Jersey
+Fin de semana,9,7,1380.62371134,194,Manhattan Bridge,Brooklyn
+Fin de semana,9,8,1880.49484536,194,Queens Midtown Tunnel,Queens
+Fin de semana,9,9,1546.32989691,194,Queensboro Bridge,Queens
+Fin de semana,9,10,1374.58762887,194,West 60th St,West 60th St
+Fin de semana,9,11,1732.01546392,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,9,12,1842.94845361,194,Williamsburg Bridge,Brooklyn
+Fin de semana,10,1,1197.97938144,194,Brooklyn Bridge,Brooklyn
+Fin de semana,10,2,2961.84536082,194,East 60th St,East 60th St
+Fin de semana,10,3,2492.47422680,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,10,4,2241.11855670,194,Holland Tunnel,New Jersey
+Fin de semana,10,5,1057.65979381,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,10,6,2262.65463918,194,Lincoln Tunnel,New Jersey
+Fin de semana,10,7,1454.15979381,194,Manhattan Bridge,Brooklyn
+Fin de semana,10,8,2161.64432990,194,Queens Midtown Tunnel,Queens
+Fin de semana,10,9,1603.90721649,194,Queensboro Bridge,Queens
+Fin de semana,10,10,1604.75773196,194,West 60th St,West 60th St
+Fin de semana,10,11,1969.84536082,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,10,12,1946.64948454,194,Williamsburg Bridge,Brooklyn
+Fin de semana,11,1,1244.79381443,194,Brooklyn Bridge,Brooklyn
+Fin de semana,11,2,3197.43298969,194,East 60th St,East 60th St
+Fin de semana,11,3,2686.59278351,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,11,4,2298.25773196,194,Holland Tunnel,New Jersey
+Fin de semana,11,5,1118.84536082,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,11,6,2585.89175258,194,Lincoln Tunnel,New Jersey
+Fin de semana,11,7,1480.58247423,194,Manhattan Bridge,Brooklyn
+Fin de semana,11,8,2302.81958763,194,Queens Midtown Tunnel,Queens
+Fin de semana,11,9,1654.76804124,194,Queensboro Bridge,Queens
+Fin de semana,11,10,1752.29896907,194,West 60th St,West 60th St
+Fin de semana,11,11,2228.46391753,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,11,12,1951.12371134,194,Williamsburg Bridge,Brooklyn
+Fin de semana,12,1,1259.55154639,194,Brooklyn Bridge,Brooklyn
+Fin de semana,12,2,3331.13402062,194,East 60th St,East 60th St
+Fin de semana,12,3,2722.06701031,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,12,4,2305.40721649,194,Holland Tunnel,New Jersey
+Fin de semana,12,5,1173.87628866,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,12,6,2667.20103093,194,Lincoln Tunnel,New Jersey
+Fin de semana,12,7,1424.34020619,194,Manhattan Bridge,Brooklyn
+Fin de semana,12,8,2333.00515464,194,Queens Midtown Tunnel,Queens
+Fin de semana,12,9,1716.73711340,194,Queensboro Bridge,Queens
+Fin de semana,12,10,1842.38659794,194,West 60th St,West 60th St
+Fin de semana,12,11,2422.75257732,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,12,12,1928.30412371,194,Williamsburg Bridge,Brooklyn
+Fin de semana,13,1,1283.31443299,194,Brooklyn Bridge,Brooklyn
+Fin de semana,13,2,3419.11855670,194,East 60th St,East 60th St
+Fin de semana,13,3,2749.82989691,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,13,4,2313.50515464,194,Holland Tunnel,New Jersey
+Fin de semana,13,5,1228.11855670,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,13,6,2647.37113402,194,Lincoln Tunnel,New Jersey
+Fin de semana,13,7,1402.35051546,194,Manhattan Bridge,Brooklyn
+Fin de semana,13,8,2353.62371134,194,Queens Midtown Tunnel,Queens
+Fin de semana,13,9,1804.92783505,194,Queensboro Bridge,Queens
+Fin de semana,13,10,1948.87113402,194,West 60th St,West 60th St
+Fin de semana,13,11,2486.94329897,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,13,12,1936.56701031,194,Williamsburg Bridge,Brooklyn
+Fin de semana,14,1,1299.40721649,194,Brooklyn Bridge,Brooklyn
+Fin de semana,14,2,3655.41752577,194,East 60th St,East 60th St
+Fin de semana,14,3,2733.69587629,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,14,4,2304.76804124,194,Holland Tunnel,New Jersey
+Fin de semana,14,5,1237.72680412,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,14,6,2627.14432990,194,Lincoln Tunnel,New Jersey
+Fin de semana,14,7,1413.27835052,194,Manhattan Bridge,Brooklyn
+Fin de semana,14,8,2397.27319588,194,Queens Midtown Tunnel,Queens
+Fin de semana,14,9,1931.18556701,194,Queensboro Bridge,Queens
+Fin de semana,14,10,1979.17525773,194,West 60th St,West 60th St
+Fin de semana,14,11,2467.24742268,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,14,12,1987.46907216,194,Williamsburg Bridge,Brooklyn
+Fin de semana,15,1,1286.35567010,194,Brooklyn Bridge,Brooklyn
+Fin de semana,15,2,3966.18041237,194,East 60th St,East 60th St
+Fin de semana,15,3,2676.06701031,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,15,4,2277.86082474,194,Holland Tunnel,New Jersey
+Fin de semana,15,5,1228.37628866,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,15,6,2632.79381443,194,Lincoln Tunnel,New Jersey
+Fin de semana,15,7,1409.69587629,194,Manhattan Bridge,Brooklyn
+Fin de semana,15,8,2412.74226804,194,Queens Midtown Tunnel,Queens
+Fin de semana,15,9,1890.32474227,194,Queensboro Bridge,Queens
+Fin de semana,15,10,2018.76288660,194,West 60th St,West 60th St
+Fin de semana,15,11,2402.09278351,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,15,12,1960.05154639,194,Williamsburg Bridge,Brooklyn
+Fin de semana,16,1,1265.10309278,194,Brooklyn Bridge,Brooklyn
+Fin de semana,16,2,4071.55670103,194,East 60th St,East 60th St
+Fin de semana,16,3,2640.48969072,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,16,4,2299.89690722,194,Holland Tunnel,New Jersey
+Fin de semana,16,5,1213.84536082,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,16,6,2677.87113402,194,Lincoln Tunnel,New Jersey
+Fin de semana,16,7,1363.99484536,194,Manhattan Bridge,Brooklyn
+Fin de semana,16,8,2419.56701031,194,Queens Midtown Tunnel,Queens
+Fin de semana,16,9,1770.40206186,194,Queensboro Bridge,Queens
+Fin de semana,16,10,2052.39690722,194,West 60th St,West 60th St
+Fin de semana,16,11,2399.92783505,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,16,12,1915.25257732,194,Williamsburg Bridge,Brooklyn
+Fin de semana,17,1,1217.57216495,194,Brooklyn Bridge,Brooklyn
+Fin de semana,17,2,4002.59793814,194,East 60th St,East 60th St
+Fin de semana,17,3,2641.92268041,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,17,4,2306.91237113,194,Holland Tunnel,New Jersey
+Fin de semana,17,5,1191.82989691,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,17,6,2675.50515464,194,Lincoln Tunnel,New Jersey
+Fin de semana,17,7,1356.01546392,194,Manhattan Bridge,Brooklyn
+Fin de semana,17,8,2416.56701031,194,Queens Midtown Tunnel,Queens
+Fin de semana,17,9,1679.82474227,194,Queensboro Bridge,Queens
+Fin de semana,17,10,2032.97938144,194,West 60th St,West 60th St
+Fin de semana,17,11,2420.90721649,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,17,12,1898.95876289,194,Williamsburg Bridge,Brooklyn
+Fin de semana,18,1,1210.28865979,194,Brooklyn Bridge,Brooklyn
+Fin de semana,18,2,3938.28865979,194,East 60th St,East 60th St
+Fin de semana,18,3,2645.34536082,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,18,4,2285.62886598,194,Holland Tunnel,New Jersey
+Fin de semana,18,5,1168.56701031,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,18,6,2653.70103093,194,Lincoln Tunnel,New Jersey
+Fin de semana,18,7,1371.63402062,194,Manhattan Bridge,Brooklyn
+Fin de semana,18,8,2380.19072165,194,Queens Midtown Tunnel,Queens
+Fin de semana,18,9,1588.30412371,194,Queensboro Bridge,Queens
+Fin de semana,18,10,2005.82989691,194,West 60th St,West 60th St
+Fin de semana,18,11,2328.44329897,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,18,12,1906.86082474,194,Williamsburg Bridge,Brooklyn
+Fin de semana,19,1,1167.40206186,194,Brooklyn Bridge,Brooklyn
+Fin de semana,19,2,3779.65979381,194,East 60th St,East 60th St
+Fin de semana,19,3,2488.92268041,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,19,4,2190.84536082,194,Holland Tunnel,New Jersey
+Fin de semana,19,5,1038.30927835,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,19,6,2486.69072165,194,Lincoln Tunnel,New Jersey
+Fin de semana,19,7,1298.71134021,194,Manhattan Bridge,Brooklyn
+Fin de semana,19,8,2214.62886598,194,Queens Midtown Tunnel,Queens
+Fin de semana,19,9,1370.12371134,194,Queensboro Bridge,Queens
+Fin de semana,19,10,1934.45360825,194,West 60th St,West 60th St
+Fin de semana,19,11,2051.90721649,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,19,12,1850.25257732,194,Williamsburg Bridge,Brooklyn
+Fin de semana,20,1,1096.82474227,194,Brooklyn Bridge,Brooklyn
+Fin de semana,20,2,3452.75773196,194,East 60th St,East 60th St
+Fin de semana,20,3,2338.24742268,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,20,4,2046.34020619,194,Holland Tunnel,New Jersey
+Fin de semana,20,5,882.06701031,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,20,6,2239.64432990,194,Lincoln Tunnel,New Jersey
+Fin de semana,20,7,1204.15463918,194,Manhattan Bridge,Brooklyn
+Fin de semana,20,8,2047.42268041,194,Queens Midtown Tunnel,Queens
+Fin de semana,20,9,1151.79896907,194,Queensboro Bridge,Queens
+Fin de semana,20,10,1670.18556701,194,West 60th St,West 60th St
+Fin de semana,20,11,1694.92268041,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,20,12,1794.96907216,194,Williamsburg Bridge,Brooklyn
+Fin de semana,21,1,1208.13402062,194,Brooklyn Bridge,Brooklyn
+Fin de semana,21,2,3440.10309278,194,East 60th St,East 60th St
+Fin de semana,21,3,2343.50000000,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,21,4,2009.79381443,194,Holland Tunnel,New Jersey
+Fin de semana,21,5,774.89175258,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,21,6,2112.23711340,194,Lincoln Tunnel,New Jersey
+Fin de semana,21,7,1349.96907216,194,Manhattan Bridge,Brooklyn
+Fin de semana,21,8,1929.17525773,194,Queens Midtown Tunnel,Queens
+Fin de semana,21,9,1213.43814433,194,Queensboro Bridge,Queens
+Fin de semana,21,10,1630.20103093,194,West 60th St,West 60th St
+Fin de semana,21,11,1644.92268041,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,21,12,1883.51546392,194,Williamsburg Bridge,Brooklyn
+Fin de semana,22,1,1172.76288660,194,Brooklyn Bridge,Brooklyn
+Fin de semana,22,2,3337.44329897,194,East 60th St,East 60th St
+Fin de semana,22,3,2240.18556701,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,22,4,1868.72164948,194,Holland Tunnel,New Jersey
+Fin de semana,22,5,658.10824742,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,22,6,1854.30412371,194,Lincoln Tunnel,New Jersey
+Fin de semana,22,7,1247.25257732,194,Manhattan Bridge,Brooklyn
+Fin de semana,22,8,1807.15979381,194,Queens Midtown Tunnel,Queens
+Fin de semana,22,9,1128.91752577,194,Queensboro Bridge,Queens
+Fin de semana,22,10,1569.48453608,194,West 60th St,West 60th St
+Fin de semana,22,11,1525.08762887,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,22,12,1807.16494845,194,Williamsburg Bridge,Brooklyn
+Fin de semana,23,1,1049.31958763,194,Brooklyn Bridge,Brooklyn
+Fin de semana,23,2,2985.47422680,194,East 60th St,East 60th St
+Fin de semana,23,3,1938.00515464,194,FDR Drive at 60th St,FDR Drive
+Fin de semana,23,4,1414.00000000,194,Holland Tunnel,New Jersey
+Fin de semana,23,5,488.25257732,194,Hugh L. Carey Tunnel,Brooklyn
+Fin de semana,23,6,1391.43298969,194,Lincoln Tunnel,New Jersey
+Fin de semana,23,7,1070.40721649,194,Manhattan Bridge,Brooklyn
+Fin de semana,23,8,1501.21649485,194,Queens Midtown Tunnel,Queens
+Fin de semana,23,9,869.74226804,194,Queensboro Bridge,Queens
+Fin de semana,23,10,1283.47422680,194,West 60th St,West 60th St
+Fin de semana,23,11,1180.76288660,194,West Side Highway at 60th St,West Side Highway
+Fin de semana,23,12,1578.93298969,194,Williamsburg Bridge,Brooklyn
+Lunes a viernes,0,1,637.19795918,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,0,2,2185.53877551,490,East 60th St,East 60th St
+Lunes a viernes,0,3,847.90408163,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,0,4,801.73469388,490,Holland Tunnel,New Jersey
+Lunes a viernes,0,5,117.85714286,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,0,6,896.71224490,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,0,7,694.39591837,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,0,8,804.45918367,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,0,9,620.93265306,490,Queensboro Bridge,Queens
+Lunes a viernes,0,10,872.76326531,490,West 60th St,West 60th St
+Lunes a viernes,0,11,631.57551020,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,0,12,1109.59795918,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,1,1,421.45714286,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,1,2,1404.06122449,490,East 60th St,East 60th St
+Lunes a viernes,1,3,529.93673469,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,1,4,588.75918367,490,Holland Tunnel,New Jersey
+Lunes a viernes,1,5,63.49591837,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,1,6,549.36122449,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,1,7,470.58571429,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,1,8,435.35102041,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,1,9,467.61224490,490,Queensboro Bridge,Queens
+Lunes a viernes,1,10,548.37551020,490,West 60th St,West 60th St
+Lunes a viernes,1,11,419.08571429,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,1,12,810.23061224,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,2,1,299.94693878,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,2,2,967.27755102,490,East 60th St,East 60th St
+Lunes a viernes,2,3,373.12653061,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,2,4,423.07346939,490,Holland Tunnel,New Jersey
+Lunes a viernes,2,5,38.07551020,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,2,6,413.25918367,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,2,7,327.39795918,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,2,8,246.87959184,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,2,9,413.18979592,490,Queensboro Bridge,Queens
+Lunes a viernes,2,10,357.37142857,490,West 60th St,West 60th St
+Lunes a viernes,2,11,310.41224490,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,2,12,593.06734694,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,3,1,332.48979592,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,3,2,894.96326531,490,East 60th St,East 60th St
+Lunes a viernes,3,3,363.23877551,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,3,4,417.57959184,490,Holland Tunnel,New Jersey
+Lunes a viernes,3,5,45.67346939,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,3,6,437.98775510,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,3,7,306.81632653,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,3,8,233.45510204,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,3,9,515.11632653,490,Queensboro Bridge,Queens
+Lunes a viernes,3,10,276.07959184,490,West 60th St,West 60th St
+Lunes a viernes,3,11,322.31632653,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,3,12,589.71632653,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,4,1,765.50204082,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,4,2,1275.63061224,490,East 60th St,East 60th St
+Lunes a viernes,4,3,837.79183673,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,4,4,890.90408163,490,Holland Tunnel,New Jersey
+Lunes a viernes,4,5,134.94489796,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,4,6,968.12244898,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,4,7,505.65306122,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,4,8,475.94897959,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,4,9,953.98571429,490,Queensboro Bridge,Queens
+Lunes a viernes,4,10,325.41836735,490,West 60th St,West 60th St
+Lunes a viernes,4,11,751.01224490,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,4,12,1179.33265306,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,5,1,813.03673469,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,5,2,1488.55306122,490,East 60th St,East 60th St
+Lunes a viernes,5,3,1324.74285714,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,5,4,1862.62448980,490,Holland Tunnel,New Jersey
+Lunes a viernes,5,5,533.26326531,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,5,6,2134.66938776,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,5,7,700.88163265,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,5,8,1196.94285714,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,5,9,1316.78367347,490,Queensboro Bridge,Queens
+Lunes a viernes,5,10,463.36530612,490,West 60th St,West 60th St
+Lunes a viernes,5,11,1256.81632653,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,5,12,1515.04081633,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,6,1,1167.83265306,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,6,2,2350.88571429,490,East 60th St,East 60th St
+Lunes a viernes,6,3,2344.70408163,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,6,4,2441.48979592,490,Holland Tunnel,New Jersey
+Lunes a viernes,6,5,1506.00000000,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,6,6,3469.36938776,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,6,7,1300.17551020,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,6,8,2403.04693878,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,6,9,2352.96122449,490,Queensboro Bridge,Queens
+Lunes a viernes,6,10,893.48163265,490,West 60th St,West 60th St
+Lunes a viernes,6,11,2728.95102041,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,6,12,1984.79183673,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,7,1,1310.12448980,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,7,2,3248.34285714,490,East 60th St,East 60th St
+Lunes a viernes,7,3,2740.30816327,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,7,4,2376.97959184,490,Holland Tunnel,New Jersey
+Lunes a viernes,7,5,1922.59183673,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,7,6,3335.12653061,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,7,7,1677.32040816,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,7,8,2956.83877551,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,7,9,2633.16938776,490,Queensboro Bridge,Queens
+Lunes a viernes,7,10,1589.12857143,490,West 60th St,West 60th St
+Lunes a viernes,7,11,3226.38979592,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,7,12,2090.10612245,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,8,1,1390.09591837,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,8,2,3727.23673469,490,East 60th St,East 60th St
+Lunes a viernes,8,3,3198.77959184,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,8,4,2282.45714286,490,Holland Tunnel,New Jersey
+Lunes a viernes,8,5,2089.76734694,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,8,6,3032.51836735,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,8,7,1794.26122449,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,8,8,3162.80204082,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,8,9,2543.81836735,490,Queensboro Bridge,Queens
+Lunes a viernes,8,10,2167.18979592,490,West 60th St,West 60th St
+Lunes a viernes,8,11,3461.47959184,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,8,12,1961.64285714,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,9,1,1413.79183673,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,9,2,3712.72040816,490,East 60th St,East 60th St
+Lunes a viernes,9,3,3247.68979592,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,9,4,2263.12653061,490,Holland Tunnel,New Jersey
+Lunes a viernes,9,5,2024.34897959,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,9,6,2764.27346939,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,9,7,1812.23877551,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,9,8,3101.29795918,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,9,9,2064.05918367,490,Queensboro Bridge,Queens
+Lunes a viernes,9,10,2152.28163265,490,West 60th St,West 60th St
+Lunes a viernes,9,11,3220.80000000,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,9,12,1866.51224490,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,10,1,1349.11836735,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,10,2,3666.23877551,490,East 60th St,East 60th St
+Lunes a viernes,10,3,2973.67142857,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,10,4,2123.49795918,490,Holland Tunnel,New Jersey
+Lunes a viernes,10,5,1571.38979592,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,10,6,2562.55714286,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,10,7,1586.77551020,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,10,8,2542.08163265,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,10,9,1803.21428571,490,Queensboro Bridge,Queens
+Lunes a viernes,10,10,2063.78571429,490,West 60th St,West 60th St
+Lunes a viernes,10,11,2706.63469388,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,10,12,1822.74489796,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,11,1,1284.79387755,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,11,2,3620.72040816,490,East 60th St,East 60th St
+Lunes a viernes,11,3,2867.79795918,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,11,4,1962.59591837,490,Holland Tunnel,New Jersey
+Lunes a viernes,11,5,1306.81836735,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,11,6,2361.23265306,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,11,7,1382.84081633,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,11,8,2398.65510204,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,11,9,1705.07142857,490,Queensboro Bridge,Queens
+Lunes a viernes,11,10,2036.82653061,490,West 60th St,West 60th St
+Lunes a viernes,11,11,2290.73877551,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,11,12,1795.81632653,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,12,1,1226.59183673,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,12,2,3659.17142857,490,East 60th St,East 60th St
+Lunes a viernes,12,3,2800.51224490,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,12,4,1847.49591837,490,Holland Tunnel,New Jersey
+Lunes a viernes,12,5,1237.03265306,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,12,6,2162.27755102,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,12,7,1287.61428571,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,12,8,2329.92857143,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,12,9,1683.67142857,490,Queensboro Bridge,Queens
+Lunes a viernes,12,10,2016.61224490,490,West 60th St,West 60th St
+Lunes a viernes,12,11,2134.80204082,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,12,12,1800.32040816,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,13,1,1246.47142857,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,13,2,3667.18775510,490,East 60th St,East 60th St
+Lunes a viernes,13,3,2727.02244898,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,13,4,1837.63265306,490,Holland Tunnel,New Jersey
+Lunes a viernes,13,5,1237.03673469,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,13,6,1907.90816327,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,13,7,1276.18571429,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,13,8,2337.74081633,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,13,9,1763.85306122,490,Queensboro Bridge,Queens
+Lunes a viernes,13,10,2041.36530612,490,West 60th St,West 60th St
+Lunes a viernes,13,11,2122.61020408,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,13,12,1846.86530612,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,14,1,1314.86938776,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,14,2,3821.25102041,490,East 60th St,East 60th St
+Lunes a viernes,14,3,2715.54693878,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,14,4,1941.15510204,490,Holland Tunnel,New Jersey
+Lunes a viernes,14,5,1269.04081633,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,14,6,1840.35102041,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,14,7,1340.29591837,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,14,8,2436.14285714,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,14,9,1969.65510204,490,Queensboro Bridge,Queens
+Lunes a viernes,14,10,2127.28979592,490,West 60th St,West 60th St
+Lunes a viernes,14,11,2297.32653061,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,14,12,1920.74081633,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,15,1,1319.35102041,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,15,2,4196.96938776,490,East 60th St,East 60th St
+Lunes a viernes,15,3,2675.27346939,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,15,4,2019.68979592,490,Holland Tunnel,New Jersey
+Lunes a viernes,15,5,1318.95714286,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,15,6,1769.31836735,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,15,7,1297.59387755,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,15,8,2470.45714286,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,15,9,2063.69387755,490,Queensboro Bridge,Queens
+Lunes a viernes,15,10,2270.02448980,490,West 60th St,West 60th St
+Lunes a viernes,15,11,2351.61428571,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,15,12,1948.03265306,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,16,1,1344.58979592,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,16,2,4405.85918367,490,East 60th St,East 60th St
+Lunes a viernes,16,3,2641.29795918,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,16,4,2115.59183673,490,Holland Tunnel,New Jersey
+Lunes a viernes,16,5,1092.45714286,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,16,6,1616.26326531,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,16,7,1278.14285714,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,16,8,2458.79795918,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,16,9,2027.09795918,490,Queensboro Bridge,Queens
+Lunes a viernes,16,10,2298.65918367,490,West 60th St,West 60th St
+Lunes a viernes,16,11,2381.10612245,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,16,12,1918.95306122,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,17,1,1358.51020408,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,17,2,4242.50612245,490,East 60th St,East 60th St
+Lunes a viernes,17,3,2640.81224490,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,17,4,2215.73877551,490,Holland Tunnel,New Jersey
+Lunes a viernes,17,5,908.33469388,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,17,6,1479.93673469,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,17,7,1350.87346939,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,17,8,2434.35102041,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,17,9,1939.15306122,490,Queensboro Bridge,Queens
+Lunes a viernes,17,10,2286.58163265,490,West 60th St,West 60th St
+Lunes a viernes,17,11,2467.85102041,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,17,12,1894.15714286,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,18,1,1343.05918367,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,18,2,4293.38367347,490,East 60th St,East 60th St
+Lunes a viernes,18,3,2699.30612245,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,18,4,2268.60000000,490,Holland Tunnel,New Jersey
+Lunes a viernes,18,5,898.59387755,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,18,6,1694.34693878,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,18,7,1376.83673469,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,18,8,2368.58163265,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,18,9,1789.27755102,490,Queensboro Bridge,Queens
+Lunes a viernes,18,10,2322.85510204,490,West 60th St,West 60th St
+Lunes a viernes,18,11,2429.79795918,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,18,12,1908.28775510,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,19,1,1285.32244898,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,19,2,4220.35102041,490,East 60th St,East 60th St
+Lunes a viernes,19,3,2531.66734694,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,19,4,1982.83265306,490,Holland Tunnel,New Jersey
+Lunes a viernes,19,5,973.84285714,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,19,6,1655.93061224,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,19,7,1343.97551020,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,19,8,2075.26122449,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,19,9,1528.11632653,490,Queensboro Bridge,Queens
+Lunes a viernes,19,10,2227.04081633,490,West 60th St,West 60th St
+Lunes a viernes,19,11,1958.40204082,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,19,12,1876.69591837,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,20,1,1232.21632653,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,20,2,3728.44897959,490,East 60th St,East 60th St
+Lunes a viernes,20,3,2285.13265306,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,20,4,1694.99795918,490,Holland Tunnel,New Jersey
+Lunes a viernes,20,5,727.67755102,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,20,6,1520.16326531,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,20,7,1224.12040816,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,20,8,1778.66734694,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,20,9,1318.63673469,490,Queensboro Bridge,Queens
+Lunes a viernes,20,10,1905.11020408,490,West 60th St,West 60th St
+Lunes a viernes,20,11,1507.89591837,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,20,12,1792.41224490,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,21,1,1419.33061224,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,21,2,3807.20612245,490,East 60th St,East 60th St
+Lunes a viernes,21,3,2284.99795918,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,21,4,1795.60816327,490,Holland Tunnel,New Jersey
+Lunes a viernes,21,5,588.34285714,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,21,6,1590.01428571,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,21,7,1459.08163265,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,21,8,1615.86938776,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,21,9,1349.57959184,490,Queensboro Bridge,Queens
+Lunes a viernes,21,10,1832.07959184,490,West 60th St,West 60th St
+Lunes a viernes,21,11,1597.14285714,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,21,12,1913.18571429,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,22,1,1296.40612245,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,22,2,3671.72857143,490,East 60th St,East 60th St
+Lunes a viernes,22,3,2124.87142857,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,22,4,1674.82653061,490,Holland Tunnel,New Jersey
+Lunes a viernes,22,5,494.65918367,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,22,6,1479.70000000,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,22,7,1350.51632653,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,22,8,1448.87755102,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,22,9,1180.54285714,490,Queensboro Bridge,Queens
+Lunes a viernes,22,10,1774.11836735,490,West 60th St,West 60th St
+Lunes a viernes,22,11,1473.40000000,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,22,12,1781.37346939,490,Williamsburg Bridge,Brooklyn
+Lunes a viernes,23,1,1081.47346939,490,Brooklyn Bridge,Brooklyn
+Lunes a viernes,23,2,3186.10612245,490,East 60th St,East 60th St
+Lunes a viernes,23,3,1696.05306122,490,FDR Drive at 60th St,FDR Drive
+Lunes a viernes,23,4,1068.17346939,490,Holland Tunnel,New Jersey
+Lunes a viernes,23,5,347.58571429,490,Hugh L. Carey Tunnel,Brooklyn
+Lunes a viernes,23,6,1183.73265306,490,Lincoln Tunnel,New Jersey
+Lunes a viernes,23,7,1110.63469388,490,Manhattan Bridge,Brooklyn
+Lunes a viernes,23,8,1149.84081633,490,Queens Midtown Tunnel,Queens
+Lunes a viernes,23,9,893.22857143,490,Queensboro Bridge,Queens
+Lunes a viernes,23,10,1390.10816327,490,West 60th St,West 60th St
+Lunes a viernes,23,11,1091.22040816,490,West Side Highway at 60th St,West Side Highway
+Lunes a viernes,23,12,1505.39387755,490,Williamsburg Bridge,Brooklyn

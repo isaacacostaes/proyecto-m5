@@ -1,0 +1,224 @@
+# Avance del proyecto: cargo por congestión de Nueva York
+
+Fecha del registro: 30 de noviembre de 2026.
+
+Este archivo documenta el estado técnico del trabajo realizado con Codex. No sustituye la bitácora individual evaluada ni la revisión de un compañero.
+
+## Ubicación y estado
+
+- Carpeta: `C:\Users\lucvo\Desktop\Congestion\2_congestion (1)\2_congestion`.
+- Se leyeron `README.md`, `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `RUBRICA.md`, `datos/README.md`, `bitacora.md` y la plantilla de especificación.
+- La plantilla se llenó como borrador a solicitud expresa del estudiante. El nombre y la revisión cruzada siguen pendientes.
+- Los archivos nuevos y la plantilla modificada están guardados localmente; al registrar este avance todavía no tienen un nuevo commit ni se han subido a GitHub.
+- El último estado remoto comprobado durante la conversación no mostraba un repositorio conectado; falta confirmar la URL de destino antes de subir el trabajo.
+
+## Pregunta y enfoque
+
+Se estudia cómo cambian las entradas horarias a la zona de cobro al comenzar y terminar Peak, por clase de vehículo, cruce y tipo de día.
+
+El modelo es el de externalidades e impuesto pigouviano: los usuarios consideran su costo privado, mientras que un viaje puede imponer demoras a terceros. El impuesto ideal iguala el daño marginal externo en el óptimo; no se presupone que la tarifa observada sea óptima.
+
+El análisis compara ventanas del mismo día y reporta asociaciones descriptivas. No identifica el efecto causal del peaje ni estima elasticidades.
+
+## Datos y validaciones
+
+- Fuente de las observaciones: los tres CSV existentes en `datos/`; no se incorporaron datos nuevos.
+- Cobertura: del 5 de enero de 2025 al 21 de noviembre de 2026.
+- Registros: 1,185,264; 686 días, 12 cruces y seis clases de vehículo.
+- Se comprobaron claves únicas, ausencia de faltantes, conteos enteros no negativos, correspondencia con catálogos y horarios tarifarios.
+- Muestra principal: 684 días completos. Se separaron el 9 de marzo de 2025 y el 8 de marzo de 2026, ambos con 23 horas; su inclusión se evaluó como sensibilidad.
+- Se verificó mediante SHA-256 que los CSV originales no cambiaron durante la ejecución.
+- Se contrastó una cifra principal de autos entre semana directamente contra el CSV original.
+
+## Método implementado
+
+1. Sumar entradas por fecha, hora y grupo de interés.
+2. Emparejar las ventanas anteriores y posteriores al cambio de tarifa dentro del mismo día.
+3. Calcular promedios con igual peso por fecha.
+4. Reportar niveles, diferencias absolutas, variaciones porcentuales y número de días pareados.
+5. Repetir por vehículo, cruce y combinación de ambos.
+6. Evaluar ventanas de dos horas, separación por año y días de 23 horas con ventanas observadas.
+
+La variación principal se define como `100 × (promedio posterior / promedio anterior − 1)`. No es el promedio de los porcentajes diarios. Si el denominador es cero, la variación queda indefinida.
+
+Peak se define como 05:00–21:00 de lunes a viernes y 09:00–21:00 sábados y domingos. Lunes a viernes incluye festivos. Las entradas por vías excluidas se analizan por separado.
+
+## Resultados principales de autos, pickups y vans
+
+Comparaciones de ventanas de una hora, usando días completos:
+
+| Tipo de día | Cambio | Variación de entradas por hora | Días pareados |
+|---|---|---:|---:|
+| Lunes a viernes | Inicio Peak, 05:00 | +58.43% | 490 |
+| Lunes a viernes | Fin Peak, 21:00 | +5.53% | 490 |
+| Fin de semana | Inicio Peak, 09:00 | +2.95% | 194 |
+| Fin de semana | Fin Peak, 21:00 | +1.31% | 194 |
+
+La predicción descriptiva simple de caída al iniciar Peak y aumento al terminarlo coincide en dos de las cuatro comparaciones de autos. Esto no refuta por sí solo la teoría manteniendo lo demás constante: la demanda también cambia con la hora.
+
+Al ampliar a ventanas de dos horas, la variación al terminar Peak pasa a −10.85% entre semana y −10.00% en fin de semana. El resultado nocturno es sensible a la ventana elegida y no debe presentarse como un efecto causal identificado.
+
+Los taxis/FHV se describen aparte porque el cargo por viaje de los inscritos en ese régimen no cambia entre Peak y Overnight. No constituyen un grupo de control causal.
+
+## Aclaración sobre la proporción del peaje
+
+Para autos con E-ZPass, la tarifa publicada es 9 USD en Peak y 2.25 USD en Overnight:
+
+- La tarifa baja equivale al 25% de la alta: `2.25 / 9 = 0.25`.
+- Pasar de alta a baja representa una reducción del 75%.
+- Pasar de baja a alta representa un aumento del 300%: `(9 − 2.25) / 2.25 × 100`.
+- Estas proporciones comparan dos tarifas; no son una tasa sobre el ingreso o el costo del viaje y no estiman el impuesto pigouviano óptimo.
+
+## Archivos producidos
+
+- [Especificación completada](especificacion/plantilla_spec.md).
+- [Script reproducible](analisis/analizar_congestion.py).
+- [Informe de investigación y análisis](analisis/resultados/informe_investigacion_y_analisis.txt).
+- [Auditoría, versiones y huellas de datos](analisis/resultados/auditoria.json).
+- Trece tablas CSV en `analisis/resultados/`, con perfiles horarios, comparaciones y sensibilidades.
+- [Perfil horario por vehículo](sitio/figuras/perfil_horario_por_vehiculo.png).
+- [Cambios por vehículo](sitio/figuras/cambios_por_vehiculo.png).
+- [Cambios de autos por cruce](sitio/figuras/cambios_autos_por_cruce.png).
+
+## Reproducción
+
+Desde la raíz del proyecto, con las dependencias de `requirements.txt` instaladas:
+
+```powershell
+python analisis/analizar_congestion.py
+```
+
+El script valida los datos, forma grupos, empareja horas, calcula métricas y genera tablas, figuras e informe. No modifica los CSV originales, la página ni la bitácora. No utiliza procedimientos aleatorios.
+
+## Fuentes documentales consultadas
+
+Se consultaron documentos oficiales para contextualizar el análisis; las observaciones analizadas siguen siendo exclusivamente las del repositorio.
+
+- [Catálogo de datos MTA, conjunto t6yz-b64h](https://data.ny.gov/d/t6yz-b64h).
+- [MTA: horarios, tarifas y créditos](https://www.mta.info/fares-tolls/tolls/congestion-relief-zone/about).
+- [MTA: régimen de taxis y FHV](https://www.mta.info/fares-tolls/tolls/congestion-relief-zone/taxi-fhv-tolls).
+- [FHWA: costos marginales y eficiencia](https://www.fhwa.dot.gov/policy/hcas/final/three.cfm).
+
+## Limitaciones y pendientes
+
+Los datos no contienen un periodo anterior al programa, contrafactual, precios individuales efectivamente pagados, velocidades ni costos externos. No permiten calcular causalidad, recaudación, bienestar o el peaje óptimo. Las rutinas laborales, el ocio, el clima y la estacionalidad pueden explicar parte de los patrones. Las entradas no equivalen a vehículos únicos; el archivo horario tampoco distingue explícitamente las dos ocurrencias de la hora repetida de otoño.
+
+Pendientes:
+
+1. Confirmar el nombre y revisar el borrador de especificación y las decisiones metodológicas.
+2. Realizar y registrar una revisión auténtica de un compañero.
+3. Redactar la bitácora individual y las conclusiones de la página, conforme a `AGENTS.md`.
+4. Incorporar los resultados revisados a `sitio/index.html`, que permanece como plantilla.
+5. Confirmar la URL del repositorio de GitHub, registrar los cambios en un commit y subirlos.
+6. Publicar el sitio mediante Vercel y preparar la defensa oral.
+
+Para la defensa: explicar por qué no se comparan totales brutos de franjas con distinta duración y por qué un aumento al iniciar Peak no basta para atribuir el patrón al precio.
+
+## Actualización del 2 de diciembre de 2026: tabla y sitio explicativo
+
+Este apartado actualiza el registro del 30 de noviembre. Es una nota de avance técnico; no sustituye la bitácora individual ni las conclusiones del estudiante.
+
+### Tabla por bloques de tres horas
+
+Se calcularon entradas promedio de autos, pickups y vans, sumando los cruces y separando lunes a viernes (490 días, incluidos festivos) de fines de semana (194 días). Se conservaron los 684 días completos y se excluyeron las entradas por vías excluidas.
+
+Cada porcentaje compara el bloque con el inmediatamente anterior del mismo tipo de día:
+
+`Cambio (%) = 100 × (promedio del bloque actual / promedio del bloque anterior − 1)`.
+
+| Horario | Lunes a viernes | Fin de semana |
+|---|---:|---:|
+| 00:00–03:00 | Base inicial | Base inicial |
+| 03:00–06:00 | +114.85% | −20.13% |
+| 06:00–09:00 | +229.38% | +207.95% |
+| 09:00–12:00 | −10.90% | +37.61% |
+| 12:00–15:00 | −10.22% | +15.24% |
+| 15:00–18:00 | +3.01% | −1.99% |
+| 18:00–21:00 | −19.72% | −15.11% |
+| 21:00–24:00 | −27.65% | −23.80% |
+
+Los porcentajes corresponden al flujo observado de entradas, no al impuesto. No identifican efectos causales ni elasticidades. Los bloques de tres horas no coinciden necesariamente con los cambios de tarifa y complementan las ventanas del análisis principal.
+
+Archivos:
+
+- [Script de cálculo](analisis/tabla_tres_horas.py): lee los datos originales y genera la tabla.
+- [Tabla documentada](analisis/resultados/entradas_autos_tres_horas.md).
+- [Resultados CSV](analisis/resultados/entradas_autos_tres_horas.csv).
+
+### Cambios en el sitio
+
+Se sustituyó la plantilla de [sitio/index.html](sitio/index.html) por una página explicativa con:
+
+- Pregunta del proyecto y alcance de esta visualización.
+- Explicación de externalidades e impuesto pigouviano.
+- Gráfica de entradas promedio por bloques de tres horas, con series separadas para entre semana y fin de semana.
+- Lectura descriptiva de los máximos y los cambios de entradas.
+- Tabla de niveles y porcentajes, y descarga del CSV.
+- Explicación de los datos, filtros, fórmula, limitaciones y fuentes.
+
+La gráfica muestra niveles de entradas por bloque; la tabla contiene los cambios porcentuales. La figura se limita a autos, pickups y vans: no representa las seis clases del análisis general.
+
+El nombre del autor y las conclusiones personales siguen pendientes. No se redactó la bitácora evaluada.
+
+Archivos añadidos:
+
+- [Generador del sitio](analisis/construir_sitio_congestion.py): genera el HTML, la figura y el CSV descargable.
+- [Figura SVG](sitio/figuras/entradas_autos_tres_horas.svg).
+- [CSV descargable desde el sitio](sitio/datos/entradas_autos_tres_horas.csv).
+
+### Reproducción y validaciones
+
+Desde la raíz del proyecto, con Python 3.11 o posterior:
+
+```powershell
+python analisis/tabla_tres_horas.py
+python analisis/construir_sitio_congestion.py
+```
+
+Ambos scripts usan la biblioteca estándar. Los CSV originales no se modifican.
+
+Se recalculó la tabla desde los datos originales y se comprobó que reproduce los porcentajes presentados. Se verificaron la estructura XML de la figura, la igualdad del CSV descargable con el resultado original y la coherencia de los porcentajes.
+
+La página se probó en Edge sin ventana visible, con tamaños de escritorio (1440 × 1000) y móvil (390 × 844). Se comprobó la carga de la gráfica, las ocho filas de la tabla, los enlaces internos y la ausencia de errores de página y desbordamiento horizontal del documento. La gráfica y la tabla permiten desplazamiento dentro de sus contenedores en pantallas pequeñas.
+
+### GitHub y publicación
+
+Repositorio confirmado: [isaacacostaes/proyecto-m5](https://github.com/isaacacostaes/proyecto-m5), rama `main`.
+
+Commits creados y subidos correctamente:
+
+- `bcd665e`: tabla reproducible de entradas de autos por bloques de tres horas.
+- `717be8f`: gráfica y explicación del proyecto en el sitio.
+
+[HTML publicado en el repositorio](https://github.com/isaacacostaes/proyecto-m5/blob/main/sitio/index.html).
+
+El envío a GitHub está confirmado. No se confirmó un despliegue de Vercel ni su URL. Si el proyecto está conectado a la rama `main`, estos cambios pueden activar su despliegue automático.
+
+### Pendientes actualizados
+
+1. Confirmar el nombre del estudiante y revisar la especificación.
+2. Realizar la revisión auténtica de un compañero.
+3. Redactar la bitácora y las conclusiones personales.
+4. Revisar si se incorporarán al sitio las otras clases de vehículos y las comparaciones alrededor de los cambios de tarifa del análisis principal.
+5. Confirmar la conexión, el despliegue y la URL pública de Vercel.
+6. Preparar la defensa oral: distinguir entradas observadas, cambios del impuesto y efectos causales.
+
+Los demás archivos del avance inicial que estaban sin seguimiento y la especificación modificada quedaron fuera de los dos commits anteriores. Esta actualización se guarda localmente; su publicación en GitHub no forma parte de esos commits.
+
+## Actualización del 3 de diciembre de 2026: perfiles y lectura económica
+
+A petición del estudiante se priorizó el análisis por perfiles, conservando la pregunta, muestra, ponderación por fecha y ventanas de una y dos horas de la especificación existente. No se añadieron estimaciones causales ni procedimientos aleatorios.
+
+- `analisis/analizar_congestion.py` también genera `perfil_horario_cruce_vehiculo.csv`: 3,456 combinaciones de tipo de día, hora, cruce y clase, con promedio de entradas y número de fechas.
+- `analisis/perfiles_economicos.py` integra seis figuras horarias por vehículo y doce figuras de autos por cruce, con marcas del inicio y fin de Peak, tablas de niveles y diferencias, sensibilidad a dos horas y separación por año.
+- La página presenta la comparación de tres horas como complemento y ofrece CSV descargables de los resultados principales.
+- La discusión económica conecta las diapositivas de externalidades e imposición óptima con los datos: distingue el daño marginal externo del flujo de entradas, el peaje publicado del pago efectivo y las asociaciones de una respuesta causal al precio.
+- `analisis/resultados/informe_perfiles_economicos.txt` documenta resultados y alcance como informe técnico, sin reemplazar las conclusiones personales.
+
+Reproducción completa: `python analisis/reproducir_perfiles.py`.
+
+Se recalcularon los resultados con los CSV locales y se comprobaron las huellas originales. La suma de perfiles de los cruces recupera el perfil de cada vehículo, y la suma de diferencias absolutas por cruce recupera la diferencia agregada de autos. Los porcentajes por cruce no se promedian sin ponderar.
+
+Además, se recalcularon de forma independiente las 3,456 medias conjuntas con la biblioteca estándar. La página se probó en Edge sin ventana visible a 1440 × 1000 y 390 × 844, abriendo todos los desplegables: cargaron las 19 figuras, funcionaron los enlaces internos y las rutas de descarga, y no hubo desbordamiento horizontal del documento ni errores de página. Gráficas y tablas pueden desplazarse dentro de sus contenedores. Los CSV descargables son idénticos a los resultados del análisis.
+
+Siguen pendientes el nombre del autor, la revisión cruzada auténtica, las conclusiones y la bitácora del estudiante. Esta ampliación es local: no se ha creado un commit, enviado cambios a GitHub ni confirmado un nuevo despliegue de Vercel.

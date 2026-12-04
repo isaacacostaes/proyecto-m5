@@ -3,6 +3,7 @@ import csv
 from html import escape
 from pathlib import Path
 import shutil
+from perfiles_economicos import integrar_perfiles
 
 RAIZ = Path(__file__).resolve().parents[1]
 
@@ -146,6 +147,7 @@ def main():
     for clave, valor in reemplazos.items():
         pagina = pagina.replace(f"@{clave}@", valor)
     assert "@FILAS@" not in pagina
+    pagina = integrar_perfiles(pagina, RAIZ)
     (sitio / "index.html").write_text(pagina, encoding="utf-8")
     print("Generados: sitio/index.html, figura SVG y CSV descargable.")
 

@@ -1,0 +1,25 @@
+﻿tipo_dia,clase_id,time_period,entradas,filas,horas_dia_observadas,promedio_entradas_por_hora_zona,vehiculo
+Fin de semana,1,Overnight,16444352,27936,2328.00000000,7063.72508591,"Autos, pickups y vans"
+Fin de semana,1,Peak,35064350,27936,2328.00000000,15062.00601375,"Autos, pickups y vans"
+Fin de semana,2,Overnight,690365,27936,2328.00000000,296.54853952,Camiones de una unidad
+Fin de semana,2,Peak,793691,27936,2328.00000000,340.93256014,Camiones de una unidad
+Fin de semana,3,Overnight,60585,27936,2328.00000000,26.02448454,Camiones articulados
+Fin de semana,3,Peak,41040,27936,2328.00000000,17.62886598,Camiones articulados
+Fin de semana,4,Overnight,278383,27936,2328.00000000,119.58032646,Autobuses
+Fin de semana,4,Peak,586029,27936,2328.00000000,251.73067010,Autobuses
+Fin de semana,5,Overnight,72013,27936,2328.00000000,30.93341924,Motocicletas
+Fin de semana,5,Peak,192307,27936,2328.00000000,82.60609966,Motocicletas
+Fin de semana,6,Overnight,15887228,27936,2328.00000000,6824.41065292,Taxis y FHV
+Fin de semana,6,Peak,20314621,27936,2328.00000000,8726.21176976,Taxis y FHV
+Lunes a viernes,1,Overnight,20051585,47040,3920.00000000,5115.20025510,"Autos, pickups y vans"
+Lunes a viernes,1,Peak,114221563,94080,7840.00000000,14569.07691327,"Autos, pickups y vans"
+Lunes a viernes,2,Overnight,1388702,47040,3920.00000000,354.26071429,Camiones de una unidad
+Lunes a viernes,2,Peak,9328524,94080,7840.00000000,1189.86275510,Camiones de una unidad
+Lunes a viernes,3,Overnight,159278,47040,3920.00000000,40.63214286,Camiones articulados
+Lunes a viernes,3,Peak,430083,94080,7840.00000000,54.85752551,Camiones articulados
+Lunes a viernes,4,Overnight,393003,47040,3920.00000000,100.25586735,Autobuses
+Lunes a viernes,4,Peak,4171251,94080,7840.00000000,532.04732143,Autobuses
+Lunes a viernes,5,Overnight,105475,47040,3920.00000000,26.90688776,Motocicletas
+Lunes a viernes,5,Peak,675127,94080,7840.00000000,86.11313776,Motocicletas
+Lunes a viernes,6,Overnight,23079344,47040,3920.00000000,5887.58775510,Taxis y FHV
+Lunes a viernes,6,Peak,67347727,94080,7840.00000000,8590.27130102,Taxis y FHV

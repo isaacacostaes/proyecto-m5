@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">East 60th St: perfil horario de entradas</title>
+<desc id="descripcion">Entradas promedio por hora, con igual peso por fecha. Azul: lunes a viernes; naranja discontinua: fin de semana. Lineas verticales: inicio de Peak a las 05:00 y 09:00; fin a las 21:00. Valores descargables en CSV. Escala vertical propia.</desc>
+<rect width="800" height="500" fill="white"/>
+<g font-family="Arial,sans-serif" fill="#172d43">
+<text x="25" y="38" font-size="28" font-weight="bold">East 60th St</text>
+<text x="25" y="71" font-size="24">Entradas promedio por hora · Escala propia</text>
+<line x1="30" x2="64" y1="105" y2="105" stroke="#096bce" stroke-width="4"/><text x="74" y="113" font-size="24">Lunes a viernes</text>
+<line x1="410" x2="444" y1="105" y2="105" stroke="#b14616" stroke-width="4" stroke-dasharray="9 5"/><text x="454" y="113" font-size="24">Fin de semana</text>
+<line x1="100" x2="750" y1="355.00" y2="355.00" stroke="#dce5ee"/><text x="88" y="363.00" text-anchor="end" font-size="23">0</text>
+<line x1="100" x2="750" y1="303.75" y2="303.75" stroke="#dce5ee"/><text x="88" y="311.75" text-anchor="end" font-size="23">500</text>
+<line x1="100" x2="750" y1="252.50" y2="252.50" stroke="#dce5ee"/><text x="88" y="260.50" text-anchor="end" font-size="23">1,000</text>
+<line x1="100" x2="750" y1="201.25" y2="201.25" stroke="#dce5ee"/><text x="88" y="209.25" text-anchor="end" font-size="23">1,500</text>
+<line x1="100" x2="750" y1="150.00" y2="150.00" stroke="#dce5ee"/><text x="88" y="158.00" text-anchor="end" font-size="23">2,000</text>
+<line x1="241.30" x2="241.30" y1="145" y2="355" stroke="#096bce" stroke-dasharray="5 5"/><text x="241.30" y="140" text-anchor="middle" font-size="22" fill="#096bce">05 L–V</text>
+<line x1="354.35" x2="354.35" y1="145" y2="355" stroke="#b14616" stroke-dasharray="5 5"/><text x="354.35" y="140" text-anchor="middle" font-size="22" fill="#b14616">09 F/S</text>
+<line x1="693.48" x2="693.48" y1="145" y2="355" stroke="#40546a" stroke-dasharray="5 5"/><text x="693.48" y="140" text-anchor="middle" font-size="22" fill="#40546a">21 Fin</text>
+<polyline points="100.00,287.33 128.26,319.75 156.52,324.95 184.78,317.38 213.04,283.00 241.30,291.10 269.57,251.28 297.83,214.95 326.09,194.75 354.35,204.54 382.61,206.14 410.87,201.34 439.13,195.78 467.39,194.26 495.65,184.35 523.91,159.60 552.17,155.49 580.43,173.19 608.70,192.89 636.96,215.44 665.22,241.67 693.48,228.66 721.74,235.52 750.00,250.73" fill="none" stroke="#096bce" stroke-width="4"/>
+<circle cx="100.00" cy="287.33" r="3.5" fill="#096bce"><title>Lunes a viernes, 00:00: 660.16 entradas/h</title></circle>
+<circle cx="128.26" cy="319.75" r="3.5" fill="#096bce"><title>Lunes a viernes, 01:00: 343.94 entradas/h</title></circle>
+<circle cx="156.52" cy="324.95" r="3.5" fill="#096bce"><title>Lunes a viernes, 02:00: 293.13 entradas/h</title></circle>
+<circle cx="184.78" cy="317.38" r="3.5" fill="#096bce"><title>Lunes a viernes, 03:00: 367.04 entradas/h</title></circle>
+<circle cx="213.04" cy="283.00" r="3.5" fill="#096bce"><title>Lunes a viernes, 04:00: 702.40 entradas/h</title></circle>
+<circle cx="241.30" cy="291.10" r="3.5" fill="#096bce"><title>Lunes a viernes, 05:00: 623.41 entradas/h</title></circle>
+<circle cx="269.57" cy="251.28" r="3.5" fill="#096bce"><title>Lunes a viernes, 06:00: 1,011.93 entradas/h</title></circle>
+<circle cx="297.83" cy="214.95" r="3.5" fill="#096bce"><title>Lunes a viernes, 07:00: 1,366.36 entradas/h</title></circle>
+<circle cx="326.09" cy="194.75" r="3.5" fill="#096bce"><title>Lunes a viernes, 08:00: 1,563.44 entradas/h</title></circle>
+<circle cx="354.35" cy="204.54" r="3.5" fill="#096bce"><title>Lunes a viernes, 09:00: 1,467.93 entradas/h</title></circle>
+<circle cx="382.61" cy="206.14" r="3.5" fill="#096bce"><title>Lunes a viernes, 10:00: 1,452.31 entradas/h</title></circle>
+<circle cx="410.87" cy="201.34" r="3.5" fill="#096bce"><title>Lunes a viernes, 11:00: 1,499.13 entradas/h</title></circle>
+<circle cx="439.13" cy="195.78" r="3.5" fill="#096bce"><title>Lunes a viernes, 12:00: 1,553.34 entradas/h</title></circle>
+<circle cx="467.39" cy="194.26" r="3.5" fill="#096bce"><title>Lunes a viernes, 13:00: 1,568.16 entradas/h</title></circle>
+<circle cx="495.65" cy="184.35" r="3.5" fill="#096bce"><title>Lunes a viernes, 14:00: 1,664.85 entradas/h</title></circle>
+<circle cx="523.91" cy="159.60" r="3.5" fill="#096bce"><title>Lunes a viernes, 15:00: 1,906.35 entradas/h</title></circle>
+<circle cx="552.17" cy="155.49" r="3.5" fill="#096bce"><title>Lunes a viernes, 16:00: 1,946.40 entradas/h</title></circle>
+<circle cx="580.43" cy="173.19" r="3.5" fill="#096bce"><title>Lunes a viernes, 17:00: 1,773.76 entradas/h</title></circle>
+<circle cx="608.70" cy="192.89" r="3.5" fill="#096bce"><title>Lunes a viernes, 18:00: 1,581.57 entradas/h</title></circle>
+<circle cx="636.96" cy="215.44" r="3.5" fill="#096bce"><title>Lunes a viernes, 19:00: 1,361.52 entradas/h</title></circle>
+<circle cx="665.22" cy="241.67" r="3.5" fill="#096bce"><title>Lunes a viernes, 20:00: 1,105.69 entradas/h</title></circle>
+<circle cx="693.48" cy="228.66" r="3.5" fill="#096bce"><title>Lunes a viernes, 21:00: 1,232.56 entradas/h</title></circle>
+<circle cx="721.74" cy="235.52" r="3.5" fill="#096bce"><title>Lunes a viernes, 22:00: 1,165.63 entradas/h</title></circle>
+<circle cx="750.00" cy="250.73" r="3.5" fill="#096bce"><title>Lunes a viernes, 23:00: 1,017.26 entradas/h</title></circle>
+<polyline points="100.00,268.32 128.26,307.08 156.52,320.42 184.78,324.89 213.04,318.10 241.30,309.40 269.57,278.44 297.83,246.02 326.09,228.24 354.35,241.49 382.61,230.05 410.87,219.65 439.13,206.16 467.39,198.42 495.65,185.13 523.91,170.74 552.17,171.76 580.43,177.44 608.70,188.57 636.96,201.85 665.22,226.47 693.48,225.65 721.74,230.04 750.00,248.40" fill="none" stroke="#b14616" stroke-width="4" stroke-dasharray="9 5"/>
+<circle cx="100.00" cy="268.32" r="3.5" fill="#b14616"><title>Fin de semana, 00:00: 845.70 entradas/h</title></circle>
+<circle cx="128.26" cy="307.08" r="3.5" fill="#b14616"><title>Fin de semana, 01:00: 467.56 entradas/h</title></circle>
+<circle cx="156.52" cy="320.42" r="3.5" fill="#b14616"><title>Fin de semana, 02:00: 337.34 entradas/h</title></circle>
+<circle cx="184.78" cy="324.89" r="3.5" fill="#b14616"><title>Fin de semana, 03:00: 293.76 entradas/h</title></circle>
+<circle cx="213.04" cy="318.10" r="3.5" fill="#b14616"><title>Fin de semana, 04:00: 360.01 entradas/h</title></circle>
+<circle cx="241.30" cy="309.40" r="3.5" fill="#b14616"><title>Fin de semana, 05:00: 444.92 entradas/h</title></circle>
+<circle cx="269.57" cy="278.44" r="3.5" fill="#b14616"><title>Fin de semana, 06:00: 746.91 entradas/h</title></circle>
+<circle cx="297.83" cy="246.02" r="3.5" fill="#b14616"><title>Fin de semana, 07:00: 1,063.21 entradas/h</title></circle>
+<circle cx="326.09" cy="228.24" r="3.5" fill="#b14616"><title>Fin de semana, 08:00: 1,236.70 entradas/h</title></circle>
+<circle cx="354.35" cy="241.49" r="3.5" fill="#b14616"><title>Fin de semana, 09:00: 1,107.40 entradas/h</title></circle>
+<circle cx="382.61" cy="230.05" r="3.5" fill="#b14616"><title>Fin de semana, 10:00: 1,218.98 entradas/h</title></circle>
+<circle cx="410.87" cy="219.65" r="3.5" fill="#b14616"><title>Fin de semana, 11:00: 1,320.48 entradas/h</title></circle>
+<circle cx="439.13" cy="206.16" r="3.5" fill="#b14616"><title>Fin de semana, 12:00: 1,452.08 entradas/h</title></circle>
+<circle cx="467.39" cy="198.42" r="3.5" fill="#b14616"><title>Fin de semana, 13:00: 1,527.59 entradas/h</title></circle>
+<circle cx="495.65" cy="185.13" r="3.5" fill="#b14616"><title>Fin de semana, 14:00: 1,657.25 entradas/h</title></circle>
+<circle cx="523.91" cy="170.74" r="3.5" fill="#b14616"><title>Fin de semana, 15:00: 1,797.67 entradas/h</title></circle>
+<circle cx="552.17" cy="171.76" r="3.5" fill="#b14616"><title>Fin de semana, 16:00: 1,787.74 entradas/h</title></circle>
+<circle cx="580.43" cy="177.44" r="3.5" fill="#b14616"><title>Fin de semana, 17:00: 1,732.29 entradas/h</title></circle>
+<circle cx="608.70" cy="188.57" r="3.5" fill="#b14616"><title>Fin de semana, 18:00: 1,623.67 entradas/h</title></circle>
+<circle cx="636.96" cy="201.85" r="3.5" fill="#b14616"><title>Fin de semana, 19:00: 1,494.13 entradas/h</title></circle>
+<circle cx="665.22" cy="226.47" r="3.5" fill="#b14616"><title>Fin de semana, 20:00: 1,253.92 entradas/h</title></circle>
+<circle cx="693.48" cy="225.65" r="3.5" fill="#b14616"><title>Fin de semana, 21:00: 1,261.91 entradas/h</title></circle>
+<circle cx="721.74" cy="230.04" r="3.5" fill="#b14616"><title>Fin de semana, 22:00: 1,219.11 entradas/h</title></circle>
+<circle cx="750.00" cy="248.40" r="3.5" fill="#b14616"><title>Fin de semana, 23:00: 1,040.02 entradas/h</title></circle>
+<text x="100.00" y="390" text-anchor="middle" font-size="24">00</text>
+<text x="241.30" y="390" text-anchor="middle" font-size="24">05</text>
+<text x="354.35" y="390" text-anchor="middle" font-size="24">09</text>
+<text x="439.13" y="390" text-anchor="middle" font-size="24">12</text>
+<text x="608.70" y="390" text-anchor="middle" font-size="24">18</text>
+<text x="693.48" y="390" text-anchor="middle" font-size="24">21</text>
+<text x="750.00" y="390" text-anchor="middle" font-size="24">23</text>
+<text x="425" y="432" text-anchor="middle" font-size="24">Hora local de Nueva York · Inicio del intervalo</text>
+<text x="25" y="476" font-size="22">Dias completos · Fuente: CSV del proyecto, MTA</text>
+</g></svg>

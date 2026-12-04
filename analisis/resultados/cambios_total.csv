@@ -1,0 +1,5 @@
+﻿tipo_dia,cambio,hora_cambio,ventana_horas,dias_pareados,antes_entradas_por_hora,despues_entradas_por_hora,diferencia_entradas_por_hora,variacion_pct
+Fin de semana,Inicio Peak,9,1,194,19327.94845361,20514.20618557,1186.25773196,6.13752533
+Fin de semana,Fin Peak,21,1,194,21619.33505155,21539.88144330,-79.45360825,-0.36751180
+Lunes a viernes,Inicio Peak,5,1,490,9064.24693878,14606.72040816,5542.47346939,61.14654098
+Lunes a viernes,Fin Peak,21,1,490,20715.47959184,21252.43877551,536.95918367,2.59206735

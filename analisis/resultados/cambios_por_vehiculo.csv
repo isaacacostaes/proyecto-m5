@@ -1,0 +1,25 @@
+﻿tipo_dia,clase_id,cambio,hora_cambio,ventana_horas,dias_pareados,antes_entradas_por_hora,despues_entradas_por_hora,diferencia_entradas_por_hora,variacion_pct,vehiculo
+Fin de semana,1,Inicio Peak,9,1,194,12296.68041237,12659.20103093,362.52061856,2.94811776,"Autos, pickups y vans"
+Fin de semana,1,Fin Peak,21,1,194,11935.46907216,12092.10824742,156.63917526,1.31238391,"Autos, pickups y vans"
+Fin de semana,2,Inicio Peak,9,1,194,645.63402062,539.98969072,-105.64432990,-16.36288153,Camiones de una unidad
+Fin de semana,2,Fin Peak,21,1,194,206.94845361,207.74742268,0.79896907,0.38607154,Camiones de una unidad
+Fin de semana,3,Inicio Peak,9,1,194,42.00515464,25.78865979,-16.21649485,-38.60596392,Camiones articulados
+Fin de semana,3,Fin Peak,21,1,194,22.51546392,20.18041237,-2.33505155,-10.37087912,Camiones articulados
+Fin de semana,4,Inicio Peak,9,1,194,257.58247423,262.29381443,4.71134021,1.82906086,Autobuses
+Fin de semana,4,Fin Peak,21,1,194,196.62886598,177.71134021,-18.91752577,-9.62093011,Autobuses
+Fin de semana,5,Inicio Peak,9,1,194,49.33505155,60.70618557,11.37113402,23.04879323,Motocicletas
+Fin de semana,5,Fin Peak,21,1,194,66.81443299,57.89690722,-8.91752577,-13.34670576,Motocicletas
+Fin de semana,6,Inicio Peak,9,1,194,6036.71134021,6966.22680412,929.51546392,15.39771262,Taxis y FHV
+Fin de semana,6,Fin Peak,21,1,194,9190.95876289,8984.23711340,-206.72164948,-2.24918482,Taxis y FHV
+Lunes a viernes,1,Inicio Peak,5,1,490,5491.76326531,8700.53265306,3208.76938776,58.42876382,"Autos, pickups y vans"
+Lunes a viernes,1,Fin Peak,21,1,490,9593.89183673,10124.71632653,530.82448980,5.53294220,"Autos, pickups y vans"
+Lunes a viernes,2,Inicio Peak,5,1,490,683.83469388,1324.58979592,640.75510204,93.70029157,Camiones de una unidad
+Lunes a viernes,2,Fin Peak,21,1,490,361.89183673,345.41428571,-16.47755102,-4.55317013,Camiones de una unidad
+Lunes a viernes,3,Inicio Peak,5,1,490,77.28163265,104.67959184,27.39795918,35.45209676,Camiones articulados
+Lunes a viernes,3,Fin Peak,21,1,490,34.56122449,33.18367347,-1.37755102,-3.98582817,Camiones articulados
+Lunes a viernes,4,Inicio Peak,5,1,490,67.50816327,263.04285714,195.53469388,289.64599897,Autobuses
+Lunes a viernes,4,Fin Peak,21,1,490,225.62448980,189.40816327,-36.21632653,-16.05159376,Autobuses
+Lunes a viernes,5,Inicio Peak,5,1,490,15.17959184,33.35102041,18.17142857,119.70959935,Motocicletas
+Lunes a viernes,5,Fin Peak,21,1,490,72.82448980,60.51224490,-12.31224490,-16.90673691,Motocicletas
+Lunes a viernes,6,Inicio Peak,5,1,490,2728.67959184,4180.52448980,1451.84489796,53.20686615,Taxis y FHV
+Lunes a viernes,6,Fin Peak,21,1,490,10426.68571429,10499.20408163,72.51836735,0.69550737,Taxis y FHV

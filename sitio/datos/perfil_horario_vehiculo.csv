@@ -1,0 +1,289 @@
+﻿tipo_dia,hour_of_day,clase_id,promedio_entradas,dias_observados,vehiculo
+Fin de semana,0,1,6175.81958763,194,"Autos, pickups y vans"
+Fin de semana,0,2,180.03092784,194,Camiones de una unidad
+Fin de semana,0,3,19.17525773,194,Camiones articulados
+Fin de semana,0,4,107.09278351,194,Autobuses
+Fin de semana,0,5,32.56701031,194,Motocicletas
+Fin de semana,0,6,9720.48969072,194,Taxis y FHV
+Fin de semana,1,1,3807.74226804,194,"Autos, pickups y vans"
+Fin de semana,1,2,166.93298969,194,Camiones de una unidad
+Fin de semana,1,3,17.79381443,194,Camiones articulados
+Fin de semana,1,4,76.91237113,194,Autobuses
+Fin de semana,1,5,22.57731959,194,Motocicletas
+Fin de semana,1,6,9179.65979381,194,Taxis y FHV
+Fin de semana,2,1,2609.53608247,194,"Autos, pickups y vans"
+Fin de semana,2,2,166.81958763,194,Camiones de una unidad
+Fin de semana,2,3,18.20103093,194,Camiones articulados
+Fin de semana,2,4,40.03092784,194,Autobuses
+Fin de semana,2,5,15.56701031,194,Motocicletas
+Fin de semana,2,6,7215.25257732,194,Taxis y FHV
+Fin de semana,3,1,2211.42783505,194,"Autos, pickups y vans"
+Fin de semana,3,2,181.31443299,194,Camiones de una unidad
+Fin de semana,3,3,23.36082474,194,Camiones articulados
+Fin de semana,3,4,31.35567010,194,Autobuses
+Fin de semana,3,5,11.09278351,194,Motocicletas
+Fin de semana,3,6,5533.00515464,194,Taxis y FHV
+Fin de semana,4,1,3011.53092784,194,"Autos, pickups y vans"
+Fin de semana,4,2,227.79896907,194,Camiones de una unidad
+Fin de semana,4,3,26.65463918,194,Camiones articulados
+Fin de semana,4,4,46.65979381,194,Autobuses
+Fin de semana,4,5,10.97422680,194,Motocicletas
+Fin de semana,4,6,4428.68556701,194,Taxis y FHV
+Fin de semana,5,1,4835.03092784,194,"Autos, pickups y vans"
+Fin de semana,5,2,357.20103093,194,Camiones de una unidad
+Fin de semana,5,3,33.94845361,194,Camiones articulados
+Fin de semana,5,4,76.15463918,194,Autobuses
+Fin de semana,5,5,16.58762887,194,Motocicletas
+Fin de semana,5,6,3940.21649485,194,Taxis y FHV
+Fin de semana,6,1,8760.23711340,194,"Autos, pickups y vans"
+Fin de semana,6,2,497.35567010,194,Camiones de una unidad
+Fin de semana,6,3,36.72680412,194,Camiones articulados
+Fin de semana,6,4,132.03608247,194,Autobuses
+Fin de semana,6,5,29.91752577,194,Motocicletas
+Fin de semana,6,6,4454.07216495,194,Taxis y FHV
+Fin de semana,7,1,9916.79896907,194,"Autos, pickups y vans"
+Fin de semana,7,2,576.85567010,194,Camiones de una unidad
+Fin de semana,7,3,36.95876289,194,Camiones articulados
+Fin de semana,7,4,211.16494845,194,Autobuses
+Fin de semana,7,5,39.36082474,194,Motocicletas
+Fin de semana,7,6,5232.54123711,194,Taxis y FHV
+Fin de semana,8,1,12296.68041237,194,"Autos, pickups y vans"
+Fin de semana,8,2,645.63402062,194,Camiones de una unidad
+Fin de semana,8,3,42.00515464,194,Camiones articulados
+Fin de semana,8,4,257.58247423,194,Autobuses
+Fin de semana,8,5,49.33505155,194,Motocicletas
+Fin de semana,8,6,6036.71134021,194,Taxis y FHV
+Fin de semana,9,1,12659.20103093,194,"Autos, pickups y vans"
+Fin de semana,9,2,539.98969072,194,Camiones de una unidad
+Fin de semana,9,3,25.78865979,194,Camiones articulados
+Fin de semana,9,4,262.29381443,194,Autobuses
+Fin de semana,9,5,60.70618557,194,Motocicletas
+Fin de semana,9,6,6966.22680412,194,Taxis y FHV
+Fin de semana,10,1,14401.38144330,194,"Autos, pickups y vans"
+Fin de semana,10,2,483.34020619,194,Camiones de una unidad
+Fin de semana,10,3,20.77319588,194,Camiones articulados
+Fin de semana,10,4,262.56185567,194,Autobuses
+Fin de semana,10,5,75.34020619,194,Motocicletas
+Fin de semana,10,6,7711.29896907,194,Taxis y FHV
+Fin de semana,11,1,15562.61340206,194,"Autos, pickups y vans"
+Fin de semana,11,2,457.88144330,194,Camiones de una unidad
+Fin de semana,11,3,20.79896907,194,Camiones articulados
+Fin de semana,11,4,258.36082474,194,Autobuses
+Fin de semana,11,5,84.18041237,194,Motocicletas
+Fin de semana,11,6,8118.03608247,194,Taxis y FHV
+Fin de semana,12,1,16063.40206186,194,"Autos, pickups y vans"
+Fin de semana,12,2,418.51030928,194,Camiones de una unidad
+Fin de semana,12,3,19.56701031,194,Camiones articulados
+Fin de semana,12,4,258.23195876,194,Autobuses
+Fin de semana,12,5,84.62886598,194,Motocicletas
+Fin de semana,12,6,8282.42268041,194,Taxis y FHV
+Fin de semana,13,1,16427.23195876,194,"Autos, pickups y vans"
+Fin de semana,13,2,366.76804124,194,Camiones de una unidad
+Fin de semana,13,3,17.85567010,194,Camiones articulados
+Fin de semana,13,4,258.52061856,194,Autobuses
+Fin de semana,13,5,86.91237113,194,Motocicletas
+Fin de semana,13,6,8417.25257732,194,Taxis y FHV
+Fin de semana,14,1,16626.37628866,194,"Autos, pickups y vans"
+Fin de semana,14,2,329.56701031,194,Camiones de una unidad
+Fin de semana,14,3,16.89175258,194,Camiones articulados
+Fin de semana,14,4,261.38659794,194,Autobuses
+Fin de semana,14,5,92.21134021,194,Motocicletas
+Fin de semana,14,6,8707.35567010,194,Taxis y FHV
+Fin de semana,15,1,16412.29381443,194,"Autos, pickups y vans"
+Fin de semana,15,2,298.24226804,194,Camiones de una unidad
+Fin de semana,15,3,14.08762887,194,Camiones articulados
+Fin de semana,15,4,277.34020619,194,Autobuses
+Fin de semana,15,5,95.22164948,194,Motocicletas
+Fin de semana,15,6,9064.11855670,194,Taxis y FHV
+Fin de semana,16,1,16010.11340206,194,"Autos, pickups y vans"
+Fin de semana,16,2,282.75773196,194,Camiones de una unidad
+Fin de semana,16,3,14.86597938,194,Camiones articulados
+Fin de semana,16,4,279.43298969,194,Autobuses
+Fin de semana,16,5,90.60309278,194,Motocicletas
+Fin de semana,16,6,9412.53092784,194,Taxis y FHV
+Fin de semana,17,1,15715.89690722,194,"Autos, pickups y vans"
+Fin de semana,17,2,255.58762887,194,Camiones de una unidad
+Fin de semana,17,3,13.72164948,194,Camiones articulados
+Fin de semana,17,4,259.22164948,194,Autobuses
+Fin de semana,17,5,87.42783505,194,Motocicletas
+Fin de semana,17,6,9509.73711340,194,Taxis y FHV
+Fin de semana,18,1,15230.23195876,194,"Autos, pickups y vans"
+Fin de semana,18,2,235.72680412,194,Camiones de una unidad
+Fin de semana,18,3,11.63917526,194,Camiones articulados
+Fin de semana,18,4,229.51030928,194,Autobuses
+Fin de semana,18,5,87.51546392,194,Motocicletas
+Fin de semana,18,6,9688.45876289,194,Taxis y FHV
+Fin de semana,19,1,13699.86082474,194,"Autos, pickups y vans"
+Fin de semana,19,2,215.87113402,194,Camiones de una unidad
+Fin de semana,19,3,13.04123711,194,Camiones articulados
+Fin de semana,19,4,217.27835052,194,Autobuses
+Fin de semana,19,5,79.71134021,194,Motocicletas
+Fin de semana,19,6,9646.14432990,194,Taxis y FHV
+Fin de semana,20,1,11935.46907216,194,"Autos, pickups y vans"
+Fin de semana,20,2,206.94845361,194,Camiones de una unidad
+Fin de semana,20,3,22.51546392,194,Camiones articulados
+Fin de semana,20,4,196.62886598,194,Autobuses
+Fin de semana,20,5,66.81443299,194,Motocicletas
+Fin de semana,20,6,9190.95876289,194,Taxis y FHV
+Fin de semana,21,1,12092.10824742,194,"Autos, pickups y vans"
+Fin de semana,21,2,207.74742268,194,Camiones de una unidad
+Fin de semana,21,3,20.18041237,194,Camiones articulados
+Fin de semana,21,4,177.71134021,194,Autobuses
+Fin de semana,21,5,57.89690722,194,Motocicletas
+Fin de semana,21,6,8984.23711340,194,Taxis y FHV
+Fin de semana,22,1,10980.59793814,194,"Autos, pickups y vans"
+Fin de semana,22,2,180.93814433,194,Camiones de una unidad
+Fin de semana,22,3,18.68556701,194,Camiones articulados
+Fin de semana,22,4,154.99484536,194,Autobuses
+Fin de semana,22,5,47.65463918,194,Motocicletas
+Fin de semana,22,6,8833.72164948,194,Taxis y FHV
+Fin de semana,23,1,8067.19072165,194,"Autos, pickups y vans"
+Fin de semana,23,2,169.95360825,194,Camiones de una unidad
+Fin de semana,23,3,18.60309278,194,Camiones articulados
+Fin de semana,23,4,123.26804124,194,Autobuses
+Fin de semana,23,5,37.67010309,194,Motocicletas
+Fin de semana,23,6,8334.33505155,194,Taxis y FHV
+Lunes a viernes,0,1,3710.90408163,490,"Autos, pickups y vans"
+Lunes a viernes,0,2,256.84489796,490,Camiones de una unidad
+Lunes a viernes,0,3,27.49795918,490,Camiones articulados
+Lunes a viernes,0,4,100.32448980,490,Autobuses
+Lunes a viernes,0,5,21.54693878,490,Motocicletas
+Lunes a viernes,0,6,6103.55102041,490,Taxis y FHV
+Lunes a viernes,1,1,2147.76734694,490,"Autos, pickups y vans"
+Lunes a viernes,1,2,276.46734694,490,Camiones de una unidad
+Lunes a viernes,1,3,31.52040816,490,Camiones articulados
+Lunes a viernes,1,4,66.35510204,490,Autobuses
+Lunes a viernes,1,5,13.55306122,490,Motocicletas
+Lunes a viernes,1,6,4172.64897959,490,Taxis y FHV
+Lunes a viernes,2,1,1733.72448980,490,"Autos, pickups y vans"
+Lunes a viernes,2,2,330.26326531,490,Camiones de una unidad
+Lunes a viernes,2,3,32.86938776,490,Camiones articulados
+Lunes a viernes,2,4,34.27346939,490,Autobuses
+Lunes a viernes,2,5,9.70204082,490,Motocicletas
+Lunes a viernes,2,6,2622.24489796,490,Taxis y FHV
+Lunes a viernes,3,1,2120.09183673,490,"Autos, pickups y vans"
+Lunes a viernes,3,2,423.71836735,490,Camiones de una unidad
+Lunes a viernes,3,3,51.14693878,490,Camiones articulados
+Lunes a viernes,3,4,29.90000000,490,Autobuses
+Lunes a viernes,3,5,7.64081633,490,Motocicletas
+Lunes a viernes,3,6,2102.93469388,490,Taxis y FHV
+Lunes a viernes,4,1,5491.76326531,490,"Autos, pickups y vans"
+Lunes a viernes,4,2,683.83469388,490,Camiones de una unidad
+Lunes a viernes,4,3,77.28163265,490,Camiones articulados
+Lunes a viernes,4,4,67.50816327,490,Autobuses
+Lunes a viernes,4,5,15.17959184,490,Motocicletas
+Lunes a viernes,4,6,2728.67959184,490,Taxis y FHV
+Lunes a viernes,5,1,8700.53265306,490,"Autos, pickups y vans"
+Lunes a viernes,5,2,1324.58979592,490,Camiones de una unidad
+Lunes a viernes,5,3,104.67959184,490,Camiones articulados
+Lunes a viernes,5,4,263.04285714,490,Autobuses
+Lunes a viernes,5,5,33.35102041,490,Motocicletas
+Lunes a viernes,5,6,4180.52448980,490,Taxis y FHV
+Lunes a viernes,6,1,16155.93877551,490,"Autos, pickups y vans"
+Lunes a viernes,6,2,1769.81836735,490,Camiones de una unidad
+Lunes a viernes,6,3,102.57346939,490,Camiones articulados
+Lunes a viernes,6,4,697.58571429,490,Autobuses
+Lunes a viernes,6,5,67.39591837,490,Motocicletas
+Lunes a viernes,6,6,6150.37755102,490,Taxis y FHV
+Lunes a viernes,7,1,18463.26938776,490,"Autos, pickups y vans"
+Lunes a viernes,7,2,1927.83265306,490,Camiones de una unidad
+Lunes a viernes,7,3,85.63877551,490,Camiones articulados
+Lunes a viernes,7,4,961.58571429,490,Autobuses
+Lunes a viernes,7,5,85.99387755,490,Motocicletas
+Lunes a viernes,7,6,7582.10612245,490,Taxis y FHV
+Lunes a viernes,8,1,19110.70612245,490,"Autos, pickups y vans"
+Lunes a viernes,8,2,2018.95918367,490,Camiones de una unidad
+Lunes a viernes,8,3,80.37142857,490,Camiones articulados
+Lunes a viernes,8,4,845.24693878,490,Autobuses
+Lunes a viernes,8,5,101.70816327,490,Motocicletas
+Lunes a viernes,8,6,8655.05714286,490,Taxis y FHV
+Lunes a viernes,9,1,17574.94897959,490,"Autos, pickups y vans"
+Lunes a viernes,9,2,1912.72448980,490,Camiones de una unidad
+Lunes a viernes,9,3,68.47959184,490,Camiones articulados
+Lunes a viernes,9,4,586.57551020,490,Autobuses
+Lunes a viernes,9,5,90.18571429,490,Motocicletas
+Lunes a viernes,9,6,9410.22653061,490,Taxis y FHV
+Lunes a viernes,10,1,15618.20612245,490,"Autos, pickups y vans"
+Lunes a viernes,10,2,1668.58163265,490,Camiones de una unidad
+Lunes a viernes,10,3,58.40612245,490,Camiones articulados
+Lunes a viernes,10,4,411.93265306,490,Autobuses
+Lunes a viernes,10,5,88.75306122,490,Motocicletas
+Lunes a viernes,10,6,8925.83061224,490,Taxis y FHV
+Lunes a viernes,11,1,14681.15714286,490,"Autos, pickups y vans"
+Lunes a viernes,11,2,1478.25918367,490,Camiones de una unidad
+Lunes a viernes,11,3,54.95102041,490,Camiones articulados
+Lunes a viernes,11,4,339.60000000,490,Autobuses
+Lunes a viernes,11,5,90.05714286,490,Motocicletas
+Lunes a viernes,11,6,8369.88367347,490,Taxis y FHV
+Lunes a viernes,12,1,14098.08979592,490,"Autos, pickups y vans"
+Lunes a viernes,12,2,1338.64693878,490,Camiones de una unidad
+Lunes a viernes,12,3,52.84693878,490,Camiones articulados
+Lunes a viernes,12,4,361.73469388,490,Autobuses
+Lunes a viernes,12,5,87.49183673,490,Motocicletas
+Lunes a viernes,12,6,8247.22040816,490,Taxis y FHV
+Lunes a viernes,13,1,14059.31836735,490,"Autos, pickups y vans"
+Lunes a viernes,13,2,1182.64693878,490,Camiones de una unidad
+Lunes a viernes,13,3,48.18571429,490,Camiones articulados
+Lunes a viernes,13,4,483.84897959,490,Autobuses
+Lunes a viernes,13,5,86.58571429,490,Motocicletas
+Lunes a viernes,13,6,8151.29387755,490,Taxis y FHV
+Lunes a viernes,14,1,14824.33469388,490,"Autos, pickups y vans"
+Lunes a viernes,14,2,1022.85510204,490,Camiones de una unidad
+Lunes a viernes,14,3,42.04489796,490,Camiones articulados
+Lunes a viernes,14,4,595.83469388,490,Autobuses
+Lunes a viernes,14,5,93.87346939,490,Motocicletas
+Lunes a viernes,14,6,8414.72244898,490,Taxis y FHV
+Lunes a viernes,15,1,15130.46326531,490,"Autos, pickups y vans"
+Lunes a viernes,15,2,886.26530612,490,Camiones de una unidad
+Lunes a viernes,15,3,37.94285714,490,Camiones articulados
+Lunes a viernes,15,4,696.28775510,490,Autobuses
+Lunes a viernes,15,5,98.32857143,490,Motocicletas
+Lunes a viernes,15,6,8851.68775510,490,Taxis y FHV
+Lunes a viernes,16,1,14708.30204082,490,"Autos, pickups y vans"
+Lunes a viernes,16,2,737.76938776,490,Camiones de una unidad
+Lunes a viernes,16,3,32.50000000,490,Camiones articulados
+Lunes a viernes,16,4,685.35102041,490,Autobuses
+Lunes a viernes,16,5,98.13061224,490,Motocicletas
+Lunes a viernes,16,6,9316.76326531,490,Taxis y FHV
+Lunes a viernes,17,1,14435.57959184,490,"Autos, pickups y vans"
+Lunes a viernes,17,2,549.54489796,490,Camiones de una unidad
+Lunes a viernes,17,3,26.10612245,490,Camiones articulados
+Lunes a viernes,17,4,571.98163265,490,Autobuses
+Lunes a viernes,17,5,98.48775510,490,Motocicletas
+Lunes a viernes,17,6,9537.10612245,490,Taxis y FHV
+Lunes a viernes,18,1,14011.48163265,490,"Autos, pickups y vans"
+Lunes a viernes,18,2,449.35306122,490,Camiones de una unidad
+Lunes a viernes,18,3,22.96938776,490,Camiones articulados
+Lunes a viernes,18,4,468.90204082,490,Autobuses
+Lunes a viernes,18,5,97.62857143,490,Motocicletas
+Lunes a viernes,18,6,10342.59183673,490,Taxis y FHV
+Lunes a viernes,19,1,11939.01020408,490,"Autos, pickups y vans"
+Lunes a viernes,19,2,408.06530612,490,Camiones de una unidad
+Lunes a viernes,19,3,25.46326531,490,Camiones articulados
+Lunes a viernes,19,4,317.62244898,490,Autobuses
+Lunes a viernes,19,5,87.01428571,490,Motocicletas
+Lunes a viernes,19,6,10882.26326531,490,Taxis y FHV
+Lunes a viernes,20,1,9593.89183673,490,"Autos, pickups y vans"
+Lunes a viernes,20,2,361.89183673,490,Camiones de una unidad
+Lunes a viernes,20,3,34.56122449,490,Camiones articulados
+Lunes a viernes,20,4,225.62448980,490,Autobuses
+Lunes a viernes,20,5,72.82448980,490,Motocicletas
+Lunes a viernes,20,6,10426.68571429,490,Taxis y FHV
+Lunes a viernes,21,1,10124.71632653,490,"Autos, pickups y vans"
+Lunes a viernes,21,2,345.41428571,490,Camiones de una unidad
+Lunes a viernes,21,3,33.18367347,490,Camiones articulados
+Lunes a viernes,21,4,189.40816327,490,Autobuses
+Lunes a viernes,21,5,60.51224490,490,Motocicletas
+Lunes a viernes,21,6,10499.20408163,490,Taxis y FHV
+Lunes a viernes,22,1,9072.12040816,490,"Autos, pickups y vans"
+Lunes a viernes,22,2,276.28163265,490,Camiones de una unidad
+Lunes a viernes,22,3,35.52857143,490,Camiones articulados
+Lunes a viernes,22,4,169.11020408,490,Autobuses
+Lunes a viernes,22,5,49.07959184,490,Motocicletas
+Lunes a viernes,22,6,10148.90000000,490,Taxis y FHV
+Lunes a viernes,23,1,6520.51428571,490,"Autos, pickups y vans"
+Lunes a viernes,23,2,241.26122449,490,Camiones de una unidad
+Lunes a viernes,23,3,36.02857143,490,Camiones articulados
+Lunes a viernes,23,4,145.16734694,490,Autobuses
+Lunes a viernes,23,5,38.04081633,490,Motocicletas
+Lunes a viernes,23,6,8722.53877551,490,Taxis y FHV

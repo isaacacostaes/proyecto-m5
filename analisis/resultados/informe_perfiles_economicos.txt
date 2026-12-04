@@ -1,0 +1,107 @@
+PERFILES HORARIOS Y ALCANCE ECONOMICO - INFORME TECNICO
+Generado desde los CSV del proyecto. No sustituye las conclusiones personales.
+Cobertura: 2025-01-05 a 2026-11-21. Dias completos: 684.
+Unidades: entradas promedio por hora; igual peso por fecha.
+Perfil por clase: suma de cruces dentro de fecha y hora, despues promedio de fechas.
+Perfil conjunto: mantiene fijos cruce y clase; no suma entradas por vias excluidas.
+Fronteras: inicio 05 L-V o 09 fin de semana; fin 21 ambos.
+Comparaciones: 100*(promedio posterior/promedio anterior-1).
+
+AUTOS: SENSIBILIDAD DE LAS COMPARACIONES
+Lunes a viernes | Inicio Peak | +58.43% | +226.55% | No cambia de signo
+Lunes a viernes | Fin Peak | +5.53% | -10.85% | Cambia de signo
+Fin de semana | Inicio Peak | +2.95% | +21.82% | No cambia de signo
+Fin de semana | Fin Peak | +1.31% | -10.00% | Cambia de signo
+
+SENSIBILIDAD DE LAS SEIS CLASES
+Autos, pickups y vans | Lunes a viernes | Inicio Peak | +58.43% | +226.55% | No cambia de signo
+Autos, pickups y vans | Lunes a viernes | Fin Peak | +5.53% | -10.85% | Cambia de signo
+Autos, pickups y vans | Fin de semana | Inicio Peak | +2.95% | +21.82% | No cambia de signo
+Autos, pickups y vans | Fin de semana | Fin Peak | +1.31% | -10.00% | Cambia de signo
+Camiones de una unidad | Lunes a viernes | Inicio Peak | +93.70% | +179.39% | No cambia de signo
+Camiones de una unidad | Lunes a viernes | Fin Peak | -4.55% | -19.26% | No cambia de signo
+Camiones de una unidad | Fin de semana | Inicio Peak | -16.36% | -16.29% | No cambia de signo
+Camiones de una unidad | Fin de semana | Fin Peak | +0.39% | -8.07% | Cambia de signo
+Camiones articulados | Lunes a viernes | Inicio Peak | +35.45% | +61.38% | No cambia de signo
+Camiones articulados | Lunes a viernes | Fin Peak | -3.99% | +14.47% | Cambia de signo
+Camiones articulados | Fin de semana | Inicio Peak | -38.61% | -41.03% | No cambia de signo
+Camiones articulados | Fin de semana | Fin Peak | -10.37% | +9.31% | Cambia de signo
+Autobuses | Lunes a viernes | Inicio Peak | +289.65% | +886.19% | No cambia de signo
+Autobuses | Lunes a viernes | Fin Peak | -16.05% | -34.00% | No cambia de signo
+Autobuses | Fin de semana | Inicio Peak | +1.83% | +11.97% | No cambia de signo
+Autobuses | Fin de semana | Fin Peak | -9.62% | -19.62% | No cambia de signo
+Motocicletas | Lunes a viernes | Inicio Peak | +119.71% | +341.48% | No cambia de signo
+Motocicletas | Lunes a viernes | Fin Peak | -16.91% | -31.44% | No cambia de signo
+Motocicletas | Fin de semana | Inicio Peak | +23.05% | +53.39% | No cambia de signo
+Motocicletas | Fin de semana | Fin Peak | -13.35% | -27.96% | No cambia de signo
+Taxis y FHV | Lunes a viernes | Inicio Peak | +53.21% | +113.82% | No cambia de signo
+Taxis y FHV | Lunes a viernes | Fin Peak | +0.70% | -3.10% | Cambia de signo
+Taxis y FHV | Fin de semana | Inicio Peak | +15.40% | +30.24% | No cambia de signo
+Taxis y FHV | Fin de semana | Fin Peak | -2.25% | -5.41% | No cambia de signo
+
+AUTOS POR CRUCE: NIVELES, DIFERENCIAS Y PORCENTAJES
+Brooklyn Bridge | Lunes a viernes | Inicio Peak | 512.94 | 498.07 | -14.87 | -2.90%
+East 60th St | Lunes a viernes | Inicio Peak | 702.40 | 623.41 | -78.99 | -11.25%
+FDR Drive at 60th St | Lunes a viernes | Inicio Peak | 589.57 | 923.18 | +333.62 | +56.59%
+Holland Tunnel | Lunes a viernes | Inicio Peak | 594.67 | 1,340.67 | +745.99 | +125.45%
+Hugh L. Carey Tunnel | Lunes a viernes | Inicio Peak | 90.83 | 360.45 | +269.62 | +296.85%
+Lincoln Tunnel | Lunes a viernes | Inicio Peak | 627.49 | 1,453.40 | +825.91 | +131.62%
+Manhattan Bridge | Lunes a viernes | Inicio Peak | 295.82 | 382.50 | +86.69 | +29.30%
+Queens Midtown Tunnel | Lunes a viernes | Inicio Peak | 241.80 | 693.07 | +451.27 | +186.63%
+Queensboro Bridge | Lunes a viernes | Inicio Peak | 465.52 | 474.67 | +9.14 | +1.96%
+West 60th St | Lunes a viernes | Inicio Peak | 109.86 | 145.35 | +35.49 | +32.30%
+West Side Highway at 60th St | Lunes a viernes | Inicio Peak | 558.34 | 976.63 | +418.29 | +74.92%
+Williamsburg Bridge | Lunes a viernes | Inicio Peak | 702.54 | 829.14 | +126.61 | +18.02%
+Brooklyn Bridge | Lunes a viernes | Fin Peak | 519.73 | 689.37 | +169.63 | +32.64%
+East 60th St | Lunes a viernes | Fin Peak | 1,105.69 | 1,232.56 | +126.88 | +11.48%
+FDR Drive at 60th St | Lunes a viernes | Fin Peak | 1,273.72 | 1,285.33 | +11.61 | +0.91%
+Holland Tunnel | Lunes a viernes | Fin Peak | 1,060.61 | 1,060.56 | -0.04 | -0.00%
+Hugh L. Carey Tunnel | Lunes a viernes | Fin Peak | 506.69 | 402.03 | -104.66 | -20.66%
+Lincoln Tunnel | Lunes a viernes | Fin Peak | 955.74 | 962.84 | +7.11 | +0.74%
+Manhattan Bridge | Lunes a viernes | Fin Peak | 580.44 | 734.20 | +153.77 | +26.49%
+Queens Midtown Tunnel | Lunes a viernes | Fin Peak | 854.40 | 741.68 | -112.71 | -13.19%
+Queensboro Bridge | Lunes a viernes | Fin Peak | 472.13 | 574.39 | +102.26 | +21.66%
+West 60th St | Lunes a viernes | Fin Peak | 515.80 | 505.44 | -10.36 | -2.01%
+West Side Highway at 60th St | Lunes a viernes | Fin Peak | 949.28 | 987.68 | +38.40 | +4.04%
+Williamsburg Bridge | Lunes a viernes | Fin Peak | 799.67 | 948.63 | +148.96 | +18.63%
+Brooklyn Bridge | Fin de semana | Inicio Peak | 739.74 | 638.56 | -101.18 | -13.68%
+East 60th St | Fin de semana | Inicio Peak | 1,236.70 | 1,107.40 | -129.30 | -10.46%
+FDR Drive at 60th St | Fin de semana | Inicio Peak | 1,371.88 | 1,425.56 | +53.68 | +3.91%
+Holland Tunnel | Fin de semana | Inicio Peak | 1,441.98 | 1,617.69 | +175.70 | +12.18%
+Hugh L. Carey Tunnel | Fin de semana | Inicio Peak | 545.96 | 668.31 | +122.35 | +22.41%
+Lincoln Tunnel | Fin de semana | Inicio Peak | 1,227.22 | 1,485.50 | +258.28 | +21.05%
+Manhattan Bridge | Fin de semana | Inicio Peak | 985.95 | 890.18 | -95.77 | -9.71%
+Queens Midtown Tunnel | Fin de semana | Inicio Peak | 981.47 | 1,159.70 | +178.23 | +18.16%
+Queensboro Bridge | Fin de semana | Inicio Peak | 742.71 | 664.29 | -78.42 | -10.56%
+West 60th St | Fin de semana | Inicio Peak | 463.43 | 543.66 | +80.23 | +17.31%
+West Side Highway at 60th St | Fin de semana | Inicio Peak | 1,173.46 | 1,288.29 | +114.83 | +9.79%
+Williamsburg Bridge | Fin de semana | Inicio Peak | 1,386.16 | 1,170.06 | -216.10 | -15.59%
+Brooklyn Bridge | Fin de semana | Fin Peak | 568.71 | 682.30 | +113.59 | +19.97%
+East 60th St | Fin de semana | Fin Peak | 1,253.92 | 1,261.91 | +7.98 | +0.64%
+FDR Drive at 60th St | Fin de semana | Fin Peak | 1,387.16 | 1,410.92 | +23.76 | +1.71%
+Holland Tunnel | Fin de semana | Fin Peak | 1,491.83 | 1,472.32 | -19.51 | -1.31%
+Hugh L. Carey Tunnel | Fin de semana | Fin Peak | 620.69 | 535.10 | -85.58 | -13.79%
+Lincoln Tunnel | Fin de semana | Fin Peak | 1,717.96 | 1,628.02 | -89.94 | -5.24%
+Manhattan Bridge | Fin de semana | Fin Peak | 650.17 | 777.56 | +127.39 | +19.59%
+Queens Midtown Tunnel | Fin de semana | Fin Peak | 1,072.14 | 986.61 | -85.53 | -7.98%
+Queensboro Bridge | Fin de semana | Fin Peak | 517.27 | 606.70 | +89.43 | +17.29%
+West 60th St | Fin de semana | Fin Peak | 573.46 | 566.95 | -6.52 | -1.14%
+West Side Highway at 60th St | Fin de semana | Fin Peak | 1,183.99 | 1,139.88 | -44.11 | -3.73%
+Williamsburg Bridge | Fin de semana | Fin Peak | 898.16 | 1,023.84 | +125.68 | +13.99%
+
+VALIDACIONES
+La suma de perfiles de cruces recupera cada perfil vehicular.
+La suma de diferencias absolutas de cruces recupera cada diferencia agregada de autos.
+No se promedian porcentajes simples entre cruces.
+
+ALCANCE ECONOMICO
+t*=D'(Q*) es una condicion teorica, no una estimacion de este proyecto.
+Entradas no miden demoras; no hay demanda identificada ni costos externos.
+La franja no equivale a precio pagado: cobro diario de autos, creditos y exenciones.
+Taxis/FHV no son automaticamente un control causal.
+Cambios de signo entre ventanas indican sensibilidad; no una respuesta causal.
+Diferencias de perfiles no identifican elasticidades ni sustitucion de rutas.
+Los anos tienen coberturas calendario distintas. No se estima regresividad.
+
+REPRODUCCION
+python analisis/reproducir_perfiles.py

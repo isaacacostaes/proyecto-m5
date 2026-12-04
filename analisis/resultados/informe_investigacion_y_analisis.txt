@@ -1,0 +1,113 @@
+﻿INFORME DE INVESTIGACIÓN Y RESULTADOS DESCRIPTIVOS
+Proyecto: cargo por congestión de Nueva York. Preparado con Codex, 30/11/2026.
+Borrador técnico para revisión; no sustituye la bitácora ni las conclusiones personales de la página.
+
+PREGUNTA Y MODELO
+Se estudian diferencias de entradas alrededor de cambios horarios de tarifa, no el efecto causal de introducir el programa.
+Cada usuario compara el beneficio del viaje con combustible, tiempo y peaje. La congestión que provoca a otros es un costo externo.
+El equilibrio privado satisface beneficio marginal = costo marginal privado; el óptimo incorpora el daño marginal externo.
+Un impuesto pigouviano ideal internaliza ese daño en el óptimo. No se presupone que el cobro de Nueva York sea el óptimo.
+FHWA explica la lógica de igualar el cargo al costo impuesto a terceros para mejorar la eficiencia (fuente al final).
+
+CONTEXTO DOCUMENTADO
+MTA define Peak de 05:00 a 21:00 entre semana y de 09:00 a 21:00 sábados y domingos.
+Para autos con E-ZPass, la tarifa publicada es 9 dólares en Peak y 2.25 en Overnight; se cobra una vez al día.
+Los túneles elegibles tienen créditos durante Peak. Exenciones y descuentos hacen que la franja no equivalga al precio pagado.
+Taxis/FHV inscritos tienen un cargo por viaje constante entre franjas: 0.75 o 1.50 dólares según servicio.
+Por ello se presentan por separado; no permiten aislar el efecto del precio en otros vehículos.
+El catálogo MTA advierte que los conteos no permiten calcular ingresos: faltan pagos, exenciones y entradas repetidas.
+Solo se consultaron documentos públicos; no se descargaron ni incorporaron nuevas observaciones.
+
+DATOS Y AUDITORÍA
+Archivo local: 1,185,264 filas, 686 días entre 2025-01-05 y 2026-11-21.
+Entradas a zona en todo el archivo: 332,651,114; vías excluidas: 43,540,547 (no sumadas al resultado principal).
+Días completos usados: 684. Días de 23 horas separados: {'2025-03-09': 23, '2026-03-08': 23}.
+Sin claves duplicadas, valores faltantes, conteos negativos ni desacuerdos con la franja publicada.
+La integridad interna no autentica que cada observación coincida con el sistema original de MTA; no se contrastó contra una descarga nueva.
+
+MÉTODO
+Primero se suman las entradas de cruces/clases según el grupo; después se promedian días con igual peso.
+Cada comparación empareja dos horas del mismo día: 04–05 frente a 05–06, 08–09 frente a 09–10 o 20–21 frente a 21–22.
+Variación = 100 × (promedio posterior / promedio anterior − 1). No es el promedio de porcentajes diarios.
+Los niveles de ambas franjas se expresan por hora observada, porque Peak y Overnight duran distinto.
+Lunes-viernes incluye festivos: no se dispone de calendario de feriados en los archivos.
+No hay aleatoriedad, regresión causal, pruebas de significancia ni estimación de elasticidad.
+
+RESULTADOS: AUTOS, PICKUPS Y VANS
+Fin de semana, Inicio Peak (09:00): 12,296.68 → 12,659.20 entradas/h; diferencia +362.52; variación +2.95%; 194 pares. Signo previsto: no coincide.
+Fin de semana, Fin Peak (21:00): 11,935.47 → 12,092.11 entradas/h; diferencia +156.64; variación +1.31%; 194 pares. Signo previsto: coincide.
+Lunes a viernes, Inicio Peak (05:00): 5,491.76 → 8,700.53 entradas/h; diferencia +3,208.77; variación +58.43%; 490 pares. Signo previsto: no coincide.
+Lunes a viernes, Fin Peak (21:00): 9,593.89 → 10,124.72 entradas/h; diferencia +530.82; variación +5.53%; 490 pares. Signo previsto: coincide.
+La predicción descriptiva simple coincide en 2 de 4 comparaciones; eso no identifica causalidad ni refuta por sí solo la teoría ceteris paribus.
+
+RESULTADOS POR VEHÍCULO (variación porcentual)
+Autos, pickups y vans | Fin de semana | Inicio Peak: +2.95%
+Autos, pickups y vans | Fin de semana | Fin Peak: +1.31%
+Camiones de una unidad | Fin de semana | Inicio Peak: -16.36%
+Camiones de una unidad | Fin de semana | Fin Peak: +0.39%
+Camiones articulados | Fin de semana | Inicio Peak: -38.61%
+Camiones articulados | Fin de semana | Fin Peak: -10.37%
+Autobuses | Fin de semana | Inicio Peak: +1.83%
+Autobuses | Fin de semana | Fin Peak: -9.62%
+Motocicletas | Fin de semana | Inicio Peak: +23.05%
+Motocicletas | Fin de semana | Fin Peak: -13.35%
+Taxis y FHV | Fin de semana | Inicio Peak: +15.40%
+Taxis y FHV | Fin de semana | Fin Peak: -2.25%
+Autos, pickups y vans | Lunes a viernes | Inicio Peak: +58.43%
+Autos, pickups y vans | Lunes a viernes | Fin Peak: +5.53%
+Camiones de una unidad | Lunes a viernes | Inicio Peak: +93.70%
+Camiones de una unidad | Lunes a viernes | Fin Peak: -4.55%
+Camiones articulados | Lunes a viernes | Inicio Peak: +35.45%
+Camiones articulados | Lunes a viernes | Fin Peak: -3.99%
+Autobuses | Lunes a viernes | Inicio Peak: +289.65%
+Autobuses | Lunes a viernes | Fin Peak: -16.05%
+Motocicletas | Lunes a viernes | Inicio Peak: +119.71%
+Motocicletas | Lunes a viernes | Fin Peak: -16.91%
+Taxis y FHV | Lunes a viernes | Inicio Peak: +53.21%
+Taxis y FHV | Lunes a viernes | Fin Peak: +0.70%
+
+ROBUSTEZ DESCRIPTIVA EN AUTOS
+Ventanas de dos horas | Fin de semana | Inicio Peak: +21.82% (194 días).
+Ventanas de dos horas | Fin de semana | Fin Peak: -10.00% (194 días).
+Ventanas de dos horas | Lunes a viernes | Inicio Peak: +226.55% (490 días).
+Ventanas de dos horas | Lunes a viernes | Fin Peak: -10.85% (490 días).
+Incluyendo días de 23 horas | Fin de semana | Inicio Peak: +2.97% (196 días).
+Incluyendo días de 23 horas | Fin de semana | Fin Peak: +1.34% (196 días).
+Incluyendo días de 23 horas | Lunes a viernes | Inicio Peak: +58.43% (490 días).
+Incluyendo días de 23 horas | Lunes a viernes | Fin Peak: +5.53% (490 días).
+Separación por año | 2025 | Fin de semana | Inicio Peak: +2.83% (102 días).
+Separación por año | 2025 | Fin de semana | Fin Peak: +2.27% (102 días).
+Separación por año | 2026 | Fin de semana | Inicio Peak: +3.09% (92 días).
+Separación por año | 2026 | Fin de semana | Fin Peak: +0.16% (92 días).
+Separación por año | 2025 | Lunes a viernes | Inicio Peak: +54.43% (258 días).
+Separación por año | 2025 | Lunes a viernes | Fin Peak: +6.81% (258 días).
+Separación por año | 2026 | Lunes a viernes | Inicio Peak: +63.36% (232 días).
+Separación por año | 2026 | Lunes a viernes | Fin Peak: +3.99% (232 días).
+
+LÍMITES Y EXPLICACIONES ALTERNATIVAS
+La demanda también cambia con la hora: trabajo, escuela, ocio y reparto pueden explicar los saltos sin atribuirlos al peaje.
+La comparación anual usa periodos calendario distintos; no representa una estimación limpia del cambio entre años.
+Faltan datos previos al programa, un contrafactual, clima, festivos, ingresos y decisiones individuales.
+Entradas no son personas ni vehículos únicos. El archivo horario no distingue explícitamente la hora repetida de otoño.
+No permite medir congestión efectiva, contaminación, bienestar, recaudación, elasticidad o el peaje óptimo.
+Grupos pequeños pueden mostrar porcentajes grandes sobre bases reducidas; consultar niveles y pares en los CSV.
+Un cambio de signo al ampliar la ventana indica sensibilidad a la elección de horas.
+
+FUENTES CONSULTADAS (30/11/2026)
+Datos MTA (catálogo y diccionario): https://data.ny.gov/d/t6yz-b64h
+MTA: franjas, tarifas y créditos: https://www.mta.info/fares-tolls/tolls/congestion-relief-zone/about
+MTA: régimen de taxis y FHV: https://www.mta.info/fares-tolls/tolls/congestion-relief-zone/taxi-fhv-tolls
+FHWA: costo marginal y eficiencia: https://www.fhwa.dot.gov/policy/hcas/final/three.cfm
+
+ARCHIVOS Y REPRODUCCIÓN
+Desde la raíz: python analisis/analizar_congestion.py
+Dependencias: las incluidas en requirements.txt. Versiones usadas y huellas SHA-256: resultados/auditoria.json.
+CSV de resultados en analisis/resultados; tres figuras en sitio/figuras. El script no modifica datos, bitácora o página.
+cambios_por_cruce_y_vehiculo.csv contiene todas las combinaciones; cambios_autos_por_cruce.csv respalda su figura.
+PASOS DEL CÓDIGO: validar datos; formar grupos; emparejar horas; calcular métricas; exportar tablas; dibujar figuras; escribir este informe.
+
+PREGUNTAS PARA LA DEFENSA
+1. ¿Por qué se suman los cruces antes de promediar días y por qué no se comparan totales brutos de franjas de distinta duración?
+2. Si las entradas suben al comenzar Peak, ¿qué explicación alternativa ofrece la demanda de viajes y qué falta para atribuirlo al precio?
+
+PENDIENTES DEL ESTUDIANTE: confirmar nombre y especificación; revisión real de un compañero; escribir bitácora y conclusiones de la página; publicar y practicar defensa.

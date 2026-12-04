@@ -1,0 +1,289 @@
+﻿tipo_dia,clase_id,cruce_id,cambio,hora_cambio,ventana_horas,dias_pareados,antes_entradas_por_hora,despues_entradas_por_hora,diferencia_entradas_por_hora,variacion_pct,vehiculo,cruce
+Fin de semana,1,1,Inicio Peak,9,1,194,739.73711340,638.55670103,-101.18041237,-13.67788780,"Autos, pickups y vans",Brooklyn Bridge
+Fin de semana,1,1,Fin Peak,21,1,194,568.70618557,682.29896907,113.59278351,19.97389626,"Autos, pickups y vans",Brooklyn Bridge
+Fin de semana,1,2,Inicio Peak,9,1,194,1236.70103093,1107.40206186,-129.29896907,-10.45515172,"Autos, pickups y vans",East 60th St
+Fin de semana,1,2,Fin Peak,21,1,194,1253.92268041,1261.90721649,7.98453608,0.63676463,"Autos, pickups y vans",East 60th St
+Fin de semana,1,3,Inicio Peak,9,1,194,1371.88144330,1425.55670103,53.67525773,3.91252888,"Autos, pickups y vans",FDR Drive at 60th St
+Fin de semana,1,3,Fin Peak,21,1,194,1387.15979381,1410.91752577,23.75773196,1.71268891,"Autos, pickups y vans",FDR Drive at 60th St
+Fin de semana,1,4,Inicio Peak,9,1,194,1441.98453608,1617.68556701,175.70103093,12.18466818,"Autos, pickups y vans",Holland Tunnel
+Fin de semana,1,4,Fin Peak,21,1,194,1491.82989691,1472.31958763,-19.51030928,-1.30781058,"Autos, pickups y vans",Holland Tunnel
+Fin de semana,1,5,Inicio Peak,9,1,194,545.96391753,668.31443299,122.35051546,22.41000028,"Autos, pickups y vans",Hugh L. Carey Tunnel
+Fin de semana,1,5,Fin Peak,21,1,194,620.68556701,535.10309278,-85.58247423,-13.78837833,"Autos, pickups y vans",Hugh L. Carey Tunnel
+Fin de semana,1,6,Inicio Peak,9,1,194,1227.22164948,1485.50000000,258.27835052,21.04577854,"Autos, pickups y vans",Lincoln Tunnel
+Fin de semana,1,6,Fin Peak,21,1,194,1717.95876289,1628.02061856,-89.93814433,-5.23517481,"Autos, pickups y vans",Lincoln Tunnel
+Fin de semana,1,7,Inicio Peak,9,1,194,985.94845361,890.17525773,-95.77319588,-9.71381369,"Autos, pickups y vans",Manhattan Bridge
+Fin de semana,1,7,Fin Peak,21,1,194,650.17010309,777.55670103,127.38659794,19.59281076,"Autos, pickups y vans",Manhattan Bridge
+Fin de semana,1,8,Inicio Peak,9,1,194,981.47422680,1159.70103093,178.22680412,18.15909163,"Autos, pickups y vans",Queens Midtown Tunnel
+Fin de semana,1,8,Fin Peak,21,1,194,1072.13917526,986.61340206,-85.52577320,-7.97711483,"Autos, pickups y vans",Queens Midtown Tunnel
+Fin de semana,1,9,Inicio Peak,9,1,194,742.71134021,664.29381443,-78.41752577,-10.55827770,"Autos, pickups y vans",Queensboro Bridge
+Fin de semana,1,9,Fin Peak,21,1,194,517.27319588,606.70103093,89.42783505,17.28831800,"Autos, pickups y vans",Queensboro Bridge
+Fin de semana,1,10,Inicio Peak,9,1,194,463.43298969,543.66494845,80.23195876,17.31252642,"Autos, pickups y vans",West 60th St
+Fin de semana,1,10,Fin Peak,21,1,194,573.46391753,566.94845361,-6.51546392,-1.13615935,"Autos, pickups y vans",West 60th St
+Fin de semana,1,11,Inicio Peak,9,1,194,1173.45876289,1288.28865979,114.82989691,9.78559286,"Autos, pickups y vans",West Side Highway at 60th St
+Fin de semana,1,11,Fin Peak,21,1,194,1183.99484536,1139.88144330,-44.11340206,-3.72581031,"Autos, pickups y vans",West Side Highway at 60th St
+Fin de semana,1,12,Inicio Peak,9,1,194,1386.16494845,1170.06185567,-216.10309278,-15.58999836,"Autos, pickups y vans",Williamsburg Bridge
+Fin de semana,1,12,Fin Peak,21,1,194,898.16494845,1023.84020619,125.67525773,13.99244737,"Autos, pickups y vans",Williamsburg Bridge
+Fin de semana,2,1,Inicio Peak,9,1,194,10.19587629,8.56185567,-1.63402062,-16.02628918,Camiones de una unidad,Brooklyn Bridge
+Fin de semana,2,1,Fin Peak,21,1,194,4.47422680,4.13917526,-0.33505155,-7.48847926,Camiones de una unidad,Brooklyn Bridge
+Fin de semana,2,2,Inicio Peak,9,1,194,91.26288660,78.46907216,-12.79381443,-14.01863880,Camiones de una unidad,East 60th St
+Fin de semana,2,2,Fin Peak,21,1,194,30.98969072,32.85051546,1.86082474,6.00465735,Camiones de una unidad,East 60th St
+Fin de semana,2,3,Inicio Peak,9,1,194,16.08247423,15.47938144,-0.60309278,-3.75000000,Camiones de una unidad,FDR Drive at 60th St
+Fin de semana,2,3,Fin Peak,21,1,194,8.64948454,8.12886598,-0.52061856,-6.01907032,Camiones de una unidad,FDR Drive at 60th St
+Fin de semana,2,4,Inicio Peak,9,1,194,42.38659794,45.61340206,3.22680412,7.61279338,Camiones de una unidad,Holland Tunnel
+Fin de semana,2,4,Fin Peak,21,1,194,19.88659794,21.22164948,1.33505155,6.71332297,Camiones de una unidad,Holland Tunnel
+Fin de semana,2,5,Inicio Peak,9,1,194,18.12371134,14.98969072,-3.13402062,-17.29237770,Camiones de una unidad,Hugh L. Carey Tunnel
+Fin de semana,2,5,Fin Peak,21,1,194,5.81958763,4.92783505,-0.89175258,-15.32329495,Camiones de una unidad,Hugh L. Carey Tunnel
+Fin de semana,2,6,Inicio Peak,9,1,194,86.80927835,69.95360825,-16.85567010,-19.41689923,Camiones de una unidad,Lincoln Tunnel
+Fin de semana,2,6,Fin Peak,21,1,194,45.44329897,43.96391753,-1.47938144,-3.25544465,Camiones de una unidad,Lincoln Tunnel
+Fin de semana,2,7,Inicio Peak,9,1,194,72.54639175,59.27319588,-13.27319588,-18.29614893,Camiones de una unidad,Manhattan Bridge
+Fin de semana,2,7,Fin Peak,21,1,194,14.00515464,16.45876289,2.45360825,17.51932278,Camiones de una unidad,Manhattan Bridge
+Fin de semana,2,8,Inicio Peak,9,1,194,60.03092784,48.08247423,-11.94845361,-19.90382964,Camiones de una unidad,Queens Midtown Tunnel
+Fin de semana,2,8,Fin Peak,21,1,194,22.64948454,19.03092784,-3.61855670,-15.97633136,Camiones de una unidad,Queens Midtown Tunnel
+Fin de semana,2,9,Inicio Peak,9,1,194,99.31443299,67.78350515,-31.53092784,-31.74858566,Camiones de una unidad,Queensboro Bridge
+Fin de semana,2,9,Fin Peak,21,1,194,15.17010309,21.05154639,5.88144330,38.76996262,Camiones de una unidad,Queensboro Bridge
+Fin de semana,2,10,Inicio Peak,9,1,194,49.36082474,52.48453608,3.12371134,6.32832080,Camiones de una unidad,West 60th St
+Fin de semana,2,10,Fin Peak,21,1,194,22.82989691,18.94329897,-3.88659794,-17.02415895,Camiones de una unidad,West 60th St
+Fin de semana,2,11,Inicio Peak,9,1,194,13.13917526,12.98969072,-0.14948454,-1.13770106,Camiones de una unidad,West Side Highway at 60th St
+Fin de semana,2,11,Fin Peak,21,1,194,5.73711340,5.49484536,-0.24226804,-4.22282120,Camiones de una unidad,West Side Highway at 60th St
+Fin de semana,2,12,Inicio Peak,9,1,194,86.38144330,66.30927835,-20.07216495,-23.23666309,Camiones de una unidad,Williamsburg Bridge
+Fin de semana,2,12,Fin Peak,21,1,194,11.29381443,11.53608247,0.24226804,2.14513921,Camiones de una unidad,Williamsburg Bridge
+Fin de semana,3,1,Inicio Peak,9,1,194,0.12371134,0.10309278,-0.02061856,-16.66666667,Camiones articulados,Brooklyn Bridge
+Fin de semana,3,1,Fin Peak,21,1,194,0.06701031,0.03608247,-0.03092784,-46.15384615,Camiones articulados,Brooklyn Bridge
+Fin de semana,3,2,Inicio Peak,9,1,194,5.39690722,3.43814433,-1.95876289,-36.29417383,Camiones articulados,East 60th St
+Fin de semana,3,2,Fin Peak,21,1,194,1.74226804,3.14948454,1.40721649,80.76923077,Camiones articulados,East 60th St
+Fin de semana,3,3,Inicio Peak,9,1,194,0.13917526,0.10309278,-0.03608247,-25.92592593,Camiones articulados,FDR Drive at 60th St
+Fin de semana,3,3,Fin Peak,21,1,194,0.08762887,0.09278351,0.00515464,5.88235294,Camiones articulados,FDR Drive at 60th St
+Fin de semana,3,4,Inicio Peak,9,1,194,0.74742268,0.71134021,-0.03608247,-4.82758621,Camiones articulados,Holland Tunnel
+Fin de semana,3,4,Fin Peak,21,1,194,0.82989691,0.71134021,-0.11855670,-14.28571429,Camiones articulados,Holland Tunnel
+Fin de semana,3,5,Inicio Peak,9,1,194,0.21134021,0.30927835,0.09793814,46.34146341,Camiones articulados,Hugh L. Carey Tunnel
+Fin de semana,3,5,Fin Peak,21,1,194,0.09278351,0.08247423,-0.01030928,-11.11111111,Camiones articulados,Hugh L. Carey Tunnel
+Fin de semana,3,6,Inicio Peak,9,1,194,5.32474227,4.22680412,-1.09793814,-20.61955470,Camiones articulados,Lincoln Tunnel
+Fin de semana,3,6,Fin Peak,21,1,194,9.88659794,6.47938144,-3.40721649,-34.46298227,Camiones articulados,Lincoln Tunnel
+Fin de semana,3,7,Inicio Peak,9,1,194,3.11855670,3.05670103,-0.06185567,-1.98347107,Camiones articulados,Manhattan Bridge
+Fin de semana,3,7,Fin Peak,21,1,194,5.94329897,5.09278351,-0.85051546,-14.31049436,Camiones articulados,Manhattan Bridge
+Fin de semana,3,8,Inicio Peak,9,1,194,1.68041237,1.46907216,-0.21134021,-12.57668712,Camiones articulados,Queens Midtown Tunnel
+Fin de semana,3,8,Fin Peak,21,1,194,1.19587629,1.01546392,-0.18041237,-15.08620690,Camiones articulados,Queens Midtown Tunnel
+Fin de semana,3,9,Inicio Peak,9,1,194,15.60309278,5.15979381,-10.44329897,-66.93095474,Camiones articulados,Queensboro Bridge
+Fin de semana,3,9,Fin Peak,21,1,194,0.73195876,1.51546392,0.78350515,107.04225352,Camiones articulados,Queensboro Bridge
+Fin de semana,3,10,Inicio Peak,9,1,194,3.60824742,2.70618557,-0.90206186,-25.00000000,Camiones articulados,West 60th St
+Fin de semana,3,10,Fin Peak,21,1,194,1.09278351,1.51030928,0.41752577,38.20754717,Camiones articulados,West 60th St
+Fin de semana,3,11,Inicio Peak,9,1,194,0.19072165,0.15979381,-0.03092784,-16.21621622,Camiones articulados,West Side Highway at 60th St
+Fin de semana,3,11,Fin Peak,21,1,194,0.20618557,0.14948454,-0.05670103,-27.50000000,Camiones articulados,West Side Highway at 60th St
+Fin de semana,3,12,Inicio Peak,9,1,194,5.86082474,4.34536082,-1.51546392,-25.85751979,Camiones articulados,Williamsburg Bridge
+Fin de semana,3,12,Fin Peak,21,1,194,0.63917526,0.34536082,-0.29381443,-45.96774194,Camiones articulados,Williamsburg Bridge
+Fin de semana,4,1,Inicio Peak,9,1,194,0.57731959,0.58762887,0.01030928,1.78571429,Autobuses,Brooklyn Bridge
+Fin de semana,4,1,Fin Peak,21,1,194,0.41237113,0.40721649,-0.00515464,-1.25000000,Autobuses,Brooklyn Bridge
+Fin de semana,4,2,Inicio Peak,9,1,194,52.40206186,56.94845361,4.54639175,8.67597875,Autobuses,East 60th St
+Fin de semana,4,2,Fin Peak,21,1,194,50.63917526,48.18556701,-2.45360825,-4.84527687,Autobuses,East 60th St
+Fin de semana,4,3,Inicio Peak,9,1,194,3.65979381,4.54123711,0.88144330,24.08450704,Autobuses,FDR Drive at 60th St
+Fin de semana,4,3,Fin Peak,21,1,194,1.75257732,1.69072165,-0.06185567,-3.52941176,Autobuses,FDR Drive at 60th St
+Fin de semana,4,4,Inicio Peak,9,1,194,9.63917526,10.65979381,1.02061856,10.58823529,Autobuses,Holland Tunnel
+Fin de semana,4,4,Fin Peak,21,1,194,4.86082474,3.07216495,-1.78865979,-36.79745493,Autobuses,Holland Tunnel
+Fin de semana,4,5,Inicio Peak,9,1,194,20.75257732,21.61855670,0.86597938,4.17287630,Autobuses,Hugh L. Carey Tunnel
+Fin de semana,4,5,Fin Peak,21,1,194,11.92268041,9.74742268,-2.17525773,-18.24470385,Autobuses,Hugh L. Carey Tunnel
+Fin de semana,4,6,Inicio Peak,9,1,194,79.34020619,72.59793814,-6.74226804,-8.49792100,Autobuses,Lincoln Tunnel
+Fin de semana,4,6,Fin Peak,21,1,194,44.84536082,39.16494845,-5.68041237,-12.66666667,Autobuses,Lincoln Tunnel
+Fin de semana,4,7,Inicio Peak,9,1,194,11.05154639,12.52577320,1.47422680,13.33955224,Autobuses,Manhattan Bridge
+Fin de semana,4,7,Fin Peak,21,1,194,7.71649485,9.55154639,1.83505155,23.78089512,Autobuses,Manhattan Bridge
+Fin de semana,4,8,Inicio Peak,9,1,194,18.95876289,18.64432990,-0.31443299,-1.65851006,Autobuses,Queens Midtown Tunnel
+Fin de semana,4,8,Fin Peak,21,1,194,18.50000000,14.87628866,-3.62371134,-19.58762887,Autobuses,Queens Midtown Tunnel
+Fin de semana,4,9,Inicio Peak,9,1,194,12.61855670,12.50000000,-0.11855670,-0.93954248,Autobuses,Queensboro Bridge
+Fin de semana,4,9,Fin Peak,21,1,194,9.06185567,7.97422680,-1.08762887,-12.00227531,Autobuses,Queensboro Bridge
+Fin de semana,4,10,Inicio Peak,9,1,194,28.56185567,31.50000000,2.93814433,10.28695181,Autobuses,West 60th St
+Fin de semana,4,10,Fin Peak,21,1,194,32.12886598,31.38659794,-0.74226804,-2.31028397,Autobuses,West 60th St
+Fin de semana,4,11,Inicio Peak,9,1,194,8.25773196,8.08247423,-0.17525773,-2.12234707,Autobuses,West Side Highway at 60th St
+Fin de semana,4,11,Fin Peak,21,1,194,7.51030928,6.01030928,-1.50000000,-19.97254633,Autobuses,West Side Highway at 60th St
+Fin de semana,4,12,Inicio Peak,9,1,194,11.76288660,12.08762887,0.32474227,2.76073620,Autobuses,Williamsburg Bridge
+Fin de semana,4,12,Fin Peak,21,1,194,7.27835052,5.64432990,-1.63402062,-22.45042493,Autobuses,Williamsburg Bridge
+Fin de semana,5,1,Inicio Peak,9,1,194,2.69072165,2.67525773,-0.01546392,-0.57471264,Motocicletas,Brooklyn Bridge
+Fin de semana,5,1,Fin Peak,21,1,194,1.72680412,1.70103093,-0.02577320,-1.49253731,Motocicletas,Brooklyn Bridge
+Fin de semana,5,2,Inicio Peak,9,1,194,11.61340206,14.14948454,2.53608247,21.83754993,Motocicletas,East 60th St
+Fin de semana,5,2,Fin Peak,21,1,194,25.41237113,21.78350515,-3.62886598,-14.27991886,Motocicletas,East 60th St
+Fin de semana,5,3,Inicio Peak,9,1,194,5.37628866,5.89175258,0.51546392,9.58772771,Motocicletas,FDR Drive at 60th St
+Fin de semana,5,3,Fin Peak,21,1,194,5.02061856,4.61340206,-0.40721649,-8.11088296,Motocicletas,FDR Drive at 60th St
+Fin de semana,5,4,Inicio Peak,9,1,194,0.95876289,1.32474227,0.36597938,38.17204301,Motocicletas,Holland Tunnel
+Fin de semana,5,4,Fin Peak,21,1,194,0.95876289,0.74742268,-0.21134021,-22.04301075,Motocicletas,Holland Tunnel
+Fin de semana,5,5,Inicio Peak,9,1,194,2.08247423,1.82474227,-0.25773196,-12.37623762,Motocicletas,Hugh L. Carey Tunnel
+Fin de semana,5,5,Fin Peak,21,1,194,0.89690722,0.87628866,-0.02061856,-2.29885057,Motocicletas,Hugh L. Carey Tunnel
+Fin de semana,5,6,Inicio Peak,9,1,194,3.41752577,4.14432990,0.72680412,21.26696833,Motocicletas,Lincoln Tunnel
+Fin de semana,5,6,Fin Peak,21,1,194,4.41752577,3.96907216,-0.44845361,-10.15169195,Motocicletas,Lincoln Tunnel
+Fin de semana,5,7,Inicio Peak,9,1,194,3.59793814,5.07731959,1.47938144,41.11747851,Motocicletas,Manhattan Bridge
+Fin de semana,5,7,Fin Peak,21,1,194,2.96907216,2.75773196,-0.21134021,-7.11805556,Motocicletas,Manhattan Bridge
+Fin de semana,5,8,Inicio Peak,9,1,194,2.48969072,2.46391753,-0.02577320,-1.03519669,Motocicletas,Queens Midtown Tunnel
+Fin de semana,5,8,Fin Peak,21,1,194,1.51030928,1.42783505,-0.08247423,-5.46075085,Motocicletas,Queens Midtown Tunnel
+Fin de semana,5,9,Inicio Peak,9,1,194,4.46907216,5.39175258,0.92268041,20.64590542,Motocicletas,Queensboro Bridge
+Fin de semana,5,9,Fin Peak,21,1,194,2.90206186,2.48969072,-0.41237113,-14.20959147,Motocicletas,Queensboro Bridge
+Fin de semana,5,10,Inicio Peak,9,1,194,5.46907216,7.98969072,2.52061856,46.08859566,Motocicletas,West 60th St
+Fin de semana,5,10,Fin Peak,21,1,194,15.08247423,12.57216495,-2.51030928,-16.64388243,Motocicletas,West 60th St
+Fin de semana,5,11,Inicio Peak,9,1,194,2.63917526,3.55154639,0.91237113,34.57031250,Motocicletas,West Side Highway at 60th St
+Fin de semana,5,11,Fin Peak,21,1,194,2.72164948,2.19072165,-0.53092784,-19.50757576,Motocicletas,West Side Highway at 60th St
+Fin de semana,5,12,Inicio Peak,9,1,194,4.53092784,6.22164948,1.69072165,37.31513083,Motocicletas,Williamsburg Bridge
+Fin de semana,5,12,Fin Peak,21,1,194,3.19587629,2.76804124,-0.42783505,-13.38709677,Motocicletas,Williamsburg Bridge
+Fin de semana,6,1,Inicio Peak,9,1,194,439.10824742,489.86082474,50.75257732,11.55810159,Taxis y FHV,Brooklyn Bridge
+Fin de semana,6,1,Fin Peak,21,1,194,521.43814433,519.55154639,-1.88659794,-0.36180666,Taxis y FHV,Brooklyn Bridge
+Fin de semana,6,2,Inicio Peak,9,1,194,1109.73711340,1354.08762887,244.35051546,22.01877476,Taxis y FHV,East 60th St
+Fin de semana,6,2,Fin Peak,21,1,194,2090.05154639,2072.22680412,-17.82474227,-0.85283745,Taxis y FHV,East 60th St
+Fin de semana,6,3,Inicio Peak,9,1,194,582.48453608,694.09793814,111.61340206,19.16160776,Taxis y FHV,FDR Drive at 60th St
+Fin de semana,6,3,Fin Peak,21,1,194,935.57731959,918.05670103,-17.52061856,-1.87270664,Taxis y FHV,FDR Drive at 60th St
+Fin de semana,6,4,Inicio Peak,9,1,194,396.82989691,387.98453608,-8.84536082,-2.22900565,Taxis y FHV,Holland Tunnel
+Fin de semana,6,4,Fin Peak,21,1,194,527.97422680,511.72164948,-16.25257732,-3.07828990,Taxis y FHV,Holland Tunnel
+Fin de semana,6,5,Inicio Peak,9,1,194,178.79381443,216.07216495,37.27835052,20.84991063,Taxis y FHV,Hugh L. Carey Tunnel
+Fin de semana,6,5,Fin Peak,21,1,194,242.64948454,224.15463918,-18.49484536,-7.62204189,Taxis y FHV,Hugh L. Carey Tunnel
+Fin de semana,6,6,Inicio Peak,9,1,194,203.49484536,233.16494845,29.67010309,14.58027256,Taxis y FHV,Lincoln Tunnel
+Fin de semana,6,6,Fin Peak,21,1,194,417.09278351,390.63917526,-26.45360825,-6.34237975,Taxis y FHV,Lincoln Tunnel
+Fin de semana,6,7,Inicio Peak,9,1,194,344.91752577,410.51546392,65.59793814,19.01844158,Taxis y FHV,Manhattan Bridge
+Fin de semana,6,7,Fin Peak,21,1,194,523.35051546,538.55154639,15.20103093,2.90456023,Taxis y FHV,Manhattan Bridge
+Fin de semana,6,8,Inicio Peak,9,1,194,551.73711340,650.13402062,98.39690722,17.83402001,Taxis y FHV,Queens Midtown Tunnel
+Fin de semana,6,8,Fin Peak,21,1,194,931.42783505,906.21134021,-25.21649485,-2.70729453,Taxis y FHV,Queens Midtown Tunnel
+Fin de semana,6,9,Inicio Peak,9,1,194,764.06185567,791.20103093,27.13917526,3.55196049,Taxis y FHV,Queensboro Bridge
+Fin de semana,6,9,Fin Peak,21,1,194,606.65979381,573.70618557,-32.95360825,-5.43197499,Taxis y FHV,Queensboro Bridge
+Fin de semana,6,10,Inicio Peak,9,1,194,576.48969072,736.24226804,159.75257732,27.71126351,Taxis y FHV,West 60th St
+Fin de semana,6,10,Fin Peak,21,1,194,1025.58762887,998.84020619,-26.74742268,-2.60800949,Taxis y FHV,West 60th St
+Fin de semana,6,11,Inicio Peak,9,1,194,365.15979381,418.94329897,53.78350515,14.72875877,Taxis y FHV,West Side Highway at 60th St
+Fin de semana,6,11,Fin Peak,21,1,194,494.75257732,491.19587629,-3.55670103,-0.71888479,Taxis y FHV,West Side Highway at 60th St
+Fin de semana,6,12,Inicio Peak,9,1,194,523.89690722,583.92268041,60.02577320,11.45755441,Taxis y FHV,Williamsburg Bridge
+Fin de semana,6,12,Fin Peak,21,1,194,874.39690722,839.38144330,-35.01546392,-4.00452742,Taxis y FHV,Williamsburg Bridge
+Lunes a viernes,1,1,Inicio Peak,5,1,490,512.93673469,498.06734694,-14.86938776,-2.89887363,"Autos, pickups y vans",Brooklyn Bridge
+Lunes a viernes,1,1,Fin Peak,21,1,490,519.73469388,689.36734694,169.63265306,32.63831625,"Autos, pickups y vans",Brooklyn Bridge
+Lunes a viernes,1,2,Inicio Peak,5,1,490,702.39591837,623.41020408,-78.98571429,-11.24518412,"Autos, pickups y vans",East 60th St
+Lunes a viernes,1,2,Fin Peak,21,1,490,1105.68571429,1232.56326531,126.87755102,11.47501043,"Autos, pickups y vans",East 60th St
+Lunes a viernes,1,3,Inicio Peak,5,1,490,589.56734694,923.18367347,333.61632653,56.58663565,"Autos, pickups y vans",FDR Drive at 60th St
+Lunes a viernes,1,3,Fin Peak,21,1,490,1273.72244898,1285.33265306,11.61020408,0.91151758,"Autos, pickups y vans",FDR Drive at 60th St
+Lunes a viernes,1,4,Inicio Peak,5,1,490,594.67346939,1340.66530612,745.99183673,125.44562270,"Autos, pickups y vans",Holland Tunnel
+Lunes a viernes,1,4,Fin Peak,21,1,490,1060.60612245,1060.56326531,-0.04285714,-0.00404082,"Autos, pickups y vans",Holland Tunnel
+Lunes a viernes,1,5,Inicio Peak,5,1,490,90.82857143,360.44897959,269.62040816,296.84536916,"Autos, pickups y vans",Hugh L. Carey Tunnel
+Lunes a viernes,1,5,Fin Peak,21,1,490,506.68979592,402.02857143,-104.66122449,-20.65587769,"Autos, pickups y vans",Hugh L. Carey Tunnel
+Lunes a viernes,1,6,Inicio Peak,5,1,490,627.48775510,1453.39591837,825.90816327,131.62139923,"Autos, pickups y vans",Lincoln Tunnel
+Lunes a viernes,1,6,Fin Peak,21,1,490,955.73877551,962.84489796,7.10612245,0.74352141,"Autos, pickups y vans",Lincoln Tunnel
+Lunes a viernes,1,7,Inicio Peak,5,1,490,295.81836735,382.50408163,86.68571429,29.30369573,"Autos, pickups y vans",Manhattan Bridge
+Lunes a viernes,1,7,Fin Peak,21,1,490,580.43673469,734.20204082,153.76530612,26.49131196,"Autos, pickups y vans",Manhattan Bridge
+Lunes a viernes,1,8,Inicio Peak,5,1,490,241.79591837,693.06734694,451.27142857,186.63318704,"Autos, pickups y vans",Queens Midtown Tunnel
+Lunes a viernes,1,8,Fin Peak,21,1,490,854.39591837,741.68163265,-112.71428571,-13.19227811,"Autos, pickups y vans",Queens Midtown Tunnel
+Lunes a viernes,1,9,Inicio Peak,5,1,490,465.52040816,474.66530612,9.14489796,1.96444620,"Autos, pickups y vans",Queensboro Bridge
+Lunes a viernes,1,9,Fin Peak,21,1,490,472.12857143,574.38775510,102.25918367,21.65918139,"Autos, pickups y vans",Queensboro Bridge
+Lunes a viernes,1,10,Inicio Peak,5,1,490,109.86326531,145.34897959,35.48571429,32.29989040,"Autos, pickups y vans",West 60th St
+Lunes a viernes,1,10,Fin Peak,21,1,490,515.80000000,505.43673469,-10.36326531,-2.00916349,"Autos, pickups y vans",West 60th St
+Lunes a viernes,1,11,Inicio Peak,5,1,490,558.33877551,976.63061224,418.29183673,74.91721068,"Autos, pickups y vans",West Side Highway at 60th St
+Lunes a viernes,1,11,Fin Peak,21,1,490,949.28367347,987.67959184,38.39591837,4.04472545,"Autos, pickups y vans",West Side Highway at 60th St
+Lunes a viernes,1,12,Inicio Peak,5,1,490,702.53673469,829.14489796,126.60816327,18.02157197,"Autos, pickups y vans",Williamsburg Bridge
+Lunes a viernes,1,12,Fin Peak,21,1,490,799.66938776,948.62857143,148.95918367,18.62759610,"Autos, pickups y vans",Williamsburg Bridge
+Lunes a viernes,2,1,Inicio Peak,5,1,490,4.62448980,4.52857143,-0.09591837,-2.07413945,Camiones de una unidad,Brooklyn Bridge
+Lunes a viernes,2,1,Fin Peak,21,1,490,4.97755102,4.76530612,-0.21224490,-4.26404264,Camiones de una unidad,Brooklyn Bridge
+Lunes a viernes,2,2,Inicio Peak,5,1,490,132.95714286,202.62040816,69.66326531,52.39527852,Camiones de una unidad,East 60th St
+Lunes a viernes,2,2,Fin Peak,21,1,490,59.21224490,56.78571429,-2.42653061,-4.09802164,Camiones de una unidad,East 60th St
+Lunes a viernes,2,3,Inicio Peak,5,1,490,6.07959184,9.79183673,3.71224490,61.06075864,Camiones de una unidad,FDR Drive at 60th St
+Lunes a viernes,2,3,Fin Peak,21,1,490,11.57346939,10.83673469,-0.73673469,-6.36572033,Camiones de una unidad,FDR Drive at 60th St
+Lunes a viernes,2,4,Inicio Peak,5,1,490,68.61224490,145.93265306,77.32040816,112.69185009,Camiones de una unidad,Holland Tunnel
+Lunes a viernes,2,4,Fin Peak,21,1,490,30.50612245,33.82653061,3.32040816,10.88439925,Camiones de una unidad,Holland Tunnel
+Lunes a viernes,2,5,Inicio Peak,5,1,490,7.29795918,20.70204082,13.40408163,183.66890380,Camiones de una unidad,Hugh L. Carey Tunnel
+Lunes a viernes,2,5,Fin Peak,21,1,490,15.44081633,9.63061224,-5.81020408,-37.62886598,Camiones de una unidad,Hugh L. Carey Tunnel
+Lunes a viernes,2,6,Inicio Peak,5,1,490,164.67551020,365.39591837,200.72040816,121.88843861,Camiones de una unidad,Lincoln Tunnel
+Lunes a viernes,2,6,Fin Peak,21,1,490,60.79183673,59.81224490,-0.97959184,-1.61138714,Camiones de una unidad,Lincoln Tunnel
+Lunes a viernes,2,7,Inicio Peak,5,1,490,51.53469388,92.10204082,40.56734694,78.71851735,Camiones de una unidad,Manhattan Bridge
+Lunes a viernes,2,7,Fin Peak,21,1,490,25.69591837,38.91428571,13.21836735,51.44150584,Camiones de una unidad,Manhattan Bridge
+Lunes a viernes,2,8,Inicio Peak,5,1,490,54.37551020,161.24081633,106.86530612,196.53205224,Camiones de una unidad,Queens Midtown Tunnel
+Lunes a viernes,2,8,Fin Peak,21,1,490,35.22244898,30.14693878,-5.07551020,-14.40987311,Camiones de una unidad,Queens Midtown Tunnel
+Lunes a viernes,2,9,Inicio Peak,5,1,490,93.67551020,143.98979592,50.31428571,53.71124812,Camiones de una unidad,Queensboro Bridge
+Lunes a viernes,2,9,Fin Peak,21,1,490,36.12244898,39.39183673,3.26938776,9.05084746,Camiones de una unidad,Queensboro Bridge
+Lunes a viernes,2,10,Inicio Peak,5,1,490,37.43469388,58.78367347,21.34897959,57.02992967,Camiones de una unidad,West 60th St
+Lunes a viernes,2,10,Fin Peak,21,1,490,49.50204082,31.31020408,-18.19183673,-36.74967018,Camiones de una unidad,West 60th St
+Lunes a viernes,2,11,Inicio Peak,5,1,490,4.80816327,10.85510204,6.04693878,125.76400679,Camiones de una unidad,West Side Highway at 60th St
+Lunes a viernes,2,11,Fin Peak,21,1,490,7.59795918,6.31020408,-1.28775510,-16.94869729,Camiones de una unidad,West Side Highway at 60th St
+Lunes a viernes,2,12,Inicio Peak,5,1,490,57.75918367,108.64693878,50.88775510,88.10331425,Camiones de una unidad,Williamsburg Bridge
+Lunes a viernes,2,12,Fin Peak,21,1,490,25.24897959,23.68367347,-1.56530612,-6.19948270,Camiones de una unidad,Williamsburg Bridge
+Lunes a viernes,3,1,Inicio Peak,5,1,490,0.13265306,0.05306122,-0.07959184,-60.00000000,Camiones articulados,Brooklyn Bridge
+Lunes a viernes,3,1,Fin Peak,21,1,490,0.04897959,0.05102041,0.00204082,4.16666667,Camiones articulados,Brooklyn Bridge
+Lunes a viernes,3,2,Inicio Peak,5,1,490,10.87551020,12.83877551,1.96326531,18.05216739,Camiones articulados,East 60th St
+Lunes a viernes,3,2,Fin Peak,21,1,490,3.14489796,4.70204082,1.55714286,49.51330305,Camiones articulados,East 60th St
+Lunes a viernes,3,3,Inicio Peak,5,1,490,0.04693878,0.05306122,0.00612245,13.04347826,Camiones articulados,FDR Drive at 60th St
+Lunes a viernes,3,3,Fin Peak,21,1,490,0.10612245,0.14897959,0.04285714,40.38461538,Camiones articulados,FDR Drive at 60th St
+Lunes a viernes,3,4,Inicio Peak,5,1,490,1.72653061,3.59795918,1.87142857,108.39243499,Camiones articulados,Holland Tunnel
+Lunes a viernes,3,4,Fin Peak,21,1,490,0.75510204,0.61632653,-0.13877551,-18.37837838,Camiones articulados,Holland Tunnel
+Lunes a viernes,3,5,Inicio Peak,5,1,490,0.14081633,0.29795918,0.15714286,111.59420290,Camiones articulados,Hugh L. Carey Tunnel
+Lunes a viernes,3,5,Fin Peak,21,1,490,0.39387755,0.28163265,-0.11224490,-28.49740933,Camiones articulados,Hugh L. Carey Tunnel
+Lunes a viernes,3,6,Inicio Peak,5,1,490,29.10612245,43.17142857,14.06530612,48.32421820,Camiones articulados,Lincoln Tunnel
+Lunes a viernes,3,6,Fin Peak,21,1,490,12.52244898,11.11836735,-1.40408163,-11.21251630,Camiones articulados,Lincoln Tunnel
+Lunes a viernes,3,7,Inicio Peak,5,1,490,13.36938776,14.97142857,1.60204082,11.98290337,Camiones articulados,Manhattan Bridge
+Lunes a viernes,3,7,Fin Peak,21,1,490,7.29591837,5.74285714,-1.55306122,-21.28671329,Camiones articulados,Manhattan Bridge
+Lunes a viernes,3,8,Inicio Peak,5,1,490,1.56938776,3.18775510,1.61836735,103.12093628,Camiones articulados,Queens Midtown Tunnel
+Lunes a viernes,3,8,Fin Peak,21,1,490,1.29183673,1.13673469,-0.15510204,-12.00631912,Camiones articulados,Queens Midtown Tunnel
+Lunes a viernes,3,9,Inicio Peak,5,1,490,11.57755102,10.47346939,-1.10408163,-9.53640049,Camiones articulados,Queensboro Bridge
+Lunes a viernes,3,9,Fin Peak,21,1,490,3.13265306,4.45306122,1.32040816,42.14983713,Camiones articulados,Queensboro Bridge
+Lunes a viernes,3,10,Inicio Peak,5,1,490,4.08979592,8.73469388,4.64489796,113.57285429,Camiones articulados,West 60th St
+Lunes a viernes,3,10,Fin Peak,21,1,490,4.70204082,3.88775510,-0.81428571,-17.31770833,Camiones articulados,West 60th St
+Lunes a viernes,3,11,Inicio Peak,5,1,490,0.06530612,0.09387755,0.02857143,43.75000000,Camiones articulados,West Side Highway at 60th St
+Lunes a viernes,3,11,Fin Peak,21,1,490,0.13265306,0.08163265,-0.05102041,-38.46153846,Camiones articulados,West Side Highway at 60th St
+Lunes a viernes,3,12,Inicio Peak,5,1,490,4.58163265,7.20612245,2.62448980,57.28285078,Camiones articulados,Williamsburg Bridge
+Lunes a viernes,3,12,Fin Peak,21,1,490,1.03469388,0.96326531,-0.07142857,-6.90335306,Camiones articulados,Williamsburg Bridge
+Lunes a viernes,4,1,Inicio Peak,5,1,490,0.36326531,1.09591837,0.73265306,201.68539326,Autobuses,Brooklyn Bridge
+Lunes a viernes,4,1,Fin Peak,21,1,490,0.43265306,0.40000000,-0.03265306,-7.54716981,Autobuses,Brooklyn Bridge
+Lunes a viernes,4,2,Inicio Peak,5,1,490,13.83673469,45.75306122,31.91632653,230.66371681,Autobuses,East 60th St
+Lunes a viernes,4,2,Fin Peak,21,1,490,59.08775510,49.96530612,-9.12244898,-15.43881463,Autobuses,East 60th St
+Lunes a viernes,4,3,Inicio Peak,5,1,490,0.98367347,7.37551020,6.39183673,649.79253112,Autobuses,FDR Drive at 60th St
+Lunes a viernes,4,3,Fin Peak,21,1,490,2.28571429,1.93061224,-0.35510204,-15.53571429,Autobuses,FDR Drive at 60th St
+Lunes a viernes,4,4,Inicio Peak,5,1,490,3.59183673,8.16326531,4.57142857,127.27272727,Autobuses,Holland Tunnel
+Lunes a viernes,4,4,Fin Peak,21,1,490,3.78367347,2.20000000,-1.58367347,-41.85544768,Autobuses,Holland Tunnel
+Lunes a viernes,4,5,Inicio Peak,5,1,490,4.54081633,38.91020408,34.36938776,756.89887640,Autobuses,Hugh L. Carey Tunnel
+Lunes a viernes,4,5,Fin Peak,21,1,490,22.05510204,19.17142857,-2.88367347,-13.07485889,Autobuses,Hugh L. Carey Tunnel
+Lunes a viernes,4,6,Inicio Peak,5,1,490,22.08775510,81.33877551,59.25102041,268.25279497,Autobuses,Lincoln Tunnel
+Lunes a viernes,4,6,Fin Peak,21,1,490,47.45102041,39.74897959,-7.70204082,-16.23155993,Autobuses,Lincoln Tunnel
+Lunes a viernes,4,7,Inicio Peak,5,1,490,2.60816327,19.07551020,16.46734694,631.37715180,Autobuses,Manhattan Bridge
+Lunes a viernes,4,7,Fin Peak,21,1,490,7.74897959,8.69387755,0.94489796,12.19383724,Autobuses,Manhattan Bridge
+Lunes a viernes,4,8,Inicio Peak,5,1,490,4.67755102,12.65714286,7.97959184,170.59336824,Autobuses,Queens Midtown Tunnel
+Lunes a viernes,4,8,Fin Peak,21,1,490,24.15306122,18.53061224,-5.62244898,-23.27841149,Autobuses,Queens Midtown Tunnel
+Lunes a viernes,4,9,Inicio Peak,5,1,490,3.78979592,8.80816327,5.01836735,132.41787830,Autobuses,Queensboro Bridge
+Lunes a viernes,4,9,Fin Peak,21,1,490,12.27346939,9.21836735,-3.05510204,-24.89191886,Autobuses,Queensboro Bridge
+Lunes a viernes,4,10,Inicio Peak,5,1,490,4.58163265,18.44693878,13.86530612,302.62806236,Autobuses,West 60th St
+Lunes a viernes,4,10,Fin Peak,21,1,490,33.29591837,28.76122449,-4.53469388,-13.61936868,Autobuses,West 60th St
+Lunes a viernes,4,11,Inicio Peak,5,1,490,3.86734694,10.58367347,6.71632653,173.66754617,Autobuses,West Side Highway at 60th St
+Lunes a viernes,4,11,Fin Peak,21,1,490,7.42040816,6.81428571,-0.60612245,-8.16831683,Autobuses,West Side Highway at 60th St
+Lunes a viernes,4,12,Inicio Peak,5,1,490,2.57959184,10.83469388,8.25510204,320.01582278,Autobuses,Williamsburg Bridge
+Lunes a viernes,4,12,Fin Peak,21,1,490,5.63673469,3.97346939,-1.66326531,-29.50760319,Autobuses,Williamsburg Bridge
+Lunes a viernes,5,1,Inicio Peak,5,1,490,1.00408163,1.68367347,0.67959184,67.68292683,Motocicletas,Brooklyn Bridge
+Lunes a viernes,5,1,Fin Peak,21,1,490,1.78775510,1.77755102,-0.01020408,-0.57077626,Motocicletas,Brooklyn Bridge
+Lunes a viernes,5,2,Inicio Peak,5,1,490,3.03265306,4.75918367,1.72653061,56.93135935,Motocicletas,East 60th St
+Lunes a viernes,5,2,Fin Peak,21,1,490,28.91224490,22.65306122,-6.25918367,-21.64890238,Motocicletas,East 60th St
+Lunes a viernes,5,3,Inicio Peak,5,1,490,1.52653061,3.95102041,2.42448980,158.82352941,Motocicletas,FDR Drive at 60th St
+Lunes a viernes,5,3,Fin Peak,21,1,490,5.93673469,5.15102041,-0.78571429,-13.23478859,Motocicletas,FDR Drive at 60th St
+Lunes a viernes,5,4,Inicio Peak,5,1,490,0.48979592,1.04285714,0.55306122,112.91666667,Motocicletas,Holland Tunnel
+Lunes a viernes,5,4,Fin Peak,21,1,490,0.58163265,0.57346939,-0.00816327,-1.40350877,Motocicletas,Holland Tunnel
+Lunes a viernes,5,5,Inicio Peak,5,1,490,0.89183673,1.58367347,0.69183673,77.57437071,Motocicletas,Hugh L. Carey Tunnel
+Lunes a viernes,5,5,Fin Peak,21,1,490,0.93061224,0.88775510,-0.04285714,-4.60526316,Motocicletas,Hugh L. Carey Tunnel
+Lunes a viernes,5,6,Inicio Peak,5,1,490,1.59183673,4.86122449,3.26938776,205.38461538,Motocicletas,Lincoln Tunnel
+Lunes a viernes,5,6,Fin Peak,21,1,490,4.70000000,3.63877551,-1.06122449,-22.57924446,Motocicletas,Lincoln Tunnel
+Lunes a viernes,5,7,Inicio Peak,5,1,490,0.66938776,1.07959184,0.41020408,61.28048780,Motocicletas,Manhattan Bridge
+Lunes a viernes,5,7,Fin Peak,21,1,490,3.17755102,2.86326531,-0.31428571,-9.89081567,Motocicletas,Manhattan Bridge
+Lunes a viernes,5,8,Inicio Peak,5,1,490,0.39795918,2.08367347,1.68571429,423.58974359,Motocicletas,Queens Midtown Tunnel
+Lunes a viernes,5,8,Fin Peak,21,1,490,1.35510204,1.30612245,-0.04897959,-3.61445783,Motocicletas,Queens Midtown Tunnel
+Lunes a viernes,5,9,Inicio Peak,5,1,490,2.04897959,5.09183673,3.04285714,148.50597610,Motocicletas,Queensboro Bridge
+Lunes a viernes,5,9,Fin Peak,21,1,490,2.77346939,3.11020408,0.33673469,12.14128035,Motocicletas,Queensboro Bridge
+Lunes a viernes,5,10,Inicio Peak,5,1,490,0.78775510,1.00000000,0.21224490,26.94300518,Motocicletas,West 60th St
+Lunes a viernes,5,10,Fin Peak,21,1,490,16.27346939,12.76326531,-3.51020408,-21.57010283,Motocicletas,West 60th St
+Lunes a viernes,5,11,Inicio Peak,5,1,490,1.09795918,2.56326531,1.46530612,133.45724907,Motocicletas,West Side Highway at 60th St
+Lunes a viernes,5,11,Fin Peak,21,1,490,2.61020408,2.47959184,-0.13061224,-5.00390930,Motocicletas,West Side Highway at 60th St
+Lunes a viernes,5,12,Inicio Peak,5,1,490,1.64081633,3.65102041,2.01020408,122.51243781,Motocicletas,Williamsburg Bridge
+Lunes a viernes,5,12,Fin Peak,21,1,490,3.78571429,3.30816327,-0.47755102,-12.61455526,Motocicletas,Williamsburg Bridge
+Lunes a viernes,6,1,Inicio Peak,5,1,490,246.44081633,307.60816327,61.16734694,24.82029878,Taxis y FHV,Brooklyn Bridge
+Lunes a viernes,6,1,Fin Peak,21,1,490,705.23469388,722.96938776,17.73469388,2.51472227,Taxis y FHV,Brooklyn Bridge
+Lunes a viernes,6,2,Inicio Peak,5,1,490,412.53265306,599.17142857,186.63877551,45.24218244,Taxis y FHV,East 60th St
+Lunes a viernes,6,2,Fin Peak,21,1,490,2472.40612245,2440.53673469,-31.86938776,-1.28900295,Taxis y FHV,East 60th St
+Lunes a viernes,6,3,Inicio Peak,5,1,490,239.58775510,380.38775510,140.80000000,58.76761103,Taxis y FHV,FDR Drive at 60th St
+Lunes a viernes,6,3,Fin Peak,21,1,490,991.50816327,981.59795918,-9.91020408,-0.99950807,Taxis y FHV,FDR Drive at 60th St
+Lunes a viernes,6,4,Inicio Peak,5,1,490,221.81020408,363.22244898,141.41224490,63.75371480,Taxis y FHV,Holland Tunnel
+Lunes a viernes,6,4,Fin Peak,21,1,490,598.76530612,697.82857143,99.06326531,16.54459006,Taxis y FHV,Holland Tunnel
+Lunes a viernes,6,5,Inicio Peak,5,1,490,31.24489796,111.32040816,80.07551020,256.28347485,Taxis y FHV,Hugh L. Carey Tunnel
+Lunes a viernes,6,5,Fin Peak,21,1,490,182.16734694,156.34285714,-25.82448980,-14.17624521,Taxis y FHV,Hugh L. Carey Tunnel
+Lunes a viernes,6,6,Inicio Peak,5,1,490,123.17346939,186.50612245,63.33265306,51.41744677,Taxis y FHV,Lincoln Tunnel
+Lunes a viernes,6,6,Fin Peak,21,1,490,438.95918367,512.85102041,73.89183673,16.83341857,Taxis y FHV,Lincoln Tunnel
+Lunes a viernes,6,7,Inicio Peak,5,1,490,141.65306122,191.14897959,49.49591837,34.94165106,Taxis y FHV,Manhattan Bridge
+Lunes a viernes,6,7,Fin Peak,21,1,490,599.76530612,668.66530612,68.90000000,11.48782687,Taxis y FHV,Manhattan Bridge
+Lunes a viernes,6,8,Inicio Peak,5,1,490,173.13265306,324.70612245,151.57346939,87.54759239,Taxis y FHV,Queens Midtown Tunnel
+Lunes a viernes,6,8,Fin Peak,21,1,490,862.24897959,823.06734694,-39.18163265,-4.54412050,Taxis y FHV,Queens Midtown Tunnel
+Lunes a viernes,6,9,Inicio Peak,5,1,490,377.37346939,673.75510204,296.38163265,78.53801517,Taxis y FHV,Queensboro Bridge
+Lunes a viernes,6,9,Fin Peak,21,1,490,792.20612245,719.01836735,-73.18775510,-9.23847380,Taxis y FHV,Queensboro Bridge
+Lunes a viernes,6,10,Inicio Peak,5,1,490,168.66122449,231.05102041,62.38979592,36.99119113,Taxis y FHV,West 60th St
+Lunes a viernes,6,10,Fin Peak,21,1,490,1285.53673469,1249.92040816,-35.61632653,-2.77054133,Taxis y FHV,West 60th St
+Lunes a viernes,6,11,Inicio Peak,5,1,490,182.83469388,256.08979592,73.25510204,40.06630278,Taxis y FHV,West Side Highway at 60th St
+Lunes a viernes,6,11,Fin Peak,21,1,490,540.85102041,593.77755102,52.92653061,9.78578733,Taxis y FHV,West Side Highway at 60th St
+Lunes a viernes,6,12,Inicio Peak,5,1,490,410.23469388,555.55714286,145.32244898,35.42422207,Taxis y FHV,Williamsburg Bridge
+Lunes a viernes,6,12,Fin Peak,21,1,490,957.03673469,932.62857143,-24.40816327,-2.55038938,Taxis y FHV,Williamsburg Bridge
