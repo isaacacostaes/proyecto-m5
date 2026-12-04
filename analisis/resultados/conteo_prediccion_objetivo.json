@@ -1,0 +1,8 @@
+{
+  "coincidencias": 5,
+  "total": 20,
+  "excluidos": "Taxis y FHV",
+  "clases_regimen_general": 5,
+  "ventana_horas": 1,
+  "interpretacion": "Conteo descriptivo de signos, sin identificacion causal"
+}
