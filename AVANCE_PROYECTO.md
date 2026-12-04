@@ -273,3 +273,98 @@ Se integró el paquete anidado `cambios_para_codex/cambios_para_codex`. `composi
 La composición aparece en datos y se ofrece como CSV. El mapa se muestra antes del detalle desplegable de cruces. La gráfica del objetivo elige de los datos la segunda clase por entradas diarias, taxis/FHV, que aparece en gris como contexto. El conteo permanece en 5 de 20.
 
 La presentación vigente se sustituyó por la versión proporcionada de cinco diapositivas, manteniendo a Isaac Lucio Acosta Estrada como único integrante. No se modificaron datos originales, bitácora ni conclusiones personales. Se verifican ponderación, conservación de totales, filas, autoría, reproducción y funcionamiento del despliegue.
+
+
+## Cierre de avance: sitio, conclusiones y código QR
+
+Registro local: 04/12/2026 13:40. Integrante único confirmado: **Isaac Lucio Acosta Estrada**.
+
+Esta nota registra el avance técnico y las decisiones del autor. No sustituye la bitácora individual evaluada.
+
+### Estado publicado
+
+- Sitio: [proyecto-m5-six.vercel.app](https://proyecto-m5-six.vercel.app/).
+- Repositorio: [isaacacostaes/proyecto-m5](https://github.com/isaacacostaes/proyecto-m5), rama `main`.
+- Último cambio de contenido antes de este registro: `02343df`. El código y el HTML se enviaron a GitHub y se confirmó su publicación en Vercel.
+- Se verificó la visualización en computadora y celular, la carga de las figuras y las rutas de descarga.
+
+### Organización vigente del sitio
+
+1. Pregunta del proyecto y cifras de la muestra.
+2. Gráfica principal `resumen_objetivo`: perfil de autos, referencia de taxis/FHV en gris y cambios al iniciar y terminar Peak.
+3. Modelo de externalidades, impuesto pigouviano y predicción del precio.
+4. Datos MTA, método y composición de las seis clases y los doce cruces.
+5. Resultados: perfiles horarios, cambios de autos, comparaciones por vehículo, sensibilidad y mapa de cruces.
+6. Evaluación económica y límites, concentrados en su sección.
+7. Conclusiones del autor, presentación corta, QR para compartir y fuentes.
+
+La tabla y la gráfica de tres horas permanecen como complemento desplegable; las doce gráficas por cruce y su tabla se conservan en un solo desplegable. La matriz de síntesis anterior sigue guardada como archivo, fuera del flujo principal.
+
+### Análisis y cifras comprobadas
+
+- Datos originales: 1,185,264 registros, 686 fechas; muestra principal de 684 días completos (490 de lunes a viernes y 194 de fin de semana).
+- Se conservaron las huellas de los CSV de `datos/`; no se modificaron ni se descargaron observaciones nuevas.
+- La composición se contrastó directamente con los datos originales: **485,053.55 entradas promedio por día**, aproximadamente 485,054, con el mismo total al agrupar por clases o por cruces.
+- Autos, pickups y vans: 56.00% de las entradas; taxis/FHV: 38.17% y segunda clase por volumen diario.
+- La gráfica del objetivo conserva **5 coincidencias de signo entre 20 comparaciones** de una hora para cinco clases del régimen general, excluyendo taxis/FHV del conteo. Es una descripción de signos, no una prueba de eficacia causal.
+- El mapa presenta volumen, mezcla de vehículos y hora de mayor flujo; su contorno y ubicaciones son aproximados. No mide congestión.
+- Se mantiene la sensibilidad de autos al terminar Peak: +5.53% con una hora frente a −10.85% con dos horas entre semana; +1.31% frente a −10.00% en fin de semana.
+
+### Presentación vigente
+
+La versión vigente es la de **cinco diapositivas**, recibida en el paquete anidado `cambios_para_codex/cambios_para_codex` y actualizada con el nombre del único integrante:
+
+- [PowerPoint local](presentacion/corta/presentacion_congestion_corta.pptx).
+- [PDF local](presentacion/corta/presentacion_congestion_corta.pdf).
+- [PowerPoint publicado](https://proyecto-m5-six.vercel.app/descargas/presentacion_congestion_corta.pptx).
+- [PDF publicado](https://proyecto-m5-six.vercel.app/descargas/presentacion_congestion_corta.pdf).
+
+Las versiones anteriores permanecen como material previo y no están enlazadas desde la sección vigente del sitio.
+
+### Conclusiones proporcionadas por el autor
+
+El autor entregó cinco párrafos y pidió incorporarlos en `#conclusiones`. Se conservaron tal como los proporcionó. El texto quedó en `analisis/construir_sitio_congestion.py`, de modo que se mantiene al regenerar la página. Se publicó en el commit `8411944` y se confirmó en Vercel.
+
+La edición consistió en insertar el texto del autor; no supuso una nueva estimación empírica ni una reescritura de sus conclusiones.
+
+### Código QR
+
+- Se añadió la sección [Compartir](https://proyecto-m5-six.vercel.app/#compartir), con QR visible y enlaces de descarga.
+- Archivos: `sitio/figuras/qr_sitio.png` y `sitio/figuras/qr_sitio.svg`.
+- Destino codificado: `https://proyecto-m5-six.vercel.app/`.
+- Se decodificó el PNG y la imagen renderizada en escritorio y móvil para comprobar el destino.
+- La integración está en `analisis/integrar_composicion_mapa.py`; se conserva al generar el sitio. Los archivos QR son recursos estáticos del repositorio y no añaden dependencias al análisis.
+- Commit publicado: `02343df`.
+
+### Archivos y reproducción
+
+- `analisis/reproducir_perfiles.py`: ejecuta el análisis, la composición, el mapa, el resumen y la construcción del sitio.
+- `analisis/composicion_datos.py`: tabla de entradas diarias y participaciones por clases y cruces.
+- `analisis/mapa_cruces.py`: mapa esquemático y perfiles horarios de los cruces.
+- `analisis/grafica_objetivo.py`: resumen del objetivo y conteo de coincidencias de signo.
+- `analisis/integrar_paquete.py`: orden de la página, método, límites, autoría y enlaces de la presentación.
+- `analisis/integrar_composicion_mapa.py`: tablas de composición, mapa y sección del QR.
+- `analisis/construir_sitio_congestion.py`: plantilla principal y texto de las conclusiones entregadas por el autor.
+
+Desde la raíz del repositorio:
+
+```powershell
+python analisis/reproducir_perfiles.py
+```
+
+No editar únicamente `sitio/index.html`: es un archivo generado. Las correcciones persistentes deben hacerse en los scripts correspondientes.
+
+### Historial reciente
+
+- `b56d24a`: composición diaria y mapa de cruces en el flujo reproducible.
+- `d822785`: composición y mapa visibles, con actualización de la paleta.
+- `6294247`: presentación corta de cinco diapositivas.
+- `8411944`: conclusiones suministradas por el autor.
+- `02343df`: QR para abrir y compartir la página desde el celular.
+
+### Pendientes personales
+
+- Completar la bitácora individual y registrar la revisión cruzada auténtica de la especificación, si todavía no se han realizado.
+- Revisar personalmente las conclusiones y preparar la defensa: distinguir entradas, congestión, coincidencia de signos y efecto causal.
+
+Los paquetes de cambios y sus instrucciones se conservaron como archivos locales recibidos; no se incluyeron automáticamente en los commits del producto.
