@@ -35,7 +35,7 @@ def sintesis(raiz):
             for col,(tipo,cambio) in enumerate(claves):
                 f=next(f for f in filas if int(f['clase_id'])==clase and f['tipo_dia']==tipo and f['cambio']==cambio)
                 valor=float(f['variacion_pct'])
-                color='#096bce' if valor>0 else '#a44213' if valor<0 else '#526275'
+                color='#0039a6' if valor>0 else '#a44213' if valor<0 else '#526275'
                 fondo='#eaf3fc' if valor>0 else '#faeee7' if valor<0 else '#eef1f4'
                 ax.add_patch(Rectangle((col-.49,clase-1-.47),.98,.94,facecolor=fondo,edgecolor='white'))
                 ax.text(col,clase-1,f'{valor:+.2f}%'.replace('-','−'),ha='center',va='center',

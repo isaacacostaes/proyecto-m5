@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 
 TIPOS = ('Lunes a viernes', 'Fin de semana')
 FRONTERAS = ('Inicio Peak', 'Fin Peak')
-COLORES = ('#096bce', '#a44213')
+COLORES = ('#0039a6', '#a44213')
 TINTA = '#172d43'
 ETIQUETAS = ['Autos, pickups\ny vans', 'Camiones de\nuna unidad', 'Camiones\narticulados',
              'Autobuses', 'Motocicletas', 'Taxis y FHV*']

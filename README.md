@@ -71,4 +71,9 @@ La carpeta `presentacion/` contiene el PowerPoint editable, el PDF y una versió
 
 ## Presentación vigente y autor
 
-Integrante único: Isaac Lucio Acosta Estrada. La presentación vigente tiene cuatro diapositivas y está en `presentacion/corta/`, con copias en las descargas del sitio. La versión larga se conserva como material anterior, sin enlaces en la página principal. `python analisis/reproducir_perfiles.py` genera la gráfica `resumen_objetivo` y la página con el nuevo orden; imprime 5 de 20 coincidencias de signo, excluyendo taxis/FHV.
+Integrante único: Isaac Lucio Acosta Estrada. La presentación vigente tiene cinco diapositivas y está en `presentacion/corta/`, con copias en las descargas del sitio. La versión larga se conserva como material anterior, sin enlaces en la página principal. `python analisis/reproducir_perfiles.py` genera la gráfica `resumen_objetivo` y la página con el nuevo orden; imprime 5 de 20 coincidencias de signo, excluyendo taxis/FHV.
+
+
+## Composición y mapa de cruces
+
+La revisión anidada añade `analisis/composicion_datos.py` y `analisis/mapa_cruces.py` al comando reproducible. La tabla de composición conserva ponderación por días y suma de horas; el esquema muestra volumen y mezcla, con ubicaciones aproximadas, no congestión. La presentación vigente tiene cinco diapositivas. El integrante único sigue siendo Isaac Lucio Acosta Estrada.

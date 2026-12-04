@@ -140,12 +140,12 @@ L 497.664 226.8
    <g id="line2d_17">
     <path d="M 198.072 407.925
 L 198.072 226.8
-" clip-path="url(#pde34465718)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #096bce; stroke-opacity: 0.6"/>
+" clip-path="url(#pde34465718)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #0039a6; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_18">
     <path d="M 261.144 407.925
 L 261.144 226.8
-" clip-path="url(#pde34465718)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #b14616; stroke-opacity: 0.6"/>
+" clip-path="url(#pde34465718)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #c2410c; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_19">
     <path d="M 450.36 407.925
@@ -177,7 +177,7 @@ L 442.476 321.040317
 L 458.244 316.233038
 L 474.012 325.76561
 L 489.78 348.873593
-" clip-path="url(#pde34465718)" style="fill: none; stroke: #096bce; stroke-width: 2.8; stroke-linecap: square"/>
+" clip-path="url(#pde34465718)" style="fill: none; stroke: #0039a6; stroke-width: 2.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_21">
     <path d="M 127.116 351.995234
@@ -204,7 +204,7 @@ L 442.476 299.834408
 L 458.244 298.415845
 L 474.012 308.48196
 L 489.78 334.866504
-" clip-path="url(#pde34465718)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #b14616; stroke-width: 2.8"/>
+" clip-path="url(#pde34465718)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #c2410c; stroke-width: 2.8"/>
    </g>
    <g id="text_14">
     <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="119.232" y="214.8" transform="rotate(-0 119.232 214.8)">Autos, pickups y vans</text>
@@ -323,12 +323,12 @@ L 497.664 538.335
    <g id="line2d_38">
     <path d="M 198.072 719.46
 L 198.072 538.335
-" clip-path="url(#pc496441d3f)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #096bce; stroke-opacity: 0.6"/>
+" clip-path="url(#pc496441d3f)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #0039a6; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_39">
     <path d="M 261.144 719.46
 L 261.144 538.335
-" clip-path="url(#pc496441d3f)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #b14616; stroke-opacity: 0.6"/>
+" clip-path="url(#pc496441d3f)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #c2410c; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_40">
     <path d="M 450.36 719.46
@@ -360,7 +360,7 @@ L 442.476 703.073085
 L 458.244 703.819209
 L 474.012 706.949622
 L 489.78 708.53539
-" clip-path="url(#pc496441d3f)" style="fill: none; stroke: #096bce; stroke-width: 2.8; stroke-linecap: square"/>
+" clip-path="url(#pc496441d3f)" style="fill: none; stroke: #0039a6; stroke-width: 2.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_42">
     <path d="M 127.116 711.307975
@@ -387,7 +387,7 @@ L 442.476 710.089115
 L 458.244 710.052937
 L 474.012 711.266895
 L 489.78 711.764288
-" clip-path="url(#pc496441d3f)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #b14616; stroke-width: 2.8"/>
+" clip-path="url(#pc496441d3f)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #c2410c; stroke-width: 2.8"/>
    </g>
    <g id="text_28">
     <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="119.232" y="526.335" transform="rotate(-0 119.232 526.335)">Camiones de una unidad</text>
@@ -506,12 +506,12 @@ L 497.664 849.87
    <g id="line2d_59">
     <path d="M 198.072 1030.995
 L 198.072 849.87
-" clip-path="url(#p8ab8d042b1)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #096bce; stroke-opacity: 0.6"/>
+" clip-path="url(#p8ab8d042b1)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #0039a6; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_60">
     <path d="M 261.144 1030.995
 L 261.144 849.87
-" clip-path="url(#p8ab8d042b1)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #b14616; stroke-opacity: 0.6"/>
+" clip-path="url(#p8ab8d042b1)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #c2410c; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_61">
     <path d="M 450.36 1030.995
@@ -543,7 +543,7 @@ L 442.476 999.695491
 L 458.244 1000.943036
 L 474.012 998.819437
 L 489.78 998.366625
-" clip-path="url(#p8ab8d042b1)" style="fill: none; stroke: #096bce; stroke-width: 2.8; stroke-linecap: square"/>
+" clip-path="url(#p8ab8d042b1)" style="fill: none; stroke: #0039a6; stroke-width: 2.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_63">
     <path d="M 127.116 1013.629407
@@ -570,7 +570,7 @@ L 442.476 1010.604433
 L 458.244 1012.719114
 L 474.012 1014.072883
 L 489.78 1014.147574
-" clip-path="url(#p8ab8d042b1)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #b14616; stroke-width: 2.8"/>
+" clip-path="url(#p8ab8d042b1)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #c2410c; stroke-width: 2.8"/>
    </g>
    <g id="text_42">
     <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="119.232" y="837.87" transform="rotate(-0 119.232 837.87)">Camiones articulados</text>
@@ -689,12 +689,12 @@ L 497.664 1161.405
    <g id="line2d_80">
     <path d="M 198.072 1342.53
 L 198.072 1161.405
-" clip-path="url(#pe25bef44ce)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #096bce; stroke-opacity: 0.6"/>
+" clip-path="url(#pe25bef44ce)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #0039a6; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_81">
     <path d="M 261.144 1342.53
 L 261.144 1161.405
-" clip-path="url(#pe25bef44ce)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #b14616; stroke-opacity: 0.6"/>
+" clip-path="url(#pe25bef44ce)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #c2410c; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_82">
     <path d="M 450.36 1342.53
@@ -726,7 +726,7 @@ L 442.476 1301.663764
 L 458.244 1308.223446
 L 474.012 1311.899914
 L 489.78 1316.236564
-" clip-path="url(#pe25bef44ce)" style="fill: none; stroke: #096bce; stroke-width: 2.8; stroke-linecap: square"/>
+" clip-path="url(#pe25bef44ce)" style="fill: none; stroke: #0039a6; stroke-width: 2.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_84">
     <path d="M 127.116 1323.13282
@@ -753,7 +753,7 @@ L 442.476 1306.915597
 L 458.244 1310.342034
 L 474.012 1314.456559
 L 489.78 1320.203076
-" clip-path="url(#pe25bef44ce)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #b14616; stroke-width: 2.8"/>
+" clip-path="url(#pe25bef44ce)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #c2410c; stroke-width: 2.8"/>
    </g>
    <g id="text_56">
     <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="119.232" y="1149.405" transform="rotate(-0 119.232 1149.405)">Autobuses</text>
@@ -872,12 +872,12 @@ L 497.664 1472.94
    <g id="line2d_101">
     <path d="M 198.072 1654.065
 L 198.072 1472.94
-" clip-path="url(#pdd8ad3e004)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #096bce; stroke-opacity: 0.6"/>
+" clip-path="url(#pdd8ad3e004)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #0039a6; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_102">
     <path d="M 261.144 1654.065
 L 261.144 1472.94
-" clip-path="url(#pdd8ad3e004)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #b14616; stroke-opacity: 0.6"/>
+" clip-path="url(#pdd8ad3e004)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #c2410c; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_103">
     <path d="M 450.36 1654.065
@@ -909,7 +909,7 @@ L 442.476 1588.113321
 L 458.244 1599.263598
 L 474.012 1609.617295
 L 489.78 1619.614286
-" clip-path="url(#pdd8ad3e004)" style="fill: none; stroke: #096bce; stroke-width: 2.8; stroke-linecap: square"/>
+" clip-path="url(#pdd8ad3e004)" style="fill: none; stroke: #0039a6; stroke-width: 2.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_105">
     <path d="M 127.116 1624.571501
@@ -936,7 +936,7 @@ L 442.476 1593.556179
 L 458.244 1601.632113
 L 474.012 1610.907767
 L 489.78 1619.950013
-" clip-path="url(#pdd8ad3e004)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #b14616; stroke-width: 2.8"/>
+" clip-path="url(#pdd8ad3e004)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #c2410c; stroke-width: 2.8"/>
    </g>
    <g id="text_70">
     <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="119.232" y="1460.94" transform="rotate(-0 119.232 1460.94)">Motocicletas</text>
@@ -1055,12 +1055,12 @@ L 497.664 1784.475
    <g id="line2d_122">
     <path d="M 198.072 1965.6
 L 198.072 1784.475
-" clip-path="url(#pe96a7d4e3b)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #096bce; stroke-opacity: 0.6"/>
+" clip-path="url(#pe96a7d4e3b)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #0039a6; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_123">
     <path d="M 261.144 1965.6
 L 261.144 1784.475
-" clip-path="url(#pe96a7d4e3b)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #b14616; stroke-opacity: 0.6"/>
+" clip-path="url(#pe96a7d4e3b)" style="fill: none; stroke-dasharray: 3,4; stroke-dashoffset: 0; stroke: #c2410c; stroke-opacity: 0.6"/>
    </g>
    <g id="line2d_124">
     <path d="M 450.36 1965.6
@@ -1092,7 +1092,7 @@ L 442.476 1871.173327
 L 458.244 1870.516583
 L 474.012 1873.689024
 L 489.78 1886.606508
-" clip-path="url(#pe96a7d4e3b)" style="fill: none; stroke: #096bce; stroke-width: 2.8; stroke-linecap: square"/>
+" clip-path="url(#pe96a7d4e3b)" style="fill: none; stroke: #0039a6; stroke-width: 2.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_126">
     <path d="M 127.116 1877.568815
@@ -1119,7 +1119,7 @@ L 442.476 1882.36438
 L 458.244 1884.236503
 L 474.012 1885.599608
 L 489.78 1890.122178
-" clip-path="url(#pe96a7d4e3b)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #b14616; stroke-width: 2.8"/>
+" clip-path="url(#pe96a7d4e3b)" style="fill: none; stroke-dasharray: 16.8,8.4; stroke-dashoffset: 0; stroke: #c2410c; stroke-width: 2.8"/>
    </g>
    <g id="text_84">
     <text style="font-weight: 700; font-size: 22px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="119.232" y="1772.475" transform="rotate(-0 119.232 1772.475)">Taxis y FHV</text>
@@ -1154,7 +1154,7 @@ L 489.78 1890.122178
     <path d="M 30.96 148.679375
 L 50.96 148.679375
 L 70.96 148.679375
-" style="fill: none; stroke: #096bce; stroke-width: 3; stroke-linecap: square"/>
+" style="fill: none; stroke: #0039a6; stroke-width: 3; stroke-linecap: square"/>
    </g>
    <g id="text_93">
     <text style="font-size: 20px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="86.96" y="155.679375" transform="rotate(-0 86.96 155.679375)">Lunes a viernes (490 días)</text>
@@ -1163,7 +1163,7 @@ L 70.96 148.679375
     <path d="M 30.96 177.448125
 L 50.96 177.448125
 L 70.96 177.448125
-" style="fill: none; stroke-dasharray: 18,9; stroke-dashoffset: 0; stroke: #b14616; stroke-width: 3"/>
+" style="fill: none; stroke-dasharray: 18,9; stroke-dashoffset: 0; stroke: #c2410c; stroke-width: 3"/>
    </g>
    <g id="text_94">
     <text style="font-size: 20px; font-family: 'Arial'; text-anchor: start; fill: #172d43" x="86.96" y="184.448125" transform="rotate(-0 86.96 184.448125)">Fin de semana (194 días)</text>

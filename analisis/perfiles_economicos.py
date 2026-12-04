@@ -11,7 +11,7 @@ from collections import defaultdict
 from html import escape
 
 TIPOS = ('Lunes a viernes', 'Fin de semana')
-COLORES = ('#096bce', '#b14616')
+COLORES = ('#0039a6', '#c2410c')
 
 
 def leer(raiz, nombre):

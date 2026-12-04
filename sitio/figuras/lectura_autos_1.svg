@@ -198,9 +198,9 @@ L 562.356 263.876116
    <g id="line2d_21">
     <path d="M 252.396 222.841607
 L 273.06 219.324432
-" clip-path="url(#p09aa7f3904)" style="fill: none; stroke: #096bce; stroke-width: 3; stroke-linecap: square"/>
+" clip-path="url(#p09aa7f3904)" style="fill: none; stroke: #0039a6; stroke-width: 3; stroke-linecap: square"/>
     <defs>
-     <path id="m4fb7ff94f6" d="M 0 2.5
+     <path id="mf0866204c5" d="M 0 2.5
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767
 C 2.236584 1.29895 2.5 0.663008 2.5 0
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767
@@ -210,11 +210,11 @@ C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0
 C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767
 C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
-" style="stroke: #096bce"/>
+" style="stroke: #0039a6"/>
     </defs>
     <g clip-path="url(#p09aa7f3904)">
-     <use xlink:href="#m4fb7ff94f6" x="252.396" y="222.841607" style="fill: #096bce; stroke: #096bce"/>
-     <use xlink:href="#m4fb7ff94f6" x="273.06" y="219.324432" style="fill: #096bce; stroke: #096bce"/>
+     <use xlink:href="#mf0866204c5" x="252.396" y="222.841607" style="fill: #0039a6; stroke: #0039a6"/>
+     <use xlink:href="#mf0866204c5" x="273.06" y="219.324432" style="fill: #0039a6; stroke: #0039a6"/>
     </g>
    </g>
    <g id="line2d_22">
@@ -242,7 +242,7 @@ z
    <g id="patch_4">
     <path d="M 229.12942 153.632675
 Q 250.538338 185.646581 271.947256 217.660486
-" style="fill: none; stroke: #096bce; stroke-width: 1.2; stroke-linecap: round"/>
+" style="fill: none; stroke: #0039a6; stroke-width: 1.2; stroke-linecap: round"/>
    </g>
    <g id="text_17">
     <g id="patch_5">
@@ -253,7 +253,7 @@ L 157.428 131.571
 z
 " style="fill: #ffffff; opacity: 0.92"/>
     </g>
-    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #096bce" x="159.408" y="146.435063" transform="rotate(-0 159.408 146.435063)">09:00 · +2.95%</text>
+    <text style="font-weight: 700; font-size: 18px; font-family: 'Arial'; text-anchor: start; fill: #0039a6" x="159.408" y="146.435063" transform="rotate(-0 159.408 146.435063)">09:00 · +2.95%</text>
    </g>
    <g id="patch_6">
     <path d="M 509.946561 199.403051

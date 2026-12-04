@@ -264,3 +264,12 @@ Se integró el paquete `cambios_para_codex`: gráfica `resumen_objetivo` como fi
 La tabla de tres horas pasa a complemento desplegable, la matriz anterior queda fuera del flujo, y los cruces se reúnen en un desplegable. Se corrige el cero negativo en la tabla de cruces. Las explicaciones largas de límites se concentran en una sola sección.
 
 El usuario confirmó a Isaac Lucio Acosta Estrada como único integrante, corrigiendo la referencia del paquete a dos compañeros. Se actualizó el sitio, la especificación y la autoría de la presentación corta. No se redactaron la bitácora ni las conclusiones personales de la página. La versión larga se conserva sin enlaces y con la corrección de «Sin identificación».
+
+
+## Segunda revisión del 4 de diciembre de 2026: composición, mapa y cinco diapositivas
+
+Se integró el paquete anidado `cambios_para_codex/cambios_para_codex`. `composicion_datos.py` calcula entradas diarias y participaciones por seis clases y doce cruces, con ponderación por el número de fechas. `mapa_cruces.py` comprueba la mezcla por clase y dibuja un esquema de ubicaciones aproximadas y dos mapas de calor con escala común de entradas por hora. Los datos geográficos no se descargaron y se aclara que volumen no equivale a congestión.
+
+La composición aparece en datos y se ofrece como CSV. El mapa se muestra antes del detalle desplegable de cruces. La gráfica del objetivo elige de los datos la segunda clase por entradas diarias, taxis/FHV, que aparece en gris como contexto. El conteo permanece en 5 de 20.
+
+La presentación vigente se sustituyó por la versión proporcionada de cinco diapositivas, manteniendo a Isaac Lucio Acosta Estrada como único integrante. No se modificaron datos originales, bitácora ni conclusiones personales. Se verifican ponderación, conservación de totales, filas, autoría, reproducción y funcionamiento del despliegue.

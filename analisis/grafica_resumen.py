@@ -10,7 +10,7 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import FuncFormatter
 
 TIPOS = ('Lunes a viernes', 'Fin de semana')
-COLORES = ('#096bce', '#b14616')
+COLORES = ('#0039a6', '#c2410c')
 TINTA = '#172d43'
 
 

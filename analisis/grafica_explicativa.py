@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
 
 TIPOS = ('Lunes a viernes', 'Fin de semana')
-AZUL = '#096bce'
+AZUL = '#0039a6'
 NARANJA = '#a44213'
 GRIS = '#6c7783'
 TINTA = '#172d43'

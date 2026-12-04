@@ -186,9 +186,9 @@ L 315.744 231.891132
    <g id="line2d_19">
     <path d="M 150.144 195.830503
 L 161.184 192.739652
-" clip-path="url(#p29b0457403)" style="fill: none; stroke: #096bce; stroke-width: 3; stroke-linecap: square"/>
+" clip-path="url(#p29b0457403)" style="fill: none; stroke: #0039a6; stroke-width: 3; stroke-linecap: square"/>
     <defs>
-     <path id="m4fb7ff94f6" d="M 0 2.5
+     <path id="mf0866204c5" d="M 0 2.5
 C 0.663008 2.5 1.29895 2.236584 1.767767 1.767767
 C 2.236584 1.29895 2.5 0.663008 2.5 0
 C 2.5 -0.663008 2.236584 -1.29895 1.767767 -1.767767
@@ -198,11 +198,11 @@ C -2.236584 -1.29895 -2.5 -0.663008 -2.5 0
 C -2.5 0.663008 -2.236584 1.29895 -1.767767 1.767767
 C -1.29895 2.236584 -0.663008 2.5 0 2.5
 z
-" style="stroke: #096bce"/>
+" style="stroke: #0039a6"/>
     </defs>
     <g clip-path="url(#p29b0457403)">
-     <use xlink:href="#m4fb7ff94f6" x="150.144" y="195.830503" style="fill: #096bce; stroke: #096bce"/>
-     <use xlink:href="#m4fb7ff94f6" x="161.184" y="192.739652" style="fill: #096bce; stroke: #096bce"/>
+     <use xlink:href="#mf0866204c5" x="150.144" y="195.830503" style="fill: #0039a6; stroke: #0039a6"/>
+     <use xlink:href="#mf0866204c5" x="161.184" y="192.739652" style="fill: #0039a6; stroke: #0039a6"/>
     </g>
    </g>
    <g id="line2d_20">
@@ -230,7 +230,7 @@ z
    <g id="patch_4">
     <path d="M 105.780871 148.150655
 Q 132.702991 169.817849 159.625111 191.485042
-" style="fill: none; stroke: #096bce; stroke-width: 1.2; stroke-linecap: round"/>
+" style="fill: none; stroke: #0039a6; stroke-width: 1.2; stroke-linecap: round"/>
    </g>
    <g id="text_15">
     <g id="patch_5">
@@ -241,8 +241,8 @@ L 58.76 115.403
 z
 " style="fill: #ffffff; opacity: 0.92"/>
     </g>
-    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; fill: #096bce" transform="translate(60.72 127.383938)">09:00</text>
-    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; fill: #096bce" transform="translate(60.72 142.171875)">+2.95%</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; fill: #0039a6" transform="translate(60.72 127.383938)">09:00</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'Arial'; fill: #0039a6" transform="translate(60.72 142.171875)">+2.95%</text>
    </g>
    <g id="patch_6">
     <path d="M 293.779055 188.9699
