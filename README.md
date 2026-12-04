@@ -62,3 +62,8 @@ python analisis/reproducir_perfiles.py
 Este comando valida los datos y genera los perfiles horarios de las seis clases de vehículos y sus combinaciones con los doce cruces, las comparaciones de una y dos horas, las tablas y el sitio estático. No descarga datos. La página mantiene separadas las asociaciones descriptivas y la discusión teórica del impuesto pigouviano; las conclusiones personales y la bitácora corresponden al estudiante.
 
 El código vive en tu repositorio de GitHub. En Vercel, importa el repositorio y pon `sitio` como directorio raíz. Cada cambio que subas a GitHub actualiza la página.
+
+
+## Presentación
+
+La carpeta `presentacion/` contiene el PowerPoint editable, el PDF y una versión HTML autónoma. El sitio ofrece las mismas descargas. Después de reproducir el análisis, actualiza la presentación con `python presentacion/generar_presentacion.py`. El generador no descarga datos ni instala programas; usa biblioteca estándar para PPTX y Playwright/Edge del entorno para PDF y captura de SVG.

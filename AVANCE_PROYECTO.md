@@ -242,3 +242,16 @@ Los seis perfiles horarios individuales permanecen en un desplegable, al igual q
 `analisis/comparar_vehiculos.py` comprueba los 48 cambios contra los perfiles horarios y se integra al generador habitual. Se añadió un puente explicativo entre costo privado, demoras impuestas a terceros y costo marginal social, y el impuesto ideal t* = D′(Q*). Se aclara que las entradas no miden el daño externo por clase ni identifican el peaje óptimo.
 
 Las nuevas figuras se verificaron en escritorio, tableta y celulares de 390 y 320 píxeles, junto con los desplegables, las descargas y los enlaces internos. Los datos originales y las conclusiones personales no se modificaron.
+
+
+## Entrega del 4 de diciembre de 2026: orden del sitio y presentación
+
+A solicitud del estudiante se ordenó la página como una historia: vista general de autos por tres horas; perfiles de las seis clases; cambios horarios de autos; comparación porcentual entre clases; sensibilidad y cruces; explicación económica y síntesis final. La tabla de tres horas se conserva en un desplegable.
+
+La figura de perfiles reúne los 288 promedios horarios existentes. La síntesis final reúne las 24 variaciones de una hora en una matriz, con colores por signo y valores exactos. Las escalas propias de los perfiles y los límites de causalidad permanecen explícitos. No se añadieron datos ni métricas de inferencia.
+
+Se creó una presentación de 16 diapositivas en PowerPoint editable, PDF y HTML autónomo, disponible en `presentacion/` y desde las descargas del sitio. Explica la fuente MTA, muestra y unidad de observación, horarios y regímenes de cobro, externalidades e impuesto pigouviano, método, historia de resultados, sensibilidad y conclusiones limitadas a la evidencia. Las conclusiones de la presentación se elaboraron por petición expresa del estudiante; la bitácora y la sección personal del autor no se modificaron.
+
+Para reproducir las figuras y la página: `python analisis/reproducir_perfiles.py`. Después, `python presentacion/generar_presentacion.py` actualiza la presentación. El PowerPoint se genera con biblioteca estándar; PDF y captura SVG usan Playwright/Edge disponibles localmente. No se instalaron programas.
+
+La entrega se comprueba con las relaciones y XML del PPTX, la cantidad de páginas del PDF, la carga de figuras y enlaces, el orden de las secciones y la ausencia de texto recortado en las diapositivas. Se conserva respaldo de los archivos sustituidos.

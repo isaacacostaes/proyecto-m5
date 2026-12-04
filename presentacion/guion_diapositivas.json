@@ -1,0 +1,1909 @@
+[
+  {
+    "title": "Peaje por congestión de Nueva York:\n¿cómo cambian las entradas?",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "ECONOMÍA APLICADA · PROYECTO INTEGRADOR",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Peaje por congestión de Nueva York:\n¿cómo cambian las entradas?",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Diciembre de 2026 · Datos locales de MTA · Resultados descriptivos",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "text",
+        "text": "Del día completo a las fronteras de tarifa,\npor vehículo, cruce y tipo de día.",
+        "x": 58,
+        "y": 260,
+        "w": 1140,
+        "h": 120,
+        "size": 35,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 420,
+        "w": 380,
+        "h": 190,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 420,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "La pregunta",
+        "x": 72,
+        "y": 448,
+        "w": 336,
+        "h": 42,
+        "size": 25,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "¿Qué cambia al comenzar y terminar Peak?",
+        "x": 72,
+        "y": 500,
+        "w": 336,
+        "h": 100,
+        "size": 23,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 420,
+        "w": 380,
+        "h": 190,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 420,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "La evidencia",
+        "x": 472,
+        "y": 448,
+        "w": 336,
+        "h": 42,
+        "size": 25,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Perfiles horarios y comparaciones de las mismas fechas.",
+        "x": 472,
+        "y": 500,
+        "w": 336,
+        "h": 100,
+        "size": 23,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 420,
+        "w": 380,
+        "h": 190,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 420,
+        "w": 380,
+        "h": 5,
+        "color": "#a44213"
+      },
+      {
+        "kind": "text",
+        "text": "El límite",
+        "x": 872,
+        "y": 448,
+        "w": 336,
+        "h": 42,
+        "size": 25,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Los conteos no identifican el efecto causal ni el peaje óptimo.",
+        "x": 872,
+        "y": 500,
+        "w": 336,
+        "h": 100,
+        "size": 23,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "01 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Qué mide la MTA y qué contiene la muestra",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "DATOS Y FUENTE",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Qué mide la MTA y qué contiene la muestra",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "MTA: MTA Congestion Relief Zone Vehicle Entries: Beginning 2025 · data.ny.gov/d/t6yz-b64h",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "La fuente",
+        "x": 72,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Metropolitan Transportation Authority (MTA). Entradas a la zona de cobro por fecha, hora, cruce y clase.",
+        "x": 72,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "La cobertura",
+        "x": 472,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "1,185,264 registros.\n686 fechas: 5 ene 2025 a 21 nov 2026.\n12 cruces y 6 clases.",
+        "x": 472,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#a44213"
+      },
+      {
+        "kind": "text",
+        "text": "La muestra principal",
+        "x": 872,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "684 días completos.\n490 de lunes a viernes y 194 de fin de semana.\nSe excluyen dos días de 23 horas.",
+        "x": 872,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "02 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Entradas no significa vehículos únicos ni pagos",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "CÓMO INTERPRETAR LOS DATOS",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Entradas no significa vehículos únicos ni pagos",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Unidad de registro",
+        "x": 72,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Una combinación de fecha, hora local, cruce y clase. El resultado es crz_entries.",
+        "x": 72,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Qué queda separado",
+        "x": 472,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Las entradas por vías excluidas no se suman a la zona de cobro. Los conteos pueden incluir entradas repetidas.",
+        "x": 472,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#a44213"
+      },
+      {
+        "kind": "text",
+        "text": "Qué no observamos",
+        "x": 872,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Pagos individuales, velocidades, tiempos de viaje, ingresos de usuarios o daño externo. No hay un periodo previo al cobro.",
+        "x": 872,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "03 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "El horario es una frontera tarifaria, no el pago individual",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "DISEÑO DEL PEAJE",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "El horario es una frontera tarifaria, no el pago individual",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "MTA: mta.info/fares-tolls/tolls/congestion-relief-zone/about y /taxi-fhv-tolls",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Peak",
+        "x": 72,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Lunes a viernes:\n05:00–21:00.\nFin de semana:\n09:00–21:00.\nL–V incluye festivos.",
+        "x": 72,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Autos",
+        "x": 472,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Tarifa publicada con E-ZPass: 9 USD en Peak y 2.25 USD en Overnight. Cobro una vez al día; hay créditos, descuentos y exenciones.",
+        "x": 472,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#a44213"
+      },
+      {
+        "kind": "text",
+        "text": "Taxis y FHV",
+        "x": 872,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "El régimen inscrito cobra por viaje y mantiene el cargo entre franjas. Su perfil aporta contexto, sin ser automáticamente un control causal.",
+        "x": 872,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "04 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Por qué el peaje se relaciona con las externalidades",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "MODELO ECONÓMICO",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Por qué el peaje se relaciona con las externalidades",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Modelo del curso: Externalidades, parte II, Diego Canales (23/11/2026).",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Costo privado",
+        "x": 72,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "El conductor compara el beneficio del viaje con su tiempo, combustible y peaje.",
+        "x": 72,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Costo externo",
+        "x": 472,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Un viaje adicional puede retrasar a otros. Esas demoras se suman al costo privado para formar el costo social.",
+        "x": 472,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#a44213"
+      },
+      {
+        "kind": "text",
+        "text": "Pigou",
+        "x": 872,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "El impuesto ideal iguala el daño marginal externo en el óptimo: t* = D′(Q*). Los conteos no permiten estimar ese daño ni comprobar la tarifa óptima.",
+        "x": 872,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "05 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Cómo pasamos de registros a comparaciones",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "MÉTODO REPRODUCIBLE",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Cómo pasamos de registros a comparaciones",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "1 · Perfil horario",
+        "x": 72,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Sumar entradas dentro de cada fecha y hora, manteniendo el grupo. Promediar fechas con igual peso.",
+        "x": 72,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "2 · Fronteras",
+        "x": 472,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Comparar la hora anterior y posterior al cambio dentro de las mismas fechas. Reportar niveles y diferencias, además de porcentajes.",
+        "x": 472,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#a44213"
+      },
+      {
+        "kind": "text",
+        "text": "3 · Sensibilidad",
+        "x": 872,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Repetir con dos horas. Separar por año e incluir días de 23 horas como comprobaciones descriptivas. No se estima causalidad.",
+        "x": 872,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "06 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Primera mirada: el día completo de los autos",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "HISTORIA DE LOS RESULTADOS",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Primera mirada: el día completo de los autos",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "image",
+        "path": "sitio/figuras/entradas_autos_tres_horas_presentacion.png",
+        "x": 197.4193548387097,
+        "y": 164.0,
+        "w": 885.1612903225806,
+        "h": 490.0,
+        "alt": "Primera mirada: el día completo de los autos"
+      },
+      {
+        "kind": "text",
+        "text": "07 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Los perfiles difieren entre autos y camiones",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "PERFILES HORARIOS",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Los perfiles difieren entre autos y camiones",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "image",
+        "path": "sitio/figuras/presentacion_perfiles_1.png",
+        "x": 55.0,
+        "y": 171.34375,
+        "w": 1170.0,
+        "h": 475.3125,
+        "alt": "Los perfiles difieren entre autos y camiones"
+      },
+      {
+        "kind": "text",
+        "text": "08 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Autobuses, motos y taxis añaden otros ritmos",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "PERFILES HORARIOS",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Autobuses, motos y taxis añaden otros ritmos",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "image",
+        "path": "sitio/figuras/presentacion_perfiles_2.png",
+        "x": 55.0,
+        "y": 171.34375,
+        "w": 1170.0,
+        "h": 475.3125,
+        "alt": "Autobuses, motos y taxis añaden otros ritmos"
+      },
+      {
+        "kind": "text",
+        "text": "09 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "En autos, el contexto horario cambia la lectura",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "ALREDEDOR DE PEAK",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "En autos, el contexto horario cambia la lectura",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "image",
+        "path": "sitio/figuras/lectura_economica_autos.png",
+        "x": 248.0,
+        "y": 163.99999999999997,
+        "w": 784.0,
+        "h": 490.00000000000006,
+        "alt": "En autos, el contexto horario cambia la lectura"
+      },
+      {
+        "kind": "text",
+        "text": "10 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Entre semana, todas las clases suben al iniciar Peak",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "COMPARACIÓN POR VEHÍCULO",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Entre semana, todas las clases suben al iniciar Peak",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "image",
+        "path": "sitio/figuras/comparacion_vehiculos_0.png",
+        "x": 272.5,
+        "y": 164.0,
+        "w": 735.0,
+        "h": 490.0,
+        "alt": "Entre semana, todas las clases suben al iniciar Peak"
+      },
+      {
+        "kind": "text",
+        "text": "11 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "En fin de semana, los camiones muestran caídas",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "COMPARACIÓN POR VEHÍCULO",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "En fin de semana, los camiones muestran caídas",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "image",
+        "path": "sitio/figuras/comparacion_vehiculos_1.png",
+        "x": 272.5,
+        "y": 164.0,
+        "w": 735.0,
+        "h": 490.0,
+        "alt": "En fin de semana, los camiones muestran caídas"
+      },
+      {
+        "kind": "text",
+        "text": "12 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "El agregado también oculta diferencias entre accesos",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "CRUCES Y COMPOSICIÓN",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "El agregado también oculta diferencias entre accesos",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "image",
+        "path": "sitio/figuras/cambios_autos_por_cruce.png",
+        "x": 263.36956521739125,
+        "y": 163.99999999999997,
+        "w": 753.2608695652175,
+        "h": 490.00000000000006,
+        "alt": "El agregado también oculta diferencias entre accesos"
+      },
+      {
+        "kind": "text",
+        "text": "13 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "El signo nocturno de autos depende de la ventana",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "SENSIBILIDAD",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "El signo nocturno de autos depende de la ventana",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Una hora",
+        "x": 72,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Al terminar Peak:\nL–V: +5.53%\nFin de semana: +1.31%\n20:00–21:00 frente a 21:00–22:00.",
+        "x": 72,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Dos horas",
+        "x": 472,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "L–V: −10.85%\nFin de semana: −10.00%\n19:00–21:00 frente a 21:00–23:00. Se comparan promedios por hora.",
+        "x": 472,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#a44213"
+      },
+      {
+        "kind": "text",
+        "text": "La implicación",
+        "x": 872,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "La subida inmediata no se mantiene al ampliar la ventana. Importa distinguir el incentivo del precio de la evolución horaria habitual de la demanda.",
+        "x": 872,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "14 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "La síntesis: vehículo, día y frontera importan",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "TODOS LOS RESULTADOS PRINCIPALES",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "La síntesis: vehículo, día y frontera importan",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Fuente: CSV del proyecto, MTA. Sin identificacion causal.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "image",
+        "path": "sitio/figuras/sintesis_analisis_vehiculos.png",
+        "x": 194.5454545454545,
+        "y": 164.0,
+        "w": 890.909090909091,
+        "h": 490.0,
+        "alt": "La síntesis: vehículo, día y frontera importan"
+      },
+      {
+        "kind": "text",
+        "text": "15 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  },
+  {
+    "title": "Qué permite concluir el análisis",
+    "elements": [
+      {
+        "kind": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 1280,
+        "h": 9,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "CONCLUSIONES Y LÍMITES",
+        "x": 50,
+        "y": 28,
+        "w": 1180,
+        "h": 30,
+        "size": 17,
+        "bold": true,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "Qué permite concluir el análisis",
+        "x": 50,
+        "y": 72,
+        "w": 1180,
+        "h": 102,
+        "size": 40,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Conclusiones propuestas a partir de la evidencia descriptiva; la bitácora y defensa siguen siendo personales.",
+        "x": 50,
+        "y": 680,
+        "w": 1120,
+        "h": 28,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 50,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "1 · Heterogeneidad",
+        "x": 72,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "Los perfiles y signos cambian por clase, cruce y tipo de día. El total de autos representa solo una parte de esa historia.",
+        "x": 72,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 450,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#096bce"
+      },
+      {
+        "kind": "text",
+        "text": "2 · Robustez",
+        "x": 472,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "El resultado nocturno de autos cambia de signo entre una y dos horas. La interpretación debe mostrar esa sensibilidad.",
+        "x": 472,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 420,
+        "color": "#f0f5fa"
+      },
+      {
+        "kind": "rect",
+        "x": 850,
+        "y": 200,
+        "w": 380,
+        "h": 5,
+        "color": "#a44213"
+      },
+      {
+        "kind": "text",
+        "text": "3 · Política pública",
+        "x": 872,
+        "y": 228,
+        "w": 336,
+        "h": 78,
+        "size": 28,
+        "bold": true,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "El peaje tiene una lógica correctiva de externalidades. Estos datos no identifican elasticidades, bienestar, recaudación o el peaje óptimo.",
+        "x": 872,
+        "y": 320,
+        "w": 336,
+        "h": 270,
+        "size": 26,
+        "bold": false,
+        "color": "#172d43"
+      },
+      {
+        "kind": "text",
+        "text": "16 / 16",
+        "x": 1170,
+        "y": 681,
+        "w": 65,
+        "h": 25,
+        "size": 14,
+        "bold": false,
+        "color": "#526275"
+      }
+    ]
+  }
+]

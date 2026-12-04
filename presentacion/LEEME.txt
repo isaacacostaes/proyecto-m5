@@ -1,0 +1,5 @@
+PRESENTACION DEL PROYECTO
+16 diapositivas. PPTX editable, PDF y HTML autonomo.
+Para actualizar: primero python analisis/reproducir_perfiles.py; despues python presentacion/generar_presentacion.py.
+Los textos y las figuras salen de los resultados locales. No hay datos nuevos ni estimaciones causales.
+PPTX se genera con biblioteca estandar; PDF y captura de SVG usan Playwright/Edge disponibles en el entorno. No se instalan programas.
